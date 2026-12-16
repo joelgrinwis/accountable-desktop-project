@@ -68,6 +68,13 @@ function toPattern(url: string): string {
   return url.replace(/\/\d+(?=\/|$)/g, "/{id}");
 }
 
+describe("the recordings", () => {
+  it("test_every_recording_is_an_answer_to_a_read", () => {
+    expect(recordings.length).toBeGreaterThan(1000);
+    expect(recordings.every((recording) => recording.status === 200)).toBe(true);
+  });
+});
+
 describe("the new backend against the Python backend's recorded answers", () => {
   let app: App;
   beforeAll(() => {

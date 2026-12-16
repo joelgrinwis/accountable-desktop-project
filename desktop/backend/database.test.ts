@@ -52,3 +52,41 @@ describe("the database", () => {
     expect(database.prepare("SELECT count(*) AS n FROM organizations").get()).toEqual({ n: 0 });
   });
 });
+
+describe("the database, as the Python tests held it", () => {
+  it("test_foreign_keys_are_on_for_every_connection", () => {
+    for (let connection = 0; connection < 3; connection++) {
+      const database = openDatabase(":memory:");
+      expect(database.prepare("PRAGMA foreign_keys").get()).toEqual({ foreign_keys: 1 });
+    }
+  });
+
+  for (const [text, lowered] of [
+    ["ÉMILE", "émile"],
+    ["ÇA VA", "ça va"],
+    ["ΕΛΈΝΗ", "ελένη"],
+    ["ŁÓDŹ", "łódź"],
+    ["Harbor & Pine", "harbor & pine"],
+  ] as const) {
+    it(`test_lower_knows_every_language[${text}]`, () => {
+      const database = openDatabase(":memory:");
+      expect(database.prepare("SELECT lower(?) AS lowered").get(text)).toEqual({ lowered });
+    });
+  }
+
+  it("test_lower_leaves_blanks_blank", () => {
+    const database = openDatabase(":memory:");
+    expect(database.prepare("SELECT lower(NULL) AS lowered").get()).toEqual({ lowered: null });
+  });
+
+  it("test_lower_finds_a_record_in_any_case", () => {
+    const database = openDatabase(":memory:");
+    const at = "2026-10-31 15:00:00.000000";
+    for (const name of ["Émile Zola Imports", "Harbor & Pine"])
+      database.prepare("INSERT INTO organizations (name, created_at, updated_at) VALUES (?, ?, ?)").run(name, at, at);
+    const found = database
+      .prepare("SELECT name, lower(website) AS website FROM organizations WHERE lower(name) LIKE '%' || ? || '%'")
+      .all("émile");
+    expect(found).toEqual([{ name: "Émile Zola Imports", website: null }]);
+  });
+});

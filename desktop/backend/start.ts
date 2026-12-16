@@ -1,4 +1,5 @@
-import { existsSync } from "node:fs";
+import { existsSync, mkdirSync, renameSync, rmSync } from "node:fs";
+import path from "node:path";
 
 import { type App, createApp } from "./app.js";
 import { type Database, openDatabase } from "./database.js";
@@ -17,10 +18,34 @@ export const SYSTEM_CLOCK: Clock = {
 
 export type Running = { app: App; database: Database };
 
+/**
+ * A new file is built beside the real one and moved into place once it is full, so a start that stops partway
+ * leaves no half-built file for the next start to take for the real one.
+ */
+function buildNewFile(file: string, clock: Clock): void {
+  mkdirSync(path.dirname(file), { recursive: true });
+  const building = path.join(path.dirname(file), `${path.basename(file, path.extname(file))}.building.db`);
+  rmSync(building, { force: true });
+  const database = openDatabase(building);
+  try {
+    fillSample(database, clock);
+    database.close();
+  } catch (error) {
+    database.close();
+    rmSync(building, { force: true });
+    throw error;
+  }
+  renameSync(building, file);
+}
+
 /** Opens the data file, and fills it with the sample data if it is a new one. */
 export function startBackend(file: string, clock: Clock = SYSTEM_CLOCK): Running {
-  const isNew = file === ":memory:" || !existsSync(file);
+  if (file === ":memory:") {
+    const database = openDatabase(file);
+    fillSample(database, clock);
+    return { app: createApp(database, clock), database };
+  }
+  if (!existsSync(file)) buildNewFile(file, clock);
   const database = openDatabase(file);
-  if (isNew) fillSample(database, clock);
   return { app: createApp(database, clock), database };
 }
