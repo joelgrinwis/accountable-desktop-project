@@ -11,7 +11,7 @@ export const USER = {
 } as const;
 
 /** Each area adds its routes here. */
-const AREAS = [crmRoutes];
+const AREAS: ((router: Router) => void)[] = [crmRoutes];
 
 export type App = {
   router: Router;

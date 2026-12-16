@@ -4,7 +4,7 @@ import { USER } from "./app.js";
 import { fillCrmSample } from "./crm/sample.js";
 
 /** Each area's sample data, in the order the Python backend put it in: later areas point at earlier ones. */
-const AREA_SAMPLES = [fillCrmSample];
+const AREA_SAMPLES: ((database: Database, clock: Clock) => void)[] = [fillCrmSample];
 
 /** The one user, so every record has someone who added it. */
 export function addUser(database: Database, now: Date): void {
