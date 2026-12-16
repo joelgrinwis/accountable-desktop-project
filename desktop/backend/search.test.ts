@@ -39,8 +39,22 @@ describe("search", () => {
     });
   });
 
-  it("is not part of the app until the products area brings its kind", () => {
-    const app = createApp(openDatabase(":memory:"), clock);
-    expect(app.router.patterns().some((route) => route.pattern === "/api/search")).toBe(false);
+  it("is part of the app, with the products' kind after the CRM's", async () => {
+    const database = openDatabase(":memory:");
+    const app = createApp(database, clock);
+    expect(app.router.patterns().some((route) => route.pattern === "/api/search")).toBe(true);
+    const at = "2026-10-31 15:00:00.000000";
+    const columns = "created_at, updated_at";
+    database.exec(
+      `INSERT INTO products (name, name_key, unit_price_cents, active, ${columns}) VALUES
+       ('Pro license', 'pro license', 4950, 1, '${at}', '${at}'),
+       ('Old license', 'old license', 100, 0, '${at}', '${at}')`,
+    );
+    const reply = await app.request("GET", "/api/search?q=license");
+    expect(Object.keys(reply.body as object)).toEqual(["organizations", "contacts", "deals", "products"]);
+    expect((reply.body as { products: unknown }).products).toEqual({
+      count: 1,
+      results: [{ id: 1, name: "Pro license", unit_price_cents: 4950 }],
+    });
   });
 });

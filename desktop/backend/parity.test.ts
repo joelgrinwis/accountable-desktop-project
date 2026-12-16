@@ -20,22 +20,16 @@ const CLOCK: Clock = { today: () => "2026-10-31", now: () => FIXED_NOW };
  * The parts of the API no area has brought over yet. An area takes its line out when its routes are
  * in, and the test fails if a route is in while its line is still here, or the other way round.
  */
-const PENDING = ["/api/invoices", "/api/products", "/api/quotes", "/api/search", "/api/settings"];
+const PENDING: string[] = [];
 
 /**
  * Answers that can't be the same until another area's sample data or holds are in: bills bring the suppliers
- * (organizations 25 and up), and quotes, invoices and bills hold deals and organizations. A recording matching
+ * (organizations 25 and up), and hold organizations. A recording matching
  * one of these may differ for now. The area that brings the data takes its entry out, and the test for the
  * entry fails once nothing differs any more, so none stays by mistake.
  */
-const WAITING_FOR_OTHER_AREAS = [
-  { pattern: /^\/api\/deals\/\d+\/delete-impact$/, waitingFor: "the holds of quotes and invoices" },
-  { pattern: /^\/api\/organizations\/\d+\/delete-impact$/, waitingFor: "the holds of quotes and invoices" },
-  {
-    pattern:
-      /^\/api\/(books\/(balances|months|entries|profit-and-loss(\/entries)?|accounts\/(cash|receivable|revenue|tax_payable|owners_equity)\/ledger)|aged-balances\/customers|cash-flow(\/expected)?)$/,
-    waitingFor: "the invoices, payments and opening balance",
-  },
+const WAITING_FOR_OTHER_AREAS: { pattern: RegExp; waitingFor: string }[] = [
+  { pattern: /^\/api\/cash-flow(\/expected)?$/, waitingFor: "the CRM's likely deals in the cash flow" },
 ];
 const waitingFor = (url: string) => WAITING_FOR_OTHER_AREAS.find(({ pattern }) => pattern.test(url));
 

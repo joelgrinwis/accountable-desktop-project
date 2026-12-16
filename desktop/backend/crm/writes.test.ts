@@ -55,9 +55,12 @@ describe("organizations", () => {
   });
 
   it("deletes one, taking its contacts' link away but keeping the contacts", async () => {
-    expect((await send("DELETE", "/api/organizations/1")).status).toBe(204);
-    expect((await send("GET", "/api/organizations/1")).status).toBe(404);
-    expect(((await send("GET", "/api/contacts/1")).body as Body).organization_id).toBeNull();
+    // Organization 1 has invoices, which hold it, so this uses one with none.
+    const before = (await send("GET", "/api/organizations/2")).body as { contacts: { id: number }[] };
+    expect((await send("DELETE", "/api/organizations/2")).status).toBe(204);
+    expect((await send("GET", "/api/organizations/2")).status).toBe(404);
+    const contact = before.contacts[0]!.id;
+    expect(((await send("GET", `/api/contacts/${contact}`)).body as Body).organization_id).toBeNull();
   });
 });
 
