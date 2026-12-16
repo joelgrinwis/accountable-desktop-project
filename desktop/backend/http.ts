@@ -3,9 +3,21 @@ import type { Database } from "./database.js";
 export type Query = URLSearchParams;
 
 /** What a route handler gets: the database, the clock, and the request. */
+/** A kind of record that holds another, such as an invoice holding its deal, so the held one can't be deleted. */
+export type Hold = {
+  /** The table that is held: "deals" or "organizations". */
+  held: string;
+  /** The holding table and its column that points at the held record. */
+  table: string;
+  column: string;
+  /** One holding record, as the delete dialog names it, such as "invoice". */
+  noun: string;
+};
+
 export type Context = {
   database: Database;
   clock: Clock;
+  holds: readonly Hold[];
   params: Record<string, string>;
   query: Query;
   body: unknown;
