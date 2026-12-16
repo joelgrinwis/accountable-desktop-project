@@ -22,11 +22,36 @@ Python files moved to `desktop/backend/products/products.test.ts`, `quotes/quote
 - The Postgres index-length test and the test that a database index is created after a skipped check: they are about the Postgres/SQLAlchemy layer, which is gone.
 - `test_the_shared_app_saves_them_for_whoever_signed_in`, `test_every_teammate_sees_the_same_settings`, `test_who_saved_comes_from_the_token_never_the_body` (replaced by `…_from_the_app_never_the_body`): no sign-in.
 - `test_a_second_row_cant_be_added` keeps its name and now checks SQLite's constraint directly.
-- PDF tests (`test_quote_pdf`, `test_invoice_pdf`, `test_quote_invoice_pdfs`, `test_document_layout`, `test_document_fonts`): they belong to the PDF thread.
+- `test_the_longest_name_fits_the_postgres_index_whatever_its_characters`: it checks a Postgres index's length limit, which SQLite has no such thing as.
 
-### Not yet ported
+### Ported later, with the same names
 
-Some Python tests in these areas are still only covered by the recordings, which all pass: `test_quote_invoice`, `test_quote_invoice_figures`, `test_quote_invoice_numbers`, `test_invoice_figures` and the sample-data tests. The new tests above cover their rules through the routes.
+These Python files had only been covered by the recordings. They are now Vitest tests with the Python function names, run through the routes as before.
+
+- `test_invoice_figures` -> `invoices/figures.test.ts`; `test_quote_invoice` -> `invoices/quote-invoice.test.ts`; `test_quote_invoice_figures` -> `invoices/figures-cases.test.ts`; `test_quote_invoice_numbers` -> `invoices/quote-invoice-numbers.test.ts`.
+- `test_quote_pdf` and the quote half of `test_quote_invoice_pdfs` -> `quotes/pdf.test.ts`; `test_invoice_pdf` and the invoice half -> `invoices/pdf.test.ts`. The PDF's text is read with `unpdf` where Python used `pypdf`, so a page's line breaks are folded into spaces (a character the fonts lack is checked as `Acme Ltd end`, with its blank folded away) (the recordings are compared the same way), and an image is counted from the page's drawing operations where Python counted its XObjects.
+- `test_document_layout` -> `company/document-layout.test.ts`; `test_document_fonts` -> `company/document-fonts.test.ts` (the fonts' widths are read back with `fontkit` where Python read them with ReportLab).
+- The sample-data tests of these areas: `products/sample.test.ts`, `quotes/sample.test.ts`, `invoices/sample.test.ts` and `company/sample.test.ts`, each for the same six seeding days. The sample data of the CRM, the bills and the books is in those areas' own sections.
+- `test_each_accepted_rate_sent_as_a_number_is_kept_the_same`, the opening-balance, one-field and logo "who changed" tests, `test_the_logos_route_sends_its_bytes_with_the_type_found_and_nosniff`, `test_the_design_and_color_are_in_the_settings_documents_read` and `test_with_no_logo_documents_read_none` -> `company/settings-changes.test.ts`.
+- `test_the_database_refuses_an_add_that_gets_past_the_check` and `…_a_rename_…` -> `products/products-database.test.ts`, against SQLite's unique index.
+- `test_a_failure_partway_through_issuing_gives_its_number_back` (a trigger on the books' table makes issuing fail partway, where Python replaced a function) and `test_a_draft_saved_after_a_teammate_issued_it_gets_the_409` -> `invoices/issuing.test.ts`.
+- `test_the_timeline_shows_who_accepted` and `test_who_added_and_last_changed_a_quote_through_every_change` -> `quotes/quotes-who.test.ts`.
+
+### Changed in these ports
+
+- Where a test signed in as another teammate (`sign_in_as`, `DANA`, `ALEX`), it now checks that the one user is named, and that a repeated save keeps the first moment: `test_a_draft_saved_after_a_teammate_issued_it_gets_the_409`, `test_entering_an_opening_balance_records_who_did_and_saving_it_again_changes_nothing`, `test_saving_or_removing_the_logo_sets_who_last_changed_the_settings`, `test_who_added_and_last_changed_a_quote_through_every_change`, `test_the_timeline_shows_who_accepted`, `test_archived_products_were_last_changed_by_another_teammate` (the product's change is later, by the same user), `test_every_invoice_and_payment_is_put_down_to_a_teammate`.
+- `test_a_new_database_gets_the_sample_company_from_dana_whitfield_on_the_seeding_day`: the sample company is saved by the one user.
+- `test_who_recorded_each_payment_comes_from_the_token` is `…_comes_from_the_app`, as the settings one is.
+- Tests that ran two requests at the same time, now one after the other: `test_two_requests_at_once_make_one_invoice_and_one_refusal` is `…_two_requests_in_a_row_…`, and `test_numbers_taken_at_the_same_moment_have_no_gaps_or_repeats` is `test_numbers_taken_in_a_row_have_no_gaps_or_repeats`. `test_two_accepts_at_once_give_one_accepted_quote`, `test_twenty_drafts_issued_at_once_get_twenty_numbers_in_a_row` and `test_two_payments_at_once_that_would_overpay_together_cant_both_go_in` were already `…_in_a_row_…`.
+- `test_both_aged_balances_views_have_two_organizations_in_every_part_and_several_in_more_than_one` and `test_the_dashboard_agrees_with_the_invoices_and_the_accepted_quotes` read the aged balances, the dashboard and the invoices' money through the app's routes, where Python called the functions behind them.
+- `test_the_sample_cash_balance_covers_the_year_and_the_forecast_and_stays_above_zero` reads `/api/cash-flow`.
+- `test_the_numbers_follow_the_order_the_quotes_were_made_and_the_next_carries_on` takes the next number with the same function the routes use, where Python took it with `take_number`.
+- `test_the_fonts_are_carried_in_the_file_cut_down_and_its_title_is_the_number`: the subset's tag and `FontFile2` are read from the file's text, where Python followed the font dictionaries.
+- `test_a_drafts_pdf_waits_for_a_company_name` found that a quote's PDF was made without a company name; it now answers 409 as the Python backend did. The logo's route now sends `x-content-type-options: nosniff`, and the three SIL Open Font Licence texts are back in `desktop/backend/fonts/`, which the Python backend carried and the move had left out.
+
+### Left to the other threads
+
+`test_sample_data` tests of the CRM, the bills and the books (including the "four made up teammates" tests, which are gone with the teammates), `test_timeline` and `test_settings` (the Supabase settings) are in the CRM section.
 
 ## End-to-end tests (`e2e/`)
 
@@ -121,7 +146,7 @@ Python tests in these files: 115. Ported with the same name: 115. Changed: 12 (t
 #### Changed
 
 - `test_the_views_only_read` (aged balances): a POST, PATCH or DELETE on the views answers 404 (no route) where Python answered 405, so the test accepts 404 or 405 and checks nothing changed.
-- `test_numbers_taken_at_the_same_moment_have_no_gaps_or_repeats` (numbers): the desktop backend runs one request at a time, so the 20 numbers are taken one after the other, in `company/numbers.test.ts`.
+- `test_numbers_taken_at_the_same_moment_have_no_gaps_or_repeats` (numbers): the desktop backend runs one request at a time, so it became `test_numbers_taken_in_a_row_have_no_gaps_or_repeats`, in `company/numbers.test.ts`.
 - `test_neither_route_writes_anything` (cash flow): counted SQLAlchemy statements; now checks SQLite's `total_changes()` is the same after both routes.
 - `test_the_areas_give_the_cash_flow_their_money` (cash flow): read `app.state.cash`; now checks the registry's `allCash()` holds the invoices', bills' and CRM's cash.
 - `test_the_totals_equal_the_books_on_the_sample_data_on_a_series_of_days`: fills the sample with `fillSample` instead of the Python `cli.fill_sample`.
