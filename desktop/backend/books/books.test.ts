@@ -427,7 +427,7 @@ describe("the same transaction", () => {
     const b = await billing();
     const draft = await b.draft();
     breakPosting(b.t.database);
-    await expect(b.t.post(`/api/invoices/${draft.id}/issue`, { lines: [b.line("Pro license")] })).rejects.toThrow();
+    expect((await b.t.post(`/api/invoices/${draft.id}/issue`, { lines: [b.line("Pro license")] })).status).toBe(500);
     expect(row(b.t, "SELECT status, number FROM invoices")).toEqual({ status: "draft", number: null });
     expect(entriesOf(b)).toEqual([]);
   });
@@ -439,9 +439,17 @@ describe("the same transaction", () => {
     const other = await b.issued([b.line("Pro license")], { on: ON });
     const entries = entriesOf(b).length;
     breakPosting(b.t.database);
-    await expect(b.pay(invoice, 100, ON)).rejects.toThrow();
-    await expect(b.t.delete(`/api/invoices/${invoice.id}/payments/${paid.id}`)).rejects.toThrow();
-    await expect(b.t.post(`/api/invoices/${other.id}/void`, {})).rejects.toThrow();
+    expect(
+      (
+        await b.t.post(`/api/invoices/${invoice.id}/payments`, {
+          paid_on: ON,
+          amount_cents: 100,
+          method: "bank_transfer",
+        })
+      ).status,
+    ).toBe(500);
+    expect((await b.t.delete(`/api/invoices/${invoice.id}/payments/${paid.id}`)).status).toBe(500);
+    expect((await b.t.post(`/api/invoices/${other.id}/void`, {})).status).toBe(500);
     expect(count(b.t, "payments")).toBe(1);
     expect(new Set(all<{ status: string }>(b.t.database, "SELECT status FROM invoices").map((r) => r.status))).toEqual(
       new Set(["issued"]),
@@ -454,9 +462,9 @@ describe("the same transaction", () => {
     const billId = await addBill(b);
     const entries = entriesOf(b).length;
     breakPosting(b.t.database);
-    await expect(b.t.post("/api/bills", bill(b.organization, { bill_number: "B-2" }))).rejects.toThrow();
-    await expect(b.t.patch(`/api/bills/${billId}`, { amount_cents: 1 })).rejects.toThrow();
-    await expect(b.t.delete(`/api/bills/${billId}`)).rejects.toThrow();
+    expect((await b.t.post("/api/bills", bill(b.organization, { bill_number: "B-2" }))).status).toBe(500);
+    expect((await b.t.patch(`/api/bills/${billId}`, { amount_cents: 1 })).status).toBe(500);
+    expect((await b.t.delete(`/api/bills/${billId}`)).status).toBe(500);
     expect(all(b.t.database, "SELECT amount_cents FROM bills")).toEqual([{ amount_cents: 124000 }]);
     expect(entriesOf(b)).toHaveLength(entries);
   });
@@ -464,7 +472,9 @@ describe("the same transaction", () => {
   it("test_a_settings_save_that_cannot_post_leaves_the_settings_alone", async () => {
     const b = await billing();
     breakPosting(b.t.database);
-    await expect(opening(b, 500000)).rejects.toThrow();
+    expect(
+      (await b.t.patch("/api/settings", { opening_balance_cents: 500000, opening_balance_on: "2026-01-01" })).status,
+    ).toBe(500);
     expect((await b.t.get("/api/settings")).body.opening_balance_cents).toBeNull();
     expect(entriesOf(b)).toEqual([]);
   });

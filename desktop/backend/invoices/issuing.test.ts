@@ -23,7 +23,7 @@ describe("issuing", () => {
     b.t.database.exec(
       "CREATE TRIGGER partway BEFORE INSERT ON journal_entries BEGIN SELECT RAISE(ABORT, 'partway through'); END",
     );
-    await expect(b.t.post(path(draft, "/issue"))).rejects.toThrow("partway through");
+    expect((await b.t.post(path(draft, "/issue"))).status).toBe(500);
     b.t.database.exec("DROP TRIGGER partway");
     expect(numbersTaken(b)).toBeNull();
     expect(((await b.t.get(path(draft))).body as Body).status).toBe("draft");

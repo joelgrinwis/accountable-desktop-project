@@ -128,7 +128,7 @@ describe("search", () => {
     expect(await descriptions(t, { q: "ÉCOLE" })).toEqual(only);
     expect(await descriptions(t, { q: "café" })).toEqual(only);
     expect(await descriptions(t, { q: "müller" })).toEqual(only);
-    expect(await descriptions(t, { q: "MÜLLER" })).toEqual([]);
+    expect(await descriptions(t, { q: "MÜLLER" })).toEqual(only);
   });
 
   it("test_a_search_that_finds_nothing_gives_an_empty_page", async () => {
