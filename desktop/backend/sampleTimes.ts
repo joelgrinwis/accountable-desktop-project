@@ -1,5 +1,5 @@
 /** What every area's sample data shares: the time a sample record was put down at. */
-import { addDays } from "./dates.js";
+import { addDays } from "./days.js";
 
 /** A working-hours time on a local day, as the UTC moment it is, varied by number. */
 export function moment(day: string, number: number): Date {

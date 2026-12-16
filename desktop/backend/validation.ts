@@ -1,5 +1,5 @@
 import { HttpError } from "./http.js";
-import { isRealDay } from "./dates.js";
+import { isRealDay } from "./days.js";
 
 export const MAX_ID = 2 ** 31 - 1;
 export const MAX_CENTS = 1_000_000_000_000 * 100;

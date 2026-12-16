@@ -1,5 +1,5 @@
 /** How late money is, and the rows of the aged balances report, as plain functions of values. */
-import { daysBetween } from "../dates.js";
+import { daysBetween } from "../days.js";
 
 export type Part = "not_due" | "1_30" | "31_60" | "61_90" | "over_90";
 /** In order, the same keys as the dashboard's How late. */

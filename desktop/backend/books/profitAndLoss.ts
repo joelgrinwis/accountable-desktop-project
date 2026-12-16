@@ -1,5 +1,5 @@
 /** The rules of the profit and loss page, on plain values: no database and no clock. All whole-number arithmetic. */
-import { lastDayOfMonth } from "../dates.js";
+import { lastDayOfMonth } from "../days.js";
 import * as accounts from "./accounts.js";
 
 export type PeriodKind = "month" | "quarter" | "year";

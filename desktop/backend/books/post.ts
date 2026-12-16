@@ -3,7 +3,7 @@
  * does to money. An area hands over plain values and posts inside the transaction of the change.
  */
 import type { Database } from "../database.js";
-import { storedTime } from "../dates.js";
+import { storedTime } from "../days.js";
 import { all, get, run } from "../sql.js";
 import * as accounts from "./accounts.js";
 import { describe } from "./describe.js";
