@@ -10,6 +10,7 @@ import { draw } from "../pdf.js";
 import {
   aLogo,
   billing,
+  fontNames,
   imagesPerPage,
   pagesText,
   readBack,
@@ -287,8 +288,7 @@ describe("the file itself", () => {
     expect((await pdf.getPage(1)).view).toEqual([0, 0, 612, 792]);
     expect(pdf.numPages).toBe(1);
     expect((await pdf.getMetadata()).info).toMatchObject({ Title: "INV-0001", Creator: "Accountable" });
-    const text = Buffer.from(bytesOf(reply)).toString("latin1");
-    for (const font of FONTS) expect(text).toContain(font);
+    expect(fontNames(reply.body)).toEqual(new Set(FONTS));
     expect(await imagesPerPage(reply.body)).toEqual([0]);
   });
 

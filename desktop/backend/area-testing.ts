@@ -288,3 +288,9 @@ export async function imagesPerPage(pdf: unknown): Promise<number[]> {
   }
   return counts;
 }
+
+/** Each embedded font's name, without the tag a subset's name starts with. */
+export function fontNames(pdf: unknown): Set<string> {
+  const text = Buffer.from(pdf as Uint8Array).toString("latin1");
+  return new Set([...text.matchAll(/\/BaseFont\s*\/(?:[A-Z]{6}\+)?([\w-]+)/g)].map((found) => found[1]!));
+}

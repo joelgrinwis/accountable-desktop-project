@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { money } from "../../../frontend/src/company/layout.js";
 import {
   aLogo,
+  fontNames,
   billing,
   emptyApp,
   imagesPerPage,
@@ -210,15 +211,9 @@ describe("the file itself", () => {
     const pdf = await getDocumentProxy(new Uint8Array(reply.body as unknown as Uint8Array));
     expect((await pdf.getPage(1)).view).toEqual([0, 0, 612, 792]);
     expect(pdf.numPages).toBe(1);
-    const text = Buffer.from(reply.body as unknown as Uint8Array).toString("latin1");
-    for (const font of [
-      "InstrumentSans-Regular",
-      "InstrumentSans-SemiBold",
-      "JetBrainsMono-Regular",
-      "JetBrainsMono-Medium",
-    ]) {
-      expect(text).toContain(font);
-    }
+    expect(fontNames(reply.body)).toEqual(
+      new Set(["InstrumentSans-Regular", "InstrumentSans-SemiBold", "JetBrainsMono-Regular", "JetBrainsMono-Medium"]),
+    );
     expect(await imagesPerPage(reply.body)).toEqual([1]);
     expect((await pdf.getMetadata()).info).toMatchObject({ Title: "QT-0001" });
   });

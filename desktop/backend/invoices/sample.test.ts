@@ -152,7 +152,7 @@ describe.each(DAYS)("the sample invoices, seeded on %s", (day) => {
       expect(mine.length).toBeGreaterThanOrEqual(2);
       expect(mine.length).toBeLessThanOrEqual(4);
       expect(mine.every((line) => line.unit_price_cents > 0)).toBe(true);
-      const sums = totals(mine, 8875);
+      const sums = totals(mine as { quantity: number; unit_price_cents: number }[], 8875);
       expect(sums.subtotal_cents).toBe(dealOf.get(row.deal_id)!.value * 100);
       if (row.status !== "draft") {
         expect([row.subtotal_cents, row.tax_cents, row.total_cents]).toEqual([
