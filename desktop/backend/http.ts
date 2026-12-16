@@ -107,7 +107,9 @@ export class Router {
         return await route.handler({ ...base, params, query: searchParams, body });
       } catch (error) {
         if (error instanceof HttpError) return error.toReply();
-        throw error;
+        // A crash answers in plain JSON and gives nothing away; a write that failed was rolled back by its transaction.
+        console.error(error);
+        return { status: 500, body: { detail: "Something went wrong." } };
       }
     }
     return { status: 404, body: { detail: "Not Found" } };

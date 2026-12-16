@@ -1,7 +1,8 @@
 import { USER } from "../app.js";
 import type { Database } from "../database.js";
 import { formatTime } from "../dates.js";
-import { type Context, created, deleted, HttpError, ok, type Router } from "../http.js";
+import { writing } from "../common.js";
+import { type Context, created, deleted, type Handler, HttpError, ok, type Router } from "../http.js";
 import { fieldError, pathId, type Row, utcTime } from "../support.js";
 import * as v from "../validate.js";
 import { type Messages, readBody, type Schema } from "../validate.js";
@@ -355,7 +356,21 @@ function activityRoutes(router: Router): void {
   });
 }
 
-export function writeRoutes(router: Router): void {
+/** Each write is one transaction, so a failure partway through leaves nothing changed. */
+function inOneTransaction(router: Router): Router {
+  const atomic =
+    (handler: Handler): Handler =>
+    (context) =>
+      writing(context.database, () => handler(context));
+  return Object.assign(Object.create(router) as Router, {
+    post: (pattern: string, handler: Handler) => router.post(pattern, atomic(handler)),
+    patch: (pattern: string, handler: Handler) => router.patch(pattern, atomic(handler)),
+    delete: (pattern: string, handler: Handler) => router.delete(pattern, atomic(handler)),
+  });
+}
+
+export function writeRoutes(plain: Router): void {
+  const router = inOneTransaction(plain);
   organizationRoutes(router);
   contactRoutes(router);
   dealRoutes(router);
