@@ -23,7 +23,8 @@ export function moved(database: Database, since: string): Day[] {
 }
 
 /** From the due date to the payment that cleared it. Paying on time or early is 0, never below. */
-export const daysPaidLate = (dueDate: string, clearedOn: string): number => Math.max(daysBetween(clearedOn, dueDate), 0);
+export const daysPaidLate = (dueDate: string, clearedOn: string): number =>
+  Math.max(daysBetween(clearedOn, dueDate), 0);
 
 /** To the nearest whole day, a half rounding up, in whole numbers. 0 with nothing to average. */
 export function averageDays(days: number[]): number {
@@ -47,10 +48,15 @@ export function expected(database: Database): CashItem[] {
   const byCustomer = new Map<number | null, number[]>();
   for (const row of issued.filter((each) => (each.paid as number) >= (each.total_cents as number))) {
     const customer = row.organization_id as number | null;
-    byCustomer.set(customer, [...(byCustomer.get(customer) ?? []), daysPaidLate(row.due_date as string, row.last_paid_on as string)]);
+    byCustomer.set(customer, [
+      ...(byCustomer.get(customer) ?? []),
+      daysPaidLate(row.due_date as string, row.last_paid_on as string),
+    ]);
   }
   const everyone = averageDays([...byCustomer.values()].flat());
-  const averages = new Map([...byCustomer].filter(([customer]) => customer !== null).map(([customer, late]) => [customer, averageDays(late)]));
+  const averages = new Map(
+    [...byCustomer].filter(([customer]) => customer !== null).map(([customer, late]) => [customer, averageDays(late)]),
+  );
   const items: CashItem[] = [];
   for (const row of issued) {
     const owed = (row.total_cents as number) - (row.paid as number);

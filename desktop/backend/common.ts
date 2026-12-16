@@ -1,5 +1,5 @@
 import type { Database } from "./database.js";
-import { USER } from "./app.js";
+import { USER } from "./user.js";
 import { type Clock, HttpError } from "./http.js";
 
 export type Row = Record<string, unknown> & { id: number };

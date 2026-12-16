@@ -31,7 +31,7 @@ export const FIELD_MESSAGES = {
 
 /** The name with its case taken out in any language, and normalized, so "PRO LICENSE" clashes with "Pro license". */
 export function nameKey(name: string): string {
-  return name.toLowerCase().normalize("NFC");
+  return name.toUpperCase().toLowerCase().normalize("NFC");
 }
 
 const productName: v.Check = (value) => {
