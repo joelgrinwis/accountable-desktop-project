@@ -40,13 +40,16 @@ function topPosition(database: Database, stage: string): number {
   return row.lowest === null ? 0 : row.lowest - 1;
 }
 
-function makeCustomer(database: Database, contactId: number | null, now: string): void {
-  if (contactId === null) return;
+/** Returns the contact's name if this made them a customer, which counts as a change by whoever won the deal. */
+function makeCustomer(database: Database, contactId: number | null, now: string): string | null {
+  if (contactId === null) return null;
+  const contact = database.prepare("SELECT name, status FROM contacts WHERE id = ?").get(contactId) as
+    { name: string; status: string } | undefined;
+  if (contact === undefined || contact.status === "customer") return null;
   database
-    .prepare(
-      "UPDATE contacts SET status = 'customer', updated_by = ?, updated_at = ? WHERE id = ? AND status <> 'customer'",
-    )
+    .prepare("UPDATE contacts SET status = 'customer', updated_by = ?, updated_at = ? WHERE id = ?")
     .run(USER.id, now, contactId);
+  return contact.name;
 }
 
 export type NewDeal = {
@@ -86,21 +89,23 @@ export function addDeal(database: Database, deal: NewDeal, today: string, now: s
 }
 
 export type StageOptions = {
+  /** Today and now as the database keeps them: a day, and a time such as "2026-10-31 09:48:00.000000". */
+  today: string;
+  now: string;
   probability?: number | null;
   closeDate?: string | null;
   value?: number | null;
   toTop?: boolean;
 };
 
-/** The one way a deal changes stage. Returns false when the deal is already in that stage. */
-export function changeStage(
-  database: Database,
-  dealId: number,
-  newStage: Stage,
-  today: string,
-  now: string,
-  options: StageOptions = {},
-): boolean {
+export type StageResult = { changed: boolean; closeDate: string | null; newCustomer: string | null };
+
+/**
+ * The one way a deal changes stage, however that's asked for. A probability or close date passed in is
+ * what the request gave, and is kept. A value passed in is set too, as accepting a quote sets the deal's value.
+ */
+export function changeStage(database: Database, dealId: number, newStage: Stage, options: StageOptions): StageResult {
+  const { today, now } = options;
   const deal = database.prepare("SELECT * FROM deals WHERE id = ?").get(dealId) as {
     stage: string;
     main_contact_id: number | null;
@@ -120,7 +125,7 @@ export function changeStage(
   };
   if ((CLOSED_STAGES as readonly string[]).includes(newStage)) {
     sets.close_date = options.closeDate ?? today;
-    result.closeDate = sets.close_date;
+    result.closeDate = sets.close_date as string;
   } else if (options.closeDate) sets.close_date = options.closeDate;
   if (options.toTop ?? true) sets.position = topPosition(database, newStage);
   if (options.value !== undefined && options.value !== null) sets.value = options.value;
