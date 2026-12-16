@@ -4,7 +4,7 @@ import * as books from "../books/post.js";
 import { currentSettings, take, type Settings } from "../company/documents.js";
 import * as tax from "../company/tax.js";
 import type { Clock } from "../http.js";
-import { firstDay, lastMonths, monthKey } from "../months.js";
+import { lastMonths, monthKey } from "../months.js";
 import { moment } from "../sample-time.js";
 import { priceList, soldLines, type SampleLine } from "../sample-lines.js";
 import { billTo, DRAFT, ISSUED, lateGroup, VOID } from "./figures.js";
@@ -40,7 +40,7 @@ type Planned = {
 const minDay = (a: string, b: string): string => (a < b ? a : b);
 
 function wonDeals(database: Database, today: string): Deal[] {
-  const first = firstDay(lastMonths(today)[0]!);
+  const first = `${lastMonths(today)[0]!.key}-01`;
   return rows<Deal>(
     database,
     `SELECT deals.*, won.won_at, organizations.name AS organization_name, contacts.name AS contact_name, contacts.email AS contact_email

@@ -42,7 +42,7 @@ import {
 } from "../company/lines.js";
 import { rateText } from "../company/settings.js";
 import * as tax from "../company/tax.js";
-import { lastMonths, firstDay, monthKey } from "../months.js";
+import { lastMonths, monthKey } from "../months.js";
 import * as figures from "./figures.js";
 import { DRAFT, ISSUED, VOID } from "./figures.js";
 
@@ -631,7 +631,7 @@ function money(context: Context): Reply {
   const payments = rows<{ paid_on: string; cents: number; count: number }>(
     database,
     `SELECT paid_on, SUM(amount_cents) AS cents, COUNT(*) AS count FROM payments WHERE paid_on >= ? AND paid_on <= ? GROUP BY paid_on`,
-    firstDay(shown[0]!),
+    `${shown[0]!.key}-01`,
     today,
   );
   for (const payment of payments) {

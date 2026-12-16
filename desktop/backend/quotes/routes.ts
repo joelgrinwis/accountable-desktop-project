@@ -17,6 +17,7 @@ import {
   rows,
   scalar,
   sent,
+  stored,
   update,
   withNames,
   writing,
@@ -37,7 +38,7 @@ import {
 } from "../company/lines.js";
 import { rateText } from "../company/settings.js";
 import * as tax from "../company/tax.js";
-import { changeStage, OPEN_STAGES } from "../crm/rules.js";
+import { changeStage, isOpen } from "../crm/rules.js";
 
 export const MAX_LINES = 100;
 const LINES_MESSAGE = `Keep the quote to ${MAX_LINES} lines or fewer`;
@@ -216,7 +217,7 @@ const refuseUnlessDraft = (quote: QuoteRow): void => {
   if (quote.status !== "draft") throw conflict(cantChange(quote.number as string, quote.status as string));
 };
 const refuseIfClosed = (stage: string, message: string): void => {
-  if (!OPEN_STAGES.includes(stage)) throw conflict(message);
+  if (!isOpen(stage)) throw conflict(message);
 };
 const checkValidUntil = (validUntil: string, quoteDate: string): void => {
   if (validUntil < quoteDate) throw invalid({ valid_until: BEFORE_THE_QUOTE_DATE });
@@ -283,12 +284,10 @@ function addDraft(database: Database, dealId: number, validUntil: string, lines:
     subtotal_cents: subtotal,
     ...added(now),
   });
-  writeLines(database, QUOTE_LINES, id, lines, nowText(now));
+  writeLines(database, QUOTE_LINES, id, lines, stored(now));
   return id;
 }
 
-import { stored } from "../common.js";
-const nowText = stored;
 
 function list(context: Context): Reply {
   const dealId = queryId(context.query, "deal_id");
@@ -383,7 +382,7 @@ function save(context: Context): Reply {
       const lines = linesToSave(context.database, id, values.lines as LineIn[]);
       fields.subtotal_cents = subtotalOf(lines);
       linesChanged = !sameLines(linesOf(context.database, QUOTE_LINES, id), lines);
-      if (linesChanged) writeLines(context.database, QUOTE_LINES, id, lines, nowText(now));
+      if (linesChanged) writeLines(context.database, QUOTE_LINES, id, lines, stored(now));
     }
     const altered = alterations(fields, quote);
     if (Object.keys(altered).length > 0 || linesChanged) {
@@ -443,7 +442,7 @@ function accept(context: Context): Reply {
     update(database, "quotes", "deal_id = ? AND status = 'sent' AND id != ?", { status: "declined", ...decided }, quote.deal_id as number, id);
     update(database, "quotes", "id = ?", { status: "accepted", ...decided }, id);
     const value = Math.floor(((quote.subtotal_cents as number) + 50) / 100);
-    const won = changeStage(database, quote.deal_id as number, "won", { today, now, value });
+    const won = changeStage(database, quote.deal_id as number, "won", { today, now: stored(now), value });
     return ok({
       quote: detail(database, find(database, id)),
       deal: { id: quote.deal_id, name: quote.deal_name, value },

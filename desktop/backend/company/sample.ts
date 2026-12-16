@@ -2,7 +2,7 @@ import type { Database } from "../database.js";
 import { changed, run, update } from "../common.js";
 import * as books from "../books/post.js";
 import type { Clock } from "../http.js";
-import { firstDay, lastMonths } from "../months.js";
+import { lastMonths } from "../months.js";
 import { check } from "./logo.js";
 import { ensureRow } from "./settings.js";
 import { SAMPLE_LOGO } from "./sample-logo.js";
@@ -25,7 +25,7 @@ export const SAMPLE_COMPANY = {
 const SAMPLE_OPENING_BALANCE_CENTS = 4_000_000;
 
 /** The first day of the cash flow's first month, so its balance line covers the whole year. */
-export const openingDay = (today: string): string => firstDay(lastMonths(today)[0]!);
+export const openingDay = (today: string): string => `${lastMonths(today)[0]!.key}-01`;
 
 export function fillCompanySample(database: Database, clock: Clock): void {
   const today = clock.today();
