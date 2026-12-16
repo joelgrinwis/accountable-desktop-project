@@ -1,5 +1,5 @@
 import type { Database } from "./database.js";
-import { type Clock, Router } from "./http.js";
+import { type Clock, type Hold, Router } from "./http.js";
 import { crmRoutes } from "./crm/routes.js";
 import { agingRoutes } from "./aging/routes.js";
 import { billRoutes } from "./bills/routes.js";
@@ -17,6 +17,9 @@ export const USER = {
 /** Each area adds its routes here. */
 const AREAS: ((router: Router) => void)[] = [crmRoutes, billRoutes, booksRoutes, cashFlowRoutes, agingRoutes];
 
+/** Each area adds what holds a deal or an organization here, in the order its dialog lists them. */
+const HOLDS: Hold[] = [{ held: "organizations", table: "bills", column: "organization_id", noun: "bill" }];
+
 export type App = {
   router: Router;
   request: (method: string, url: string, body?: unknown) => Promise<{ status: number; body: unknown }>;
@@ -25,5 +28,8 @@ export type App = {
 export function createApp(database: Database, clock: Clock): App {
   const router = new Router();
   for (const addRoutes of AREAS) addRoutes(router);
-  return { router, request: (method, url, body) => router.dispatch({ database, clock }, method, url, body) };
+  return {
+    router,
+    request: (method, url, body) => router.dispatch({ database, clock, holds: HOLDS }, method, url, body),
+  };
 }

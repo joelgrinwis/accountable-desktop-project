@@ -128,7 +128,13 @@ function addBalances(reply: MonthReply[], shown: Month[], tallies: Map<string, T
 }
 
 function settingsRow(database: Database): Row {
-  return get(database, "SELECT * FROM company_settings WHERE id = 1")!;
+  // A new database has no settings row until the company's sample data or its first save: no opening balance.
+  return (
+    get(database, "SELECT * FROM company_settings WHERE id = 1") ?? {
+      opening_balance_on: null,
+      opening_balance_cents: null,
+    }
+  );
 }
 
 function cashFlow(context: Context): Reply {
