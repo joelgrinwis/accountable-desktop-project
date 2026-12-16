@@ -25,7 +25,8 @@ export type Context = {
 
 export type Clock = { today: () => string; now: () => Date };
 
-export type Reply = { status: number; body: unknown };
+/** An answer: JSON, unless the body is bytes, such as a PDF, which come with the headers that say what they are. */
+export type Reply = { status: number; body: unknown; headers?: Record<string, string> };
 export type Handler = (context: Context) => Reply | Promise<Reply>;
 
 /** An answer with a status other than 200, such as a 404 or a 422 with a message beside each field. */

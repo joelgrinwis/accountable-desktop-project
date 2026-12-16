@@ -1,5 +1,5 @@
 import type { Database } from "./database.js";
-import { type Clock, type Hold, ok, Router } from "./http.js";
+import { type Clock, type Hold, ok, type Reply, Router } from "./http.js";
 import { crmRoutes } from "./crm/routes.js";
 import { settingsRoutes } from "./company/settings.js";
 import { productRoutes } from "./products/routes.js";
@@ -37,7 +37,7 @@ const HOLDS: Hold[] = [
 
 export type App = {
   router: Router;
-  request: (method: string, url: string, body?: unknown) => Promise<{ status: number; body: unknown }>;
+  request: (method: string, url: string, body?: unknown) => Promise<Reply>;
 };
 
 export function createApp(database: Database, clock: Clock, extraHolds: readonly Hold[] = []): App {

@@ -6,14 +6,14 @@ import { fileURLToPath } from "node:url";
 
 import { answerApi } from "./api.js";
 import { startBackend } from "./backend/start.js";
-import { dataActions } from "./data.js";
+import { createDataActions } from "./data.js";
 import { openOutside } from "./links.js";
 import { buildMenu } from "./menu.js";
 
 const SCHEME = "app";
 const HOST = "accountable";
 const here = path.dirname(fileURLToPath(import.meta.url));
-const frontend = path.resolve(here, "../../frontend/dist");
+const frontend = path.resolve(here, "../../../frontend/dist");
 
 // The app opens its own pages and answers its own API on this address, so no network port is open.
 protocol.registerSchemesAsPrivileged([
@@ -83,7 +83,7 @@ void app.whenReady().then(() => {
   session.defaultSession.on("will-download", (_event, item) => {
     item.setSaveDialogOptions({ defaultPath: path.join(app.getPath("downloads"), item.getFilename()) });
   });
-  Menu.setApplicationMenu(buildMenu(dataActions));
+  Menu.setApplicationMenu(buildMenu(createDataActions(() => backend.database)));
   openWindow();
   app.on("activate", () => {
     if (BrowserWindow.getAllWindows().length === 0) openWindow();

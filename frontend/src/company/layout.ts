@@ -1,6 +1,5 @@
-import designsJson from "../../../shared/document-designs.json";
-import fontsJson from "../../../shared/document-fonts.json";
-import type { CompanySettings } from "./settings";
+import designsJson from "../../../shared/document-designs.json" with { type: "json" };
+import fontsJson from "../../../shared/document-fonts.json" with { type: "json" };
 
 // Where everything goes on each page of a quote or an invoice (V24, V26 to V28, Q31), from
 // shared/document-designs.json, in the design, accent color and logo Company settings have.
@@ -130,7 +129,11 @@ export type DocumentValues = {
 export type DocumentLook = Pick<DocumentValues, "design" | "accent" | "logo">;
 
 /** How quotes and invoices look, from Company settings as they are now (B18, V13), as pdf.py's look() gives it. */
-export function look(settings: CompanySettings): DocumentLook {
+export function look(settings: {
+  invoice_design: Design;
+  accent_color: string;
+  logo: { width: number; height: number } | null;
+}): DocumentLook {
   return {
     design: settings.invoice_design,
     accent: settings.accent_color,
