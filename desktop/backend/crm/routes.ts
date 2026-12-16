@@ -1,6 +1,7 @@
 import { ok, type Router } from "../http.js";
 import { dashboardRoutes } from "./dashboard.js";
 import { recordRoutes } from "./records.js";
+import { writeRoutes } from "./writes.js";
 import { ACTIVITY_TYPES, CONTACT_STATUSES, STAGE_NAMES, STAGES, USUAL_PROBABILITY, isOpen } from "./rules.js";
 
 export function crmRoutes(router: Router): void {
@@ -17,5 +18,6 @@ export function crmRoutes(router: Router): void {
     }),
   );
   recordRoutes(router);
+  writeRoutes(router);
   dashboardRoutes(router);
 }

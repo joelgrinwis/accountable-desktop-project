@@ -16,7 +16,7 @@ function count(database: Database, table: string, column: string, id: number): n
 }
 
 /** The kinds of record that hold this one, in the order the areas give them, leaving out any with none. */
-function holding(database: Database, holds: readonly Hold[], held: string, id: number) {
+export function holding(database: Database, holds: readonly Hold[], held: string, id: number) {
   return holds
     .filter((hold) => hold.held === held)
     .map((hold) => ({ noun: hold.noun, count: count(database, hold.table, hold.column, id) }))
@@ -111,6 +111,14 @@ const DEAL_FROM = `deals LEFT JOIN organizations ON deals.organization_id = orga
 
 export function dealReply<T extends Row>(row: T): T & { expected_revenue: number } {
   return { ...row, expected_revenue: expectedRevenue(row.value as number, row.probability as number) };
+}
+
+/** A deal as the board lists it. */
+export function dealRow(database: Database, id: number) {
+  const row = database.prepare(`SELECT ${DEAL_COLUMNS} FROM ${DEAL_FROM} WHERE deals.id = ?`).get(id) as
+    Row | undefined;
+  if (row === undefined) throw new HttpError(404, "Deal not found");
+  return dealReply(row);
 }
 
 export function dealDetail(database: Database, id: number) {

@@ -1,5 +1,5 @@
 import type { Database } from "./database.js";
-import { type Clock, type Hold, Router } from "./http.js";
+import { type Clock, type Hold, ok, Router } from "./http.js";
 import { crmRoutes } from "./crm/routes.js";
 import { agingRoutes } from "./aging/routes.js";
 import { billRoutes } from "./bills/routes.js";
@@ -25,11 +25,13 @@ export type App = {
   request: (method: string, url: string, body?: unknown) => Promise<{ status: number; body: unknown }>;
 };
 
-export function createApp(database: Database, clock: Clock): App {
+export function createApp(database: Database, clock: Clock, extraHolds: readonly Hold[] = []): App {
   const router = new Router();
+  router.get("/api/me", () => ok(USER));
   for (const addRoutes of AREAS) addRoutes(router);
   return {
     router,
-    request: (method, url, body) => router.dispatch({ database, clock, holds: HOLDS }, method, url, body),
+    request: (method, url, body) =>
+      router.dispatch({ database, clock, holds: [...HOLDS, ...extraHolds] }, method, url, body),
   };
 }
