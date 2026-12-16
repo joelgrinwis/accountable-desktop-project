@@ -29,7 +29,7 @@ export function linked(t: TestApp): [number, number] {
 
 /** A deal added through the rules, at the top of its column with its stage's usual probability. */
 export function deal(t: TestApp, name = "Annual support", values: Values = {}): number {
-  const row = { stage: "new", value: 10000, close_date: "2026-12-01", ...values };
+  const row: Values = { stage: "new", value: 10000, close_date: "2026-12-01", ...values };
   return addDeal(
     t.database,
     {

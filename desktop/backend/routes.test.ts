@@ -191,7 +191,7 @@ describe("every route", () => {
         const t = emptyApp();
         const reply = await send(t, method!, withId(pattern!, 1), { [field!]: text });
         expect(reply.status).toBe(422);
-        expect(Object.keys(reply.body.fields as Body)).toContain(field);
+        expect(Object.keys((reply.body as Body).fields as Body)).toContain(field);
       });
     }
   }
@@ -205,7 +205,7 @@ describe("every route", () => {
         `${withId(pattern, 1)}?${new URLSearchParams({ [field]: UNSTORABLE_TEXT["a NUL character"] })}`,
       );
       expect(reply.status).toBe(422);
-      expect(Object.keys(reply.body.fields as Body)).toContain(field);
+      expect(Object.keys((reply.body as Body).fields as Body)).toContain(field);
     });
   }
 

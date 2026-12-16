@@ -2,7 +2,7 @@ import { existsSync, mkdirSync, renameSync, rmSync } from "node:fs";
 import path from "node:path";
 
 import { type App, createApp } from "./app.js";
-import { type Database, openDatabase } from "./database.js";
+import { type Database, inTransaction, openDatabase } from "./database.js";
 import { formatDay } from "./dates.js";
 import type { Clock } from "./http.js";
 import { fillSample } from "./sample.js";
@@ -28,7 +28,8 @@ function buildNewFile(file: string, clock: Clock): void {
   rmSync(building, { force: true });
   const database = openDatabase(building);
   try {
-    fillSample(database, clock);
+    // One transaction, so filling is quick and a start that fails partway leaves nothing.
+    inTransaction(database, () => fillSample(database, clock));
     database.close();
   } catch (error) {
     database.close();

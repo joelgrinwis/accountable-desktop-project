@@ -56,6 +56,34 @@ describe("starting the backend", () => {
     expect(reply.status).toBe(422);
   });
 
+  it("test_a_non_json_body_is_refused", async () => {
+    const { app } = startBackend(":memory:", clock);
+    const reply = await answerApi(
+      app,
+      new Request("app://accountable/api/organizations", { method: "POST", body: "not json" }),
+    );
+    expect([reply.status, await reply.json()]).toEqual([
+      422,
+      { detail: "Check the form.", fields: { body: "Check this field" } },
+    ]);
+  });
+
+  it("test_a_form_post_is_refused", async () => {
+    // The Python server answered 415 to a form; here a body that isn't JSON is refused as a record that isn't one.
+    const { app } = startBackend(":memory:", clock);
+    const reply = await answerApi(
+      app,
+      new Request("app://accountable/api/organizations", {
+        method: "POST",
+        body: "name=Planted",
+        headers: { "content-type": "application/x-www-form-urlencoded" },
+      }),
+    );
+    expect(reply.status).toBe(422);
+    const found = (await app.request("GET", "/api/organizations")).body as { name: string }[];
+    expect(found.map((each) => each.name)).not.toContain("Planted");
+  });
+
   const organizations = (file: string) => {
     const database = openDatabase(file);
     const { n } = database.prepare("SELECT COUNT(*) AS n FROM organizations").get() as { n: number };
