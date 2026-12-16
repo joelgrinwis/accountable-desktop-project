@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 
 import { run } from "../common.js";
 import { writing } from "../common.js";
-import { emptyApp } from "../testing.js";
+import { emptyApp } from "../area-testing.js";
 import { currentSettings, take, type DocumentKind } from "./documents.js";
 import * as tax from "./tax.js";
 

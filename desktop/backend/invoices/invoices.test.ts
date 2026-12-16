@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { USER } from "../app.js";
 import { addDays } from "../common.js";
-import { billing, count, fieldsOf, list, TODAY, type Body } from "../testing.js";
+import { billing, count, fieldsOf, list, TODAY, type Body } from "../area-testing.js";
 
 const ME = { id: USER.id, name: USER.name };
 const ISSUED = "This invoice has been issued, so it can't be changed.";

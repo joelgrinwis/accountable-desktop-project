@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 
 import { USER } from "../app.js";
 import { one } from "../common.js";
-import { billing, emptyApp, fieldsOf, TODAY, type Body, type TestApp } from "../testing.js";
+import { billing, emptyApp, fieldsOf, TODAY, type Body, type TestApp } from "../area-testing.js";
 import { PICTURES } from "./pictures.js";
 import { contrastWithWhite, rateText } from "./settings.js";
 

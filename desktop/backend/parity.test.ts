@@ -20,7 +20,7 @@ const CLOCK: Clock = { today: () => "2026-10-31", now: () => FIXED_NOW };
  * The parts of the API no area has brought over yet. An area takes its line out when its routes are
  * in, and the test fails if a route is in while its line is still here, or the other way round.
  */
-const PENDING = ["/api/aged-balances", "/api/bills", "/api/books", "/api/cash-flow"];
+const PENDING: string[] = [];
 
 /**
  * Answers that can't be the same until another area's sample data or holds are in: bills bring the suppliers
@@ -28,12 +28,8 @@ const PENDING = ["/api/aged-balances", "/api/bills", "/api/books", "/api/cash-fl
  * one of these may differ for now. The area that brings the data takes its entry out, and the test for the
  * entry fails once nothing differs any more, so none stays by mistake.
  */
-const WAITING_FOR_OTHER_AREAS = [
-  {
-    pattern: /^\/api\/organizations(\/\d+(\/timeline|\/delete-impact)?)?$/,
-    waitingFor: "the suppliers and holds of bills",
-  },
-  { pattern: /^\/api\/search$/, waitingFor: "the suppliers of bills, which are organizations" },
+const WAITING_FOR_OTHER_AREAS: { pattern: RegExp; waitingFor: string }[] = [
+  { pattern: /^\/api\/cash-flow(\/expected)?$/, waitingFor: "the CRM's likely deals in the cash flow" },
 ];
 const waitingFor = (url: string) => WAITING_FOR_OTHER_AREAS.find(({ pattern }) => pattern.test(url));
 
@@ -89,7 +85,7 @@ describe("the new backend against the Python backend's recorded answers", () => 
       return (
         method === "GET" &&
         parts.length === wanted.length &&
-        parts.every((part, i) => part === wanted[i] || (part === "{id}" && wanted[i] === "{id}"))
+        parts.every((part, i) => part === wanted[i] || part === "{id}")
       );
     });
   };

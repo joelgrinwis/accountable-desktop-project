@@ -28,6 +28,9 @@ import {
   type Values,
 } from "../common.js";
 import * as v from "../forms.js";
+import { registerCash, registerLabels } from "../registry.js";
+import { INVOICES_CASH } from "./cash.js";
+import { labels as invoiceLabels } from "./labels.js";
 import * as books from "../books/post.js";
 import * as characters from "../company/characters.js";
 import { companyIn, currentSettings, detailsNow, take, type Settings } from "../company/documents.js";
@@ -720,6 +723,8 @@ function money(context: Context): Reply {
 }
 
 export function invoiceRoutes(router: Router): void {
+  registerCash(INVOICES_CASH);
+  registerLabels("invoice", invoiceLabels);
   router.get("/api/invoices/money", money);
   router.get("/api/invoices", list);
   router.add("POST", "/api/invoices", start);

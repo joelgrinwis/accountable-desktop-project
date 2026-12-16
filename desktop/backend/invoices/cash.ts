@@ -1,19 +1,9 @@
 import type { Database } from "../database.js";
 import { addDays, daysBetween, rows, type Row, type Values } from "../common.js";
+import type { Cash, CashItem, Day } from "../registry.js";
 import { ISSUED } from "./figures.js";
 
 /** The invoices' money for the cash flow: the payments received by day, and what is owed on each open invoice. */
-export type Day = { on: string; cents: bigint; count: number };
-export type CashItem = {
-  id: number;
-  name: string;
-  organization: string | null;
-  dueOn: string;
-  paysOn: string;
-  cents: number;
-  daysPaidLate: number | null;
-};
-
 export function moved(database: Database, since: string): Day[] {
   return rows<{ paid_on: string; cents: string; count: number }>(
     database,
@@ -74,3 +64,5 @@ export function expected(database: Database): CashItem[] {
   }
   return items;
 }
+
+export const INVOICES_CASH: Cash = { flow: "in", moved, expected };

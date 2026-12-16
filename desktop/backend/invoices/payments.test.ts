@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { addDays } from "../common.js";
-import { billing, fieldsOf, TODAY, type Body } from "../testing.js";
+import { billing, fieldsOf, TODAY, type Body } from "../area-testing.js";
 
 const TOTAL = 391950; // One annual support plan, $3,600.00, with 8.875% tax.
 

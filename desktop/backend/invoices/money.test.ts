@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { addDays } from "../common.js";
 import { MAX_TOTAL_CENTS } from "../company/tax.js";
-import { emptyApp, TODAY, type Body, type TestApp } from "../testing.js";
+import { emptyApp, TODAY, type Body, type TestApp } from "../area-testing.js";
 
 const MONEY = "/api/invoices/money";
 const MONTHS = ["Nov", "Dec", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"];

@@ -2,6 +2,7 @@ import type { Database } from "./database.js";
 import type { Clock } from "./http.js";
 import { USER } from "./app.js";
 import { fillCrmSample } from "./crm/sample.js";
+import { fillBillsSample } from "./bills/sample.js";
 import { fillCompanySample } from "./company/sample.js";
 import { fillProductSample } from "./products/sample.js";
 import { fillQuoteSample } from "./quotes/sample.js";
@@ -11,6 +12,7 @@ import { fillInvoiceSample } from "./invoices/sample.js";
 const AREA_SAMPLES: ((database: Database, clock: Clock) => void)[] = [
   fillCrmSample,
   fillProductSample,
+  fillBillsSample,
   fillCompanySample,
   fillQuoteSample,
   fillInvoiceSample,

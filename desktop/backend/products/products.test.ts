@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { MAX_CENTS } from "../common.js";
 import { USER } from "../app.js";
-import { emptyApp, fieldsOf, list, NOW_TEXT, type Body, type TestApp } from "../testing.js";
+import { emptyApp, fieldsOf, list, NOW_TEXT, type Body, type TestApp } from "../area-testing.js";
 import { MAX_NAME_LENGTH } from "./routes.js";
 
 const PRODUCTS = "/api/products";

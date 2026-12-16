@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 
 import { MAX_CENTS } from "../common.js";
 import { USER } from "../app.js";
-import { count, emptyApp, fieldsOf, list, PLAINSONG, row, TODAY, type Body, type TestApp } from "../testing.js";
+import { count, emptyApp, fieldsOf, list, PLAINSONG, row, TODAY, type Body, type TestApp } from "../area-testing.js";
 
 const ME = { id: USER.id, name: USER.name };
 const PLAINSONG_ON_A_QUOTE = {
