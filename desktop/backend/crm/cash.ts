@@ -1,6 +1,7 @@
 import type { Database } from "../database.js";
-import { addDays, rows, type Row, type Values } from "../common.js";
+import { addDays, rows } from "../common.js";
 import type { Cash, CashItem } from "../registry.js";
+import type { Row } from "../sql.js";
 import { OPEN_STAGES, expectedRevenue } from "./rules.js";
 
 /**
@@ -11,20 +12,27 @@ import { OPEN_STAGES, expectedRevenue } from "./rules.js";
 function expected(database: Database, settings: Row): CashItem[] {
   const terms = (settings.payment_terms_days as number | undefined) ?? 30;
   const marks = OPEN_STAGES.map(() => "?").join(", ");
-  return rows<Row & Values>(
+  return rows<{
+    id: number;
+    name: string;
+    organization: string | null;
+    close_date: string;
+    value: number;
+    probability: number;
+  }>(
     database,
     `SELECT deals.id, deals.name, organizations.name AS organization, deals.close_date, deals.value, deals.probability
      FROM deals LEFT JOIN organizations ON organizations.id = deals.organization_id
      WHERE deals.stage IN (${marks})`,
     ...OPEN_STAGES,
   ).map((row) => ({
-    id: row.id as number,
-    name: row.name as string,
-    organization: row.organization as string | null,
-    dueOn: row.close_date as string,
-    paysOn: addDays(row.close_date as string, terms),
+    id: row.id,
+    name: row.name,
+    organization: row.organization,
+    dueOn: row.close_date,
+    paysOn: addDays(row.close_date, terms),
     // Whole dollars, in cents as the rest of the cash flow is.
-    cents: expectedRevenue(row.value as number, row.probability as number) * 100,
+    cents: expectedRevenue(row.value, row.probability) * 100,
     daysPaidLate: null,
   }));
 }

@@ -119,7 +119,7 @@ describe("saving a draft", () => {
   it("test_lines_keep_their_order_and_a_removed_one_goes", async () => {
     const b = await billing();
     const draft = await b.draft();
-    const names = ["Training day", "Pro license", "Annual support plan"];
+    const names = ["Training day", "Pro license", "Annual support plan"] as const;
     const saved = (await b.t.patch(path(draft), { lines: names.map((name) => b.line(name)) })).body;
     expect(linesOf(saved).map((line) => line.name)).toEqual(names);
     const [first, , last] = linesOf(saved) as [Body, Body, Body];

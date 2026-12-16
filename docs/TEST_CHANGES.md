@@ -15,6 +15,7 @@ Python files moved to `desktop/backend/products/products.test.ts`, `quotes/quote
 - `crm/writes.test.ts` (CRM thread): `deletes one, taking its contacts' link away…` deletes organization 2 instead of 1, because the sample invoices now hold organization 1.
 - `search.test.ts`: `is not part of the app until the products area brings its kind` became `is part of the app, with the products' kind after the CRM's`, as products now registers the search.
 - A DELETE on a path with no route answers 404 where Python answered 405.
+- `parity.test.ts`: the cash-flow entry left WAITING_FOR_OTHER_AREAS, as the CRM's likely deals are in.
 
 ### Removed
 
