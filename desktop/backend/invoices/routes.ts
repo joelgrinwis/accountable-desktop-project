@@ -80,7 +80,8 @@ export const DRAFT_HAS_NO_PDF = "A draft has no PDF. Issue it first.";
 const quoteNotAccepted = (number: string): string => `${number} hasn't been accepted, so it can't be invoiced.`;
 const quoteHasAnInvoice = (number: string, invoice: string | null): string =>
   `${number} already has ${invoice ? `an invoice, ${invoice}` : "a draft invoice"}.`;
-const quoteDealNotWon = (number: string): string => `This deal is no longer won. Move it back to Won to invoice ${number}.`;
+const quoteDealNotWon = (number: string): string =>
+  `This deal is no longer won. Move it back to Won to invoice ${number}.`;
 
 export const FIELD_MESSAGES: Record<string, string> = {
   bill_to: BILL_TO_TOO_LONG,
@@ -98,7 +99,8 @@ export const FIELD_MESSAGES: Record<string, string> = {
 const METHODS = ["bank_transfer", "card", "check", "cash", "other"];
 
 const billToFits = (value: string | null): boolean =>
-  value === null || (v.length(value) <= MAX_BILL_TO_CHARACTERS && (value.match(/\n/g)?.length ?? 0) < MAX_BILL_TO_LINES);
+  value === null ||
+  (v.length(value) <= MAX_BILL_TO_CHARACTERS && (value.match(/\n/g)?.length ?? 0) < MAX_BILL_TO_LINES);
 const descriptionFits = (value: string | null): boolean => value === null || v.length(value) <= MAX_DESCRIPTION;
 
 function atMost(count: number, message: string): v.Check {
@@ -124,7 +126,9 @@ const DRAFT_LINE: v.Spec = {
 };
 const DRAFT_SPEC: v.Spec = {
   bill_to: { check: billToCheck },
-  lines: { check: v.list("lines", DRAFT_LINE, FIELD_MESSAGES, { max: MAX_LINES, message: TOO_MANY_LINES, before: true }) },
+  lines: {
+    check: v.list("lines", DRAFT_LINE, FIELD_MESSAGES, { max: MAX_LINES, message: TOO_MANY_LINES, before: true }),
+  },
 };
 const NEW_INVOICE: v.Spec = { deal_id: { check: v.id, required: true } };
 
@@ -171,7 +175,10 @@ export function getRow(database: Database, id: number): InvoiceRow {
 }
 
 function organization(row: InvoiceRow) {
-  const [id, name] = row.status === DRAFT ? [row.deal_organization_id, row.deal_organization_name] : [row.organization_id, row.organization_name];
+  const [id, name] =
+    row.status === DRAFT
+      ? [row.deal_organization_id, row.deal_organization_name]
+      : [row.organization_id, row.organization_name];
   return id === null ? null : { id, name };
 }
 
@@ -225,18 +232,30 @@ export function detail(database: Database, invoiceId: number, today: string) {
   const figuresOf = documentFigures(lines, rate);
   let totals = figuresOf.totals;
   if (row.status !== DRAFT) {
-    totals = { subtotal_cents: row.subtotal_cents as number, tax_cents: row.tax_cents as number, total_cents: row.total_cents as number };
+    totals = {
+      subtotal_cents: row.subtotal_cents as number,
+      tax_cents: row.tax_cents as number,
+      total_cents: row.total_cents as number,
+    };
   }
   const paidCents = paid.reduce((sum, payment) => sum + payment.amount_cents, 0);
   const fields = rowFields(row, totals.total_cents, paidCents, today);
-  const quote = row.quote_id === null ? null : one<Row & Values>(database, "SELECT * FROM quotes WHERE id = ?", row.quote_id as number)!;
+  const quote =
+    row.quote_id === null
+      ? null
+      : one<Row & Values>(database, "SELECT * FROM quotes WHERE id = ?", row.quote_id as number)!;
   return {
     ...fields,
     ...authorship(row),
     status: row.status,
     days_late: figures.daysLate(fields.shows_as, row.due_date as string | null, today),
     deal_stage: row.deal_stage,
-    quote: quote && { id: quote.id, number: quote.number, tax_label: quote.tax_label, tax_rate: rateText(quote.tax_rate as number) },
+    quote: quote && {
+      id: quote.id,
+      number: quote.number,
+      tax_label: quote.tax_label,
+      tax_rate: rateText(quote.tax_rate as number),
+    },
     company: companyIn(details),
     tax_label: details.tax_label,
     tax_rate: rateText(rate),
@@ -282,8 +301,14 @@ function list(context: Context): Reply {
   const quoteId = queryId(context.query, "quote_id");
   const where: string[] = [];
   const params: number[] = [];
-  if (dealId !== null) (where.push("invoices.deal_id = ?"), params.push(dealId));
-  if (quoteId !== null) (where.push("invoices.quote_id = ?"), params.push(quoteId));
+  if (dealId !== null) {
+    where.push("invoices.deal_id = ?");
+    params.push(dealId);
+  }
+  if (quoteId !== null) {
+    where.push("invoices.quote_id = ?");
+    params.push(quoteId);
+  }
   if (organizationId !== null) {
     where.push("(invoices.organization_id = ? OR (invoices.status = 'draft' AND deals.organization_id = ?))");
     params.push(organizationId, organizationId);
@@ -301,7 +326,8 @@ function list(context: Context): Reply {
   const rate = currentSettings(context.database).tax_rate;
   return ok(
     invoices.map((row) => {
-      const total = row.status === DRAFT ? tax.onSubtotal(row.subtotal as number, rate).total_cents : (row.total_cents as number);
+      const total =
+        row.status === DRAFT ? tax.onSubtotal(row.subtotal as number, rate).total_cents : (row.total_cents as number);
       return rowFields(row, total, row.paid as number, context.clock.today());
     }),
   );
@@ -323,7 +349,11 @@ function start(context: Context): Reply {
     const id = insert(context.database, "invoices", {
       deal_id: deal.id,
       status: DRAFT,
-      bill_to: figures.billTo(deal.organization_name as string | null, deal.contact_name as string | null, deal.contact_email as string | null),
+      bill_to: figures.billTo(
+        deal.organization_name as string | null,
+        deal.contact_name as string | null,
+        deal.contact_email as string | null,
+      ),
       ...added(now),
     });
     return { status: 201, body: detail(context.database, id, today) };
@@ -360,7 +390,10 @@ function startFromQuote(context: Context): Reply {
       ),
       ...added(now),
     });
-    const copied = linesOf(database, { table: "quote_lines", document: "quote_id" }, quoteId).map((row) => ({ ...savedLine(row), id: null }));
+    const copied = linesOf(database, { table: "quote_lines", document: "quote_id" }, quoteId).map((row) => ({
+      ...savedLine(row),
+      id: null,
+    }));
     writeLines(database, INVOICE_LINES, id, copied, stored(now));
     return { status: 201, body: detail(database, id, today) };
   });
@@ -372,16 +405,30 @@ function draftOf(database: Database, id: number): InvoiceRow {
   return row;
 }
 
-type DraftLineIn = { id?: number | null; product_id?: number | null; description?: string | null; quantity?: number; unit_price_cents?: number };
+type DraftLineIn = {
+  id?: number | null;
+  product_id?: number | null;
+  description?: string | null;
+  quantity?: number;
+  unit_price_cents?: number;
+};
 
 function resolvedLines(database: Database, invoiceId: number, sentLines: DraftLineIn[]): LineToSave[] {
   const saved = new Map(linesOf(database, INVOICE_LINES, invoiceId).map((row) => [row.id, row]));
   const wanted = [
-    ...new Set(sentLines.filter((line) => !(line.id != null && saved.has(line.id)) && line.product_id != null).map((line) => line.product_id!)),
+    ...new Set(
+      sentLines
+        .filter((line) => !(line.id != null && saved.has(line.id)) && line.product_id != null)
+        .map((line) => line.product_id!),
+    ),
   ];
   const onThePriceList = new Map(
     wanted.length
-      ? rows<Row & Values>(database, `SELECT * FROM products WHERE active = 1 AND id IN (${wanted.map(() => "?").join(",")})`, ...wanted).map((row) => [row.id, row])
+      ? rows<Row & Values>(
+          database,
+          `SELECT * FROM products WHERE active = 1 AND id IN (${wanted.map(() => "?").join(",")})`,
+          ...wanted,
+        ).map((row) => [row.id, row])
       : [],
   );
   const resolved: LineToSave[] = [];
@@ -438,13 +485,15 @@ function checkText(billTo: string | null, lines: LineToSave[]): void {
 function saveDraftBody(database: Database, draft: InvoiceRow, body: Values, now: Date): void {
   const sentFields: Values = "bill_to" in body ? { bill_to: body.bill_to } : {};
   const savedLines = linesOf(database, INVOICE_LINES, draft.id);
-  const lines = "lines" in body ? resolvedLines(database, draft.id, body.lines as DraftLineIn[]) : savedLines.map(savedLine);
+  const lines =
+    "lines" in body ? resolvedLines(database, draft.id, body.lines as DraftLineIn[]) : savedLines.map(savedLine);
   if (tax.subtotal(lines) > tax.MAX_SUBTOTAL_CENTS) throw invalid({ subtotal: tax.SUBTOTAL_MESSAGE });
   checkText(("bill_to" in sentFields ? sentFields.bill_to : draft.bill_to) as string | null, lines);
   const altered = alterations(sentFields, draft);
   const linesAltered = !sameLines(savedLines, lines);
   if (linesAltered) writeLines(database, INVOICE_LINES, draft.id, lines, stored(now));
-  if (Object.keys(altered).length > 0 || linesAltered) update(database, "invoices", "id = ?", { ...altered, ...changed(now) }, draft.id);
+  if (Object.keys(altered).length > 0 || linesAltered)
+    update(database, "invoices", "id = ?", { ...altered, ...changed(now) }, draft.id);
 }
 
 function saveDraft(context: Context): Reply {
@@ -479,7 +528,8 @@ function refuseWhatCantBeIssued(draft: InvoiceRow, lines: Row[], settings: Setti
   if (!draft.bill_to) problems.bill_to = BILL_TO_BLANK;
   if (lines.length === 0) problems.lines = NO_LINES;
   const company = companyProblem(settings);
-  if (lines.length > 0 && tax.totals(lines as unknown as tax.Amounted[], settings.tax_rate).total_cents === 0) problems.form = NOTHING_TO_PAY;
+  if (lines.length > 0 && tax.totals(lines as unknown as tax.Amounted[], settings.tax_rate).total_cents === 0)
+    problems.form = NOTHING_TO_PAY;
   else if (draft.deal_organization_id === null) problems.form = NO_ORGANIZATION;
   else if (company) problems.form = company;
   if (Object.keys(problems).length > 0) throw invalid(problems);
@@ -543,7 +593,13 @@ function voidRoute(context: Context): Reply {
     if (row.status === DRAFT) throw refuse(DRAFTS_ARENT_VOIDED);
     if (row.status === VOID) throw refuse(ALREADY_VOID);
     if (scalar(database, "SELECT COUNT(*) FROM payments WHERE invoice_id = ?", id)) throw refuse(HAS_PAYMENTS);
-    update(database, "invoices", "id = ?", { status: VOID, voided_by: added(now).created_by, voided_at: stored(now), ...changed(now) }, id);
+    update(
+      database,
+      "invoices",
+      "id = ?",
+      { status: VOID, voided_by: added(now).created_by, voided_at: stored(now), ...changed(now) },
+      id,
+    );
     books.reverse(database, books.invoiceSource(id), { event: "invoice_voided", now });
     return ok(detail(database, id, today));
   });
@@ -558,7 +614,8 @@ function deleteDraft(context: Context): Reply {
   });
 }
 
-const dollars = (cents: number): string => `$${Math.floor(cents / 100).toLocaleString("en-US")}.${String(cents % 100).padStart(2, "0")}`;
+const dollars = (cents: number): string =>
+  `$${Math.floor(cents / 100).toLocaleString("en-US")}.${String(cents % 100).padStart(2, "0")}`;
 
 function recordPayment(context: Context): Reply {
   const id = pathId(context.params.invoice_id, "invoice_id");
@@ -571,7 +628,8 @@ function recordPayment(context: Context): Reply {
     const paid = scalar(database, "SELECT COALESCE(SUM(amount_cents), 0) FROM payments WHERE invoice_id = ?", id) ?? 0;
     const owed = figures.owed(invoice.status as string, invoice.total_cents as number, paid);
     const problems: Record<string, string> = {};
-    for (const field of ["paid_on", "amount_cents", "method"]) if (!(field in body)) problems[field] = FIELD_MESSAGES[field]!;
+    for (const field of ["paid_on", "amount_cents", "method"])
+      if (!(field in body)) problems[field] = FIELD_MESSAGES[field]!;
     const paidOn = body.paid_on as string | undefined;
     const cents = body.amount_cents as number | undefined;
     if (paidOn !== undefined && paidOn > today) problems.paid_on = DATE_IN_FUTURE;
@@ -587,7 +645,14 @@ function recordPayment(context: Context): Reply {
       created_by: added(now).created_by,
       created_at: stored(now),
     });
-    books.paymentRecorded(database, { paymentId, invoiceId: id, on: paidOn!, cents: cents!, number: invoice.number as string, now });
+    books.paymentRecorded(database, {
+      paymentId,
+      invoiceId: id,
+      on: paidOn!,
+      cents: cents!,
+      number: invoice.number as string,
+      now,
+    });
     return { status: 201, body: detail(database, id, today) };
   });
 }
@@ -627,7 +692,9 @@ function money(context: Context): Reply {
     }
   }
   const shown = lastMonths(today);
-  const byMonth = new Map(shown.map((month) => [month.key, { month: month.key, label: month.label, cents: 0, count: 0 }]));
+  const byMonth = new Map(
+    shown.map((month) => [month.key, { month: month.key, label: month.label, cents: 0, count: 0 }]),
+  );
   const payments = rows<{ paid_on: string; cents: number; count: number }>(
     database,
     `SELECT paid_on, SUM(amount_cents) AS cents, COUNT(*) AS count FROM payments WHERE paid_on >= ? AND paid_on <= ? GROUP BY paid_on`,

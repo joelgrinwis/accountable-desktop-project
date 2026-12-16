@@ -57,7 +57,8 @@ export function linesOf(database: Database, where: LinesTable, documentId: numbe
   return rows(database, `SELECT * FROM ${where.table} WHERE ${where.document} = ? ORDER BY position`, documentId);
 }
 
-const written = (line: LineToSave): string => JSON.stringify([line.id, line.product_id, line.name, line.description, line.quantity, line.unit_price_cents]);
+const written = (line: LineToSave): string =>
+  JSON.stringify([line.id, line.product_id, line.name, line.description, line.quantity, line.unit_price_cents]);
 
 /** Whether saving these lines would leave them as they are, so the save isn't a change. */
 export function sameLines(saved: Row[], lines: LineToSave[]): boolean {
@@ -65,7 +66,13 @@ export function sameLines(saved: Row[], lines: LineToSave[]): boolean {
 }
 
 /** Removes the lines left out, saves the kept ones in their new places, and adds the new ones. */
-export function writeLines(database: Database, where: LinesTable, documentId: number, lines: LineToSave[], stamp: string): void {
+export function writeLines(
+  database: Database,
+  where: LinesTable,
+  documentId: number,
+  lines: LineToSave[],
+  stamp: string,
+): void {
   const kept = lines.filter((line) => line.id !== null).map((line) => line.id as number);
   run(
     database,
@@ -75,7 +82,13 @@ export function writeLines(database: Database, where: LinesTable, documentId: nu
   );
   const stampColumn = where.table === "quote_lines" ? { updated_at: stamp } : {};
   for (const [index, line] of lines.entries()) {
-    const values = { position: index + 1, description: line.description, quantity: line.quantity, unit_price_cents: line.unit_price_cents, ...stampColumn };
+    const values = {
+      position: index + 1,
+      description: line.description,
+      quantity: line.quantity,
+      unit_price_cents: line.unit_price_cents,
+      ...stampColumn,
+    };
     if (line.id !== null) update(database, where.table, "id = ?", values, line.id);
     else
       insert(database, where.table, {

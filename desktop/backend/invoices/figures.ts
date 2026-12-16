@@ -25,7 +25,13 @@ export function daysPastDue(dueDate: string, today: string): number {
   return Math.max(daysBetween(today, dueDate), 0);
 }
 
-export function showsAs(status: string, totalCents: number | null, paidCents: number, dueDate: string | null, today: string): ShowsAs {
+export function showsAs(
+  status: string,
+  totalCents: number | null,
+  paidCents: number,
+  dueDate: string | null,
+  today: string,
+): ShowsAs {
   if (status === DRAFT || totalCents === null || dueDate === null) return "draft";
   if (status === VOID) return "void";
   if (paidCents >= totalCents) return "paid";
@@ -46,6 +52,8 @@ export function lateGroup(dueDate: string, today: string): LateGroup {
 
 /** The organization's name, then Attn: and the main contact's name, then their email, each on its own line. */
 export function billTo(organization: string | null, contact: string | null, email: string | null): string | null {
-  const parts = [organization, contact ? `Attn: ${contact}` : null, email].filter((part): part is string => Boolean(part));
+  const parts = [organization, contact ? `Attn: ${contact}` : null, email].filter((part): part is string =>
+    Boolean(part),
+  );
   return parts.length ? parts.join("\n") : null;
 }

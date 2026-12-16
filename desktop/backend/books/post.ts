@@ -19,27 +19,35 @@ export const paymentSource = (paymentId: number, invoiceId: number): Source => (
   path: `/invoices/${invoiceId}`,
 });
 
+type Entry = {
+  on: string;
+  now: Date;
+};
+
 export function invoiceIssued(
-  _database: Database,
-  _entry: {
+  database: Database,
+  entry: Entry & {
     invoiceId: number;
-    on: string;
     subtotalCents: number;
     taxCents: number;
     totalCents: number;
     number: string;
-    now: Date;
   },
-): void {}
+): void {
+  void [database, entry];
+}
 
 export function paymentRecorded(
-  _database: Database,
-  _entry: { paymentId: number; invoiceId: number; on: string; cents: number; number: string; now: Date },
-): void {}
+  database: Database,
+  entry: Entry & { paymentId: number; invoiceId: number; cents: number; number: string },
+): void {
+  void [database, entry];
+}
 
-export function reverse(_database: Database, _source: Source, _change: { event: string; now: Date }): void {}
+export function reverse(database: Database, source: Source, change: { event: string; now: Date }): void {
+  void [database, source, change];
+}
 
-export function openingBalance(
-  _database: Database,
-  _entry: { on: string; cents: number; now: Date; event?: string },
-): void {}
+export function openingBalance(database: Database, entry: Entry & { cents: number; event?: string }): void {
+  void [database, entry];
+}

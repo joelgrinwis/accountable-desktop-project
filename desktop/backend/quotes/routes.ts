@@ -87,7 +87,13 @@ const CREATE: v.Spec = {
 };
 const UPDATE: v.Spec = { valid_until: { check: v.isoDate }, lines: { check: lines } };
 
-type LineIn = { id?: number | null; product_id?: number | null; description?: string | null; quantity: number; unit_price_cents: number };
+type LineIn = {
+  id?: number | null;
+  product_id?: number | null;
+  description?: string | null;
+  quantity: number;
+  unit_price_cents: number;
+};
 type QuoteRow = Row & Values;
 
 const VALID_FOR_DAYS = 30;
@@ -136,7 +142,9 @@ export function fixedDetails(database: Database, dealId: number): Values {
 }
 
 function detailsOf(database: Database, quote: QuoteRow): Values {
-  return quote.status !== "draft" ? quote : { ...detailsNow(currentSettings(database)), ...whoNow(quote as unknown as WhoNow) };
+  return quote.status !== "draft"
+    ? quote
+    : { ...detailsNow(currentSettings(database)), ...whoNow(quote as unknown as WhoNow) };
 }
 
 function shown(details: Values) {
@@ -225,10 +233,14 @@ const checkValidUntil = (validUntil: string, quoteDate: string): void => {
 
 function linesToSave(database: Database, quoteId: number | null, sentLines: LineIn[]): LineToSave[] {
   const current = new Map(quoteId === null ? [] : linesOf(database, QUOTE_LINES, quoteId).map((row) => [row.id, row]));
-  const wanted = [...new Set(sentLines.filter((line) => line.id == null && line.product_id != null).map((line) => line.product_id!))];
+  const wanted = [
+    ...new Set(sentLines.filter((line) => line.id == null && line.product_id != null).map((line) => line.product_id!)),
+  ];
   const found = new Map(
     wanted.length
-      ? rows(database, `SELECT * FROM products WHERE id IN (${wanted.map(() => "?").join(",")})`, ...wanted).map((row) => [row.id, row])
+      ? rows(database, `SELECT * FROM products WHERE id IN (${wanted.map(() => "?").join(",")})`, ...wanted).map(
+          (row) => [row.id, row],
+        )
       : [],
   );
   const problems: Record<string, string> = {};
@@ -273,7 +285,14 @@ function subtotalOf(lines: LineToSave[]): number {
   return subtotal;
 }
 
-function addDraft(database: Database, dealId: number, validUntil: string, lines: LineToSave[], today: string, now: Date): number {
+function addDraft(
+  database: Database,
+  dealId: number,
+  validUntil: string,
+  lines: LineToSave[],
+  today: string,
+  now: Date,
+): number {
   const subtotal = subtotalOf(lines);
   const id = insert(database, "quotes", {
     number: take(database, "quote").number,
@@ -288,14 +307,19 @@ function addDraft(database: Database, dealId: number, validUntil: string, lines:
   return id;
 }
 
-
 function list(context: Context): Reply {
   const dealId = queryId(context.query, "deal_id");
   const organizationId = queryId(context.query, "organization_id");
   const where: string[] = [];
   const params: number[] = [];
-  if (dealId !== null) (where.push("quotes.deal_id = ?"), params.push(dealId));
-  if (organizationId !== null) (where.push("deals.organization_id = ?"), params.push(organizationId));
+  if (dealId !== null) {
+    where.push("quotes.deal_id = ?");
+    params.push(dealId);
+  }
+  if (organizationId !== null) {
+    where.push("deals.organization_id = ?");
+    params.push(organizationId);
+  }
   const quotes = rows<Row & Values>(
     context.database,
     `SELECT quotes.*, deals.name AS deal_name, deals.stage AS deal_stage, deals.organization_id,
@@ -308,7 +332,10 @@ function list(context: Context): Reply {
   const rateNow = currentSettings(context.database).tax_rate;
   return ok(
     quotes.map((row) => {
-      const sums = tax.onSubtotal(row.subtotal_cents as number, row.status === "draft" ? rateNow : (row.tax_rate as number));
+      const sums = tax.onSubtotal(
+        row.subtotal_cents as number,
+        row.status === "draft" ? rateNow : (row.tax_rate as number),
+      );
       return {
         id: row.id,
         number: row.number,
@@ -414,9 +441,16 @@ function decline(context: Context): Reply {
   const { today, now } = moment(context.clock);
   return writing(context.database, () => {
     const quote = find(context.database, id);
-    if (quote.status !== "draft" && quote.status !== "sent") throw conflict(cantChange(quote.number as string, quote.status as string));
+    if (quote.status !== "draft" && quote.status !== "sent")
+      throw conflict(cantChange(quote.number as string, quote.status as string));
     const fixed = quote.status === "draft" ? fixedDetails(context.database, quote.deal_id as number) : {};
-    update(context.database, "quotes", "id = ?", { status: "declined", decided_on: today, ...fixed, ...changed(now) }, id);
+    update(
+      context.database,
+      "quotes",
+      "id = ?",
+      { status: "declined", decided_on: today, ...fixed, ...changed(now) },
+      id,
+    );
     return ok(detail(context.database, find(context.database, id)));
   });
 }
@@ -430,7 +464,11 @@ function accept(context: Context): Reply {
     if (quote.status === "draft") throw conflict(notSentYet(quote.number as string));
     if (quote.status !== "sent") throw conflict(cantChange(quote.number as string, quote.status as string));
     refuseIfClosed(quote.deal_stage as string, DEAL_CLOSED_FOR_ACCEPTING);
-    const accepted = scalar<string>(database, "SELECT number FROM quotes WHERE deal_id = ? AND status = 'accepted'", quote.deal_id as number);
+    const accepted = scalar<string>(
+      database,
+      "SELECT number FROM quotes WHERE deal_id = ? AND status = 'accepted'",
+      quote.deal_id as number,
+    );
     if (accepted !== null) throw conflict(alreadyAccepted(accepted));
     const declined = rows<{ number: string }>(
       database,
@@ -439,7 +477,14 @@ function accept(context: Context): Reply {
       id,
     ).map((row) => row.number);
     const decided = { decided_on: today, ...changed(now) };
-    update(database, "quotes", "deal_id = ? AND status = 'sent' AND id != ?", { status: "declined", ...decided }, quote.deal_id as number, id);
+    update(
+      database,
+      "quotes",
+      "deal_id = ? AND status = 'sent' AND id != ?",
+      { status: "declined", ...decided },
+      quote.deal_id as number,
+      id,
+    );
     update(database, "quotes", "id = ?", { status: "accepted", ...decided }, id);
     const value = Math.floor(((quote.subtotal_cents as number) + 50) / 100);
     const won = changeStage(database, quote.deal_id as number, "won", { today, now: stored(now), value });
@@ -458,7 +503,14 @@ function copy(context: Context): Reply {
     const original = find(context.database, id);
     refuseIfClosed(original.deal_stage as string, DEAL_CLOSED_FOR_NEW);
     const lines = linesOf(context.database, QUOTE_LINES, id).map((row) => ({ ...savedLine(row), id: null }));
-    const copyId = addDraft(context.database, original.deal_id as number, addDays(today, VALID_FOR_DAYS), lines, today, now);
+    const copyId = addDraft(
+      context.database,
+      original.deal_id as number,
+      addDays(today, VALID_FOR_DAYS),
+      lines,
+      today,
+      now,
+    );
     return { status: 201, body: detail(context.database, find(context.database, copyId)) };
   });
 }

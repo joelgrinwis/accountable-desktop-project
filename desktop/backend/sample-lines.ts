@@ -60,9 +60,14 @@ const price = (product: Row): number => product.unit_price_cents as number;
 /** The number's bundle, its first quantity grown to bring the subtotal up to the target without passing it. */
 export function linesToward(list: PriceList, number: number, targetCents: number): SampleLine[] {
   for (let turn = 0; turn < BUNDLES.length; turn++) {
-    const bundle = BUNDLES[(number + turn) % BUNDLES.length]!.map(([name, quantity]) => [list.get(name)!, quantity] as [Row, number]);
+    const bundle = BUNDLES[(number + turn) % BUNDLES.length]!.map(
+      ([name, quantity]) => [list.get(name)!, quantity] as [Row, number],
+    );
     const [[first], ...rest] = [bundle[0]!, ...bundle.slice(1)];
-    while (rest.length > 1 && price(first) + rest.reduce((sum, [product, quantity]) => sum + price(product) * quantity, 0) > targetCents) {
+    while (
+      rest.length > 1 &&
+      price(first) + rest.reduce((sum, [product, quantity]) => sum + price(product) * quantity, 0) > targetCents
+    ) {
       const candidates = rest.slice(0, -1);
       let biggest = candidates[0]!;
       for (const each of candidates) if (price(each[0]) * each[1] > price(biggest[0]) * biggest[1]) biggest = each;

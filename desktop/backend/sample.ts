@@ -8,7 +8,13 @@ import { fillQuoteSample } from "./quotes/sample.js";
 import { fillInvoiceSample } from "./invoices/sample.js";
 
 /** Each area's sample data, in the order the Python backend put it in: later areas point at earlier ones. */
-const AREA_SAMPLES: ((database: Database, clock: Clock) => void)[] = [fillCrmSample, fillProductSample, fillCompanySample, fillQuoteSample, fillInvoiceSample];
+const AREA_SAMPLES: ((database: Database, clock: Clock) => void)[] = [
+  fillCrmSample,
+  fillProductSample,
+  fillCompanySample,
+  fillQuoteSample,
+  fillInvoiceSample,
+];
 
 /** The one user, so every record has someone who added it. */
 export function addUser(database: Database, now: Date): void {

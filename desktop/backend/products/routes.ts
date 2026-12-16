@@ -123,7 +123,8 @@ function edit(context: Context): Reply {
       checkName(context, altered.name, id);
       altered.name_key = nameKey(altered.name);
     }
-    if (Object.keys(altered).length > 0) update(context.database, "products", "id = ?", { ...altered, ...changed(now) }, id);
+    if (Object.keys(altered).length > 0)
+      update(context.database, "products", "id = ?", { ...altered, ...changed(now) }, id);
     return ok(detail(find(context, id)));
   });
 }
@@ -131,7 +132,9 @@ function edit(context: Context): Reply {
 export function productRoutes(router: Router): void {
   router.get("/api/products", list);
   router.add("POST", "/api/products", add);
-  router.get("/api/products/{product_id}", (context) => ok(detail(find(context, pathId(context.params.product_id, "product_id")))));
+  router.get("/api/products/{product_id}", (context) =>
+    ok(detail(find(context, pathId(context.params.product_id, "product_id")))),
+  );
   router.add("PATCH", "/api/products/{product_id}", edit);
 }
 

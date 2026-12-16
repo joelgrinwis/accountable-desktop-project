@@ -75,7 +75,8 @@ function thousandthsOfText(text: string): number {
 function thousandths(value: unknown): number {
   if (typeof value === "string") return thousandthsOfText(value.trim());
   if (typeof value === "number") {
-    if (!Number.isFinite(value) || value < 0 || Object.is(value, -0) || value > MAX_RATE) return refuse(RATE_RANGE_MESSAGE);
+    if (!Number.isFinite(value) || value < 0 || Object.is(value, -0) || value > MAX_RATE)
+      return refuse(RATE_RANGE_MESSAGE);
     const written = String(value);
     return written.includes("e") ? refuse(RATE_DECIMALS_MESSAGE) : thousandthsOfText(written);
   }
@@ -84,7 +85,9 @@ function thousandths(value: unknown): number {
 
 export function rateText(thousandthsOfPercent: number): string {
   const whole = Math.floor(thousandthsOfPercent / PER_PERCENT);
-  const places = String(thousandthsOfPercent % PER_PERCENT).padStart(3, "0").replace(/0+$/, "");
+  const places = String(thousandthsOfPercent % PER_PERCENT)
+    .padStart(3, "0")
+    .replace(/0+$/, "");
   return places ? `${whole}.${places}` : String(whole);
 }
 
@@ -103,7 +106,11 @@ function linear(channel: number): number {
 }
 
 export function contrastWithWhite(color: string): number {
-  const [red, green, blue] = [1, 3, 5].map((start) => parseInt(color.slice(start, start + 2), 16)) as [number, number, number];
+  const [red, green, blue] = [1, 3, 5].map((start) => parseInt(color.slice(start, start + 2), 16)) as [
+    number,
+    number,
+    number,
+  ];
   return 1.05 / (0.2126 * linear(red) + 0.7152 * linear(green) + 0.0722 * linear(blue) + 0.05);
 }
 
@@ -123,7 +130,8 @@ const email: v.Check = (value) => {
 
 const logoFile: v.Check = (value) => {
   if (value === null) return null;
-  if (typeof value !== "string" || value.length % 4 !== 0 || !/^[A-Za-z0-9+/]*={0,2}$/.test(value)) return refuse(LOGO_MESSAGE);
+  if (typeof value !== "string" || value.length % 4 !== 0 || !/^[A-Za-z0-9+/]*={0,2}$/.test(value))
+    return refuse(LOGO_MESSAGE);
   return Buffer.from(value, "base64");
 };
 
@@ -159,7 +167,7 @@ const SPEC: v.Spec = {
 type SettingsRow = Row & Values;
 
 function read(database: Database): SettingsRow {
-  scalar(database, "SELECT 1 FROM company_settings WHERE id = 1") ?? ensureRow(database);
+  if (scalar(database, "SELECT 1 FROM company_settings WHERE id = 1") === null) ensureRow(database);
   return one<SettingsRow>(
     database,
     `SELECT company_settings.*, users.name AS updated_by_name, users.email AS updated_by_email,
@@ -255,11 +263,18 @@ function refuseWhatBreaksTheRules(database: Database, saved: SettingsRow, fields
 }
 
 function postOpeningBalance(database: Database, before: SettingsRow, after: SettingsRow, now: Date): void {
-  if (before.opening_balance_cents === after.opening_balance_cents && before.opening_balance_on === after.opening_balance_on) return;
+  if (
+    before.opening_balance_cents === after.opening_balance_cents &&
+    before.opening_balance_on === after.opening_balance_on
+  )
+    return;
   const had = before.opening_balance_cents !== null;
   const has = after.opening_balance_cents !== null;
   if (had) {
-    books.reverse(database, books.OPENING_BALANCE_SOURCE, { event: has ? "opening_balance_changed" : "opening_balance_cleared", now });
+    books.reverse(database, books.OPENING_BALANCE_SOURCE, {
+      event: has ? "opening_balance_changed" : "opening_balance_cleared",
+      now,
+    });
   }
   if (has) {
     books.openingBalance(database, {
@@ -289,7 +304,10 @@ function save(context: Context): Reply {
 }
 
 function logo(context: Context): Reply {
-  const found = one<{ id: number; image: Uint8Array; media_type: string }>(context.database, "SELECT id, image, media_type FROM company_logo");
+  const found = one<{ id: number; image: Uint8Array; media_type: string }>(
+    context.database,
+    "SELECT id, image, media_type FROM company_logo",
+  );
   if (!found) throw new HttpError(404, "No logo");
   return { status: 200, body: { binary: found.image, media_type: found.media_type } };
 }

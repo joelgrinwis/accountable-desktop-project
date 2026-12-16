@@ -52,37 +52,47 @@ function checkPng(data: Buffer): CheckedLogo {
   return { media_type: "image/png", width, height };
 }
 
+const isRestart = (marker: number): boolean => marker >= 0xd0 && marker <= 0xd7;
+const isFrameHeader = (marker: number): boolean =>
+  marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker);
+
+/** The entropy-coded data after a scan header runs to the next marker that isn't a restart or a stuffed byte. */
+function skipScan(data: Buffer, from: number): number {
+  let offset = from;
+  while (offset + 1 < data.length) {
+    const marker = data[offset + 1]!;
+    if (data[offset] === 0xff && marker !== 0x00 && !isRestart(marker)) break;
+    offset++;
+  }
+  return offset;
+}
+
+type JpegWalk = { size?: [number, number]; scanned: boolean };
+
+/** One marker segment: its frame size if it has one, and where the next marker starts. */
+function walkSegment(data: Buffer, offset: number, walk: JpegWalk): number {
+  const marker = data[offset + 1]!;
+  if (marker === 0xff) return offset + 1;
+  if (isRestart(marker)) return offset + 2;
+  const length = data.readUInt16BE(offset + 2);
+  if (length < 2 || offset + 2 + length > data.length) throw new Error("truncated");
+  if (isFrameHeader(marker)) walk.size = [data.readUInt16BE(offset + 7), data.readUInt16BE(offset + 5)];
+  if (marker !== 0xda) return offset + 2 + length;
+  walk.scanned = true;
+  return skipScan(data, offset + 2 + length);
+}
+
 /** Reads a JPEG's size from its frame header and walks its markers to the end of the image. */
 function checkJpeg(data: Buffer): CheckedLogo {
+  const walk: JpegWalk = { scanned: false };
   let offset = 2;
-  let size: [number, number] | undefined;
-  let scanned = false;
-  while (offset + 4 <= data.length) {
+  while (offset + 4 <= data.length && data[offset + 1] !== 0xd9) {
     if (data[offset] !== 0xff) throw new Error("bad marker");
-    const marker = data[offset + 1]!;
-    if (marker === 0xff) {
-      offset += 1;
-      continue;
-    }
-    if (marker === 0xd9) break;
-    if (marker >= 0xd0 && marker <= 0xd7) {
-      offset += 2;
-      continue;
-    }
-    const length = data.readUInt16BE(offset + 2);
-    if (length < 2 || offset + 2 + length > data.length) throw new Error("truncated");
-    if (marker >= 0xc0 && marker <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(marker)) {
-      size = [data.readUInt16BE(offset + 7), data.readUInt16BE(offset + 5)];
-    }
-    offset += 2 + length;
-    if (marker === 0xda) {
-      // The entropy-coded data runs to the next marker that isn't a restart or a stuffed byte.
-      scanned = true;
-      while (offset + 1 < data.length && !(data[offset] === 0xff && data[offset + 1] !== 0x00 && !(data[offset + 1]! >= 0xd0 && data[offset + 1]! <= 0xd7))) offset++;
-    }
+    offset = walkSegment(data, offset, walk);
   }
-  if (!size || !scanned || data.at(-2) !== 0xff || data.at(-1) !== 0xd9) throw new Error("incomplete");
-  const [width, height] = size;
+  const complete = walk.scanned && data.at(-2) === 0xff && data.at(-1) === 0xd9;
+  if (!walk.size || !complete) throw new Error("incomplete");
+  const [width, height] = walk.size;
   if (!(width >= 1 && width <= MAX_SIDE && height >= 1 && height <= MAX_SIDE)) throw refused(TOO_MANY_PIXELS);
   return { media_type: "image/jpeg", width, height };
 }

@@ -27,7 +27,13 @@ const DRAFTS: [number, number] = [2, 3];
 const METHODS = ["bank_transfer", "card", "check"];
 const AN_HOUR = 3_600_000;
 
-type Deal = Row & Values & { won_at: string; organization_name: string | null; contact_name: string | null; contact_email: string | null };
+type Deal = Row &
+  Values & {
+    won_at: string;
+    organization_name: string | null;
+    contact_name: string | null;
+    contact_email: string | null;
+  };
 type Planned = {
   deal: Deal;
   issueDate: string | null;
@@ -69,7 +75,13 @@ function latestOfEachMonth(wins: Deal[]): Set<number> {
   return new Set([...latest.values()].map((deal) => deal.id));
 }
 
-function closest(candidates: Planned[], daysLate: number, today: string, terms: number, avoid: Set<number | null>): Planned | null {
+function closest(
+  candidates: Planned[],
+  daysLate: number,
+  today: string,
+  terms: number,
+  avoid: Set<number | null>,
+): Planned | null {
   const wanted = lateGroup(addDays(today, -daysLate), today);
   const fitting = candidates.filter(
     (plan) =>
@@ -133,11 +145,19 @@ class Plan {
     const target = addDays(this.today, -VOIDED_DAYS_AGO);
     let voided = older[0]!;
     for (const plan of older) {
-      if (Math.abs(daysBetween(plan.issueDate!, target)) < Math.abs(daysBetween(voided.issueDate!, target))) voided = plan;
+      if (Math.abs(daysBetween(plan.issueDate!, target)) < Math.abs(daysBetween(voided.issueDate!, target)))
+        voided = plan;
     }
     voided.status = VOID;
     voided.voidedOn = addDays(voided.issueDate!, 3);
-    const again: Planned = { deal: voided.deal, issueDate: addDays(voided.issueDate!, 4), status: ISSUED, paid: [], voidedOn: null, leftUnpaid: false };
+    const again: Planned = {
+      deal: voided.deal,
+      issueDate: addDays(voided.issueDate!, 4),
+      status: ISSUED,
+      paid: [],
+      voidedOn: null,
+      leftUnpaid: false,
+    };
     this.plans.push(again);
     paidInFull(again, this.totals.get(voided.deal.id)!, 1, this.today);
   }
@@ -155,7 +175,8 @@ class Plan {
     for (const [number, plan] of notDue.slice(0, partPaid).entries()) this.partPaid(plan, 30 + number * 5, 5 + number);
     const paidEarly = notDue.slice(partPaid, Math.max(notDue.length - KEPT_ISSUED, partPaid));
     const pastDue = this.issued().filter((plan) => paidEarly.includes(plan) || this.due(plan) < this.today);
-    for (const [number, plan] of pastDue.entries()) paidInFull(plan, this.totals.get(plan.deal.id)!, number, this.today);
+    for (const [number, plan] of pastDue.entries())
+      paidInFull(plan, this.totals.get(plan.deal.id)!, number, this.today);
     const late = pastDue.filter((plan) => !this.latest.has(plan.deal.id));
     if (late.length) late.at(-1)!.paid = [[this.today, this.totals.get(late.at(-1)!.deal.id)!]];
   }
@@ -188,7 +209,13 @@ function reference(method: string, number: number): string | null {
   return null;
 }
 
-function issuedValues(plan: Planned, lines: SampleLine[], settings: Settings, database: Database, issuedAt: Date): Values {
+function issuedValues(
+  plan: Planned,
+  lines: SampleLine[],
+  settings: Settings,
+  database: Database,
+  issuedAt: Date,
+): Values {
   const totals = tax.totals(lines, settings.tax_rate);
   const taken = take(database, "invoice");
   const values: Values = {
@@ -213,7 +240,14 @@ function issuedValues(plan: Planned, lines: SampleLine[], settings: Settings, da
   return values;
 }
 
-function write(database: Database, plan: Planned, lines: SampleLine[], settings: Settings, number: number, quoteId: number | null): void {
+function write(
+  database: Database,
+  plan: Planned,
+  lines: SampleLine[],
+  settings: Settings,
+  number: number,
+  quoteId: number | null,
+): void {
   const deal = plan.deal;
   const wonAt = new Date(`${deal.won_at.replace(" ", "T")}Z`).getTime() + AN_HOUR;
   const base = moment(plan.issueDate ?? (deal.close_date as string), number);
@@ -245,15 +279,25 @@ function write(database: Database, plan: Planned, lines: SampleLine[], settings:
       now: issuedAt,
     });
     if (plan.voidedOn !== null) {
-      books.reverse(database, books.invoiceSource(invoiceId), { event: "invoice_voided", now: new Date(`${(values.voided_at as string).replace(" ", "T")}Z`) });
+      books.reverse(database, books.invoiceSource(invoiceId), {
+        event: "invoice_voided",
+        now: new Date(`${(values.voided_at as string).replace(" ", "T")}Z`),
+      });
     }
   }
   for (const [place, line] of lines.entries()) {
-    insert(database, "invoice_lines", { invoice_id: invoiceId, position: place + 1, created_at: stored(addedAt), ...line });
+    insert(database, "invoice_lines", {
+      invoice_id: invoiceId,
+      position: place + 1,
+      created_at: stored(addedAt),
+      ...line,
+    });
   }
   for (const [paidNumber, [paidOn, cents]] of plan.paid.entries()) {
     const method = METHODS[(number + paidNumber) % METHODS.length]!;
-    const recordedAt = new Date(Math.max(moment(paidOn, number + paidNumber).getTime(), addedAt.getTime() + 2 * AN_HOUR));
+    const recordedAt = new Date(
+      Math.max(moment(paidOn, number + paidNumber).getTime(), addedAt.getTime() + 2 * AN_HOUR),
+    );
     const paymentId = insert(database, "payments", {
       invoice_id: invoiceId,
       paid_on: paidOn,
@@ -263,7 +307,14 @@ function write(database: Database, plan: Planned, lines: SampleLine[], settings:
       created_at: stored(recordedAt),
       created_by: added(recordedAt).created_by,
     });
-    books.paymentRecorded(database, { paymentId, invoiceId, on: paidOn, cents, number: values.number as string, now: recordedAt });
+    books.paymentRecorded(database, {
+      paymentId,
+      invoiceId,
+      on: paidOn,
+      cents,
+      number: values.number as string,
+      now: recordedAt,
+    });
   }
 }
 
@@ -281,7 +332,9 @@ export function fillInvoiceSample(database: Database, clock: Clock): void {
     return x < y ? -1 : x > y ? 1 : a.deal.id - b.deal.id;
   });
   const accepted = new Map(
-    rows<{ deal_id: number; id: number }>(database, "SELECT deal_id, id FROM quotes WHERE status = 'accepted'").map((row) => [row.deal_id, row.id]),
+    rows<{ deal_id: number; id: number }>(database, "SELECT deal_id, id FROM quotes WHERE status = 'accepted'").map(
+      (row) => [row.deal_id, row.id],
+    ),
   );
   for (const [number, plan] of inOrder.entries()) {
     const quoteId = accepted.get(plan.deal.id) ?? null;
@@ -289,4 +342,3 @@ export function fillInvoiceSample(database: Database, clock: Clock): void {
     write(database, plan, lines.get(plan.deal.id)!, settings, number, quoteId);
   }
 }
-

@@ -32,7 +32,9 @@ export function list(
         if (error instanceof HttpError && error.fields) {
           const isBody = "body" in error.fields;
           if (isBody) problems[`${name}.${place}`] = messages[name] ?? "Check this field";
-          else for (const [field, message] of Object.entries(error.fields)) problems[`${name}.${place}.${field}`] = message;
+          else
+            for (const [field, message] of Object.entries(error.fields))
+              problems[`${name}.${place}.${field}`] = message;
           return null;
         }
         throw error;
@@ -57,7 +59,8 @@ const storable = (text: string): string => {
 
 /** Reads a JSON body against a spec. Unknown fields are ignored. Fields that were sent are returned; every bad one is reported. */
 export function read(body: unknown, spec: Spec, messages: Record<string, string>): Record<string, unknown> {
-  const object = body !== null && typeof body === "object" && !Array.isArray(body) ? (body as Record<string, unknown>) : null;
+  const object =
+    body !== null && typeof body === "object" && !Array.isArray(body) ? (body as Record<string, unknown>) : null;
   if (object === null) throw invalid({ body: "Check this field" });
   const values: Record<string, unknown> = {};
   const problems: Record<string, string> = {};

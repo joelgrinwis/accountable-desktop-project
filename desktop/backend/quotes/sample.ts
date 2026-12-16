@@ -1,5 +1,17 @@
 import type { Database } from "../database.js";
-import { added, addDays, changed, insert, localDay, one, rows, stored, daysBetween, type Row, type Values } from "../common.js";
+import {
+  added,
+  addDays,
+  changed,
+  insert,
+  localDay,
+  one,
+  rows,
+  stored,
+  daysBetween,
+  type Row,
+  type Values,
+} from "../common.js";
 import { take } from "../company/documents.js";
 import type { Clock } from "../http.js";
 import { moment } from "../sample-time.js";
@@ -106,7 +118,14 @@ function played(plan: Plan, play: string, number: number, today: string, laterDa
   return plan;
 }
 
-function openQuotes(database: Database, deal: Row & Values, plays: string[], number: number, today: string, list: PriceList): Plan[] {
+function openQuotes(
+  database: Database,
+  deal: Row & Values,
+  plays: string[],
+  number: number,
+  today: string,
+  list: PriceList,
+): Plan[] {
   const proposalDay = addDays(localDay(firstMoveTo(database, deal.id, "proposal").changed_at), 1);
   const firstDay = proposalDay < today ? proposalDay : today;
   const days = [firstDay, addDays(firstDay, Math.floor(daysBetween(today, firstDay) / 2))];
@@ -135,14 +154,23 @@ function openQuotes(database: Database, deal: Row & Values, plays: string[], num
 function plans(database: Database, today: string): Plan[] {
   const list = priceList(database);
   const quoting = ["proposal", "negotiation"];
-  const openDeals = rows<Row & Values>(database, "SELECT * FROM deals WHERE stage IN ('proposal','negotiation') ORDER BY id");
-  const ordered = [...openDeals].sort((a, b) => quoting.indexOf(a.stage as string) - quoting.indexOf(b.stage as string));
+  const openDeals = rows<Row & Values>(
+    database,
+    "SELECT * FROM deals WHERE stage IN ('proposal','negotiation') ORDER BY id",
+  );
+  const ordered = [...openDeals].sort(
+    (a, b) => quoting.indexOf(a.stage as string) - quoting.indexOf(b.stage as string),
+  );
   const all: Plan[] = [];
   for (const [place, deal] of ordered.entries()) {
     all.push(...openQuotes(database, deal, PLAYS[place % PLAYS.length]!, place * 2, today, list));
   }
   const since = startOfMonth(today, 2);
-  const won = rows<Row & Values>(database, "SELECT * FROM deals WHERE stage = 'won' AND close_date >= ? ORDER BY id", since);
+  const won = rows<Row & Values>(
+    database,
+    "SELECT * FROM deals WHERE stage = 'won' AND close_date >= ? ORDER BY id",
+    since,
+  );
   all.push(...won.map((deal, place) => accepted(database, deal, place, list)));
   return all.sort((a, b) => a.createdAt.getTime() - b.createdAt.getTime());
 }

@@ -68,7 +68,14 @@ export function take(database: Database, kind: DocumentKind): Taken {
   const count = last === null ? 1 : last + 1;
   if (last === null) {
     const at = new Date().toISOString().replace("T", " ").replace("Z", "000");
-    run(database, "INSERT INTO number_counters (kind, last_number, created_at, updated_at) VALUES (?, ?, ?, ?)", kind, count, at, at);
+    run(
+      database,
+      "INSERT INTO number_counters (kind, last_number, created_at, updated_at) VALUES (?, ?, ?, ?)",
+      kind,
+      count,
+      at,
+      at,
+    );
   } else run(database, "UPDATE number_counters SET last_number = ? WHERE kind = ?", count, kind);
   const prefix = currentSettings(database)[kind === "quote" ? "quote_prefix" : "invoice_prefix"];
   return { number: `${prefix}${String(count).padStart(DIGITS, "0")}`, count };
