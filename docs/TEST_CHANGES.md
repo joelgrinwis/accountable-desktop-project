@@ -236,3 +236,18 @@ There is no sign-in, token, teammate list, key set or Supabase, so all 25 tests 
 ### Crashes now answer 500
 
 A crash inside a request is now answered with a 500 and `{"detail":"Something went wrong."}`, as Python did, and no longer thrown out of the app. The tests of the books and invoices that broke the posting on purpose (`test_an_issue_that_cannot_post_leaves_the_invoice_a_draft`, `test_a_payment_a_void_and_a_delete_that_cannot_post_change_nothing`, `test_a_bills_add_edit_and_delete_that_cannot_post_change_nothing`, `test_a_settings_save_that_cannot_post_leaves_the_settings_alone`, `test_a_failure_partway_through_issuing_gives_its_number_back`) now check for the 500 instead of a throw. They check the same things afterwards.
+
+
+## Evaluation 3: the last sample-data tests
+
+Evaluation 3 compared every Python test name from before the Python backend was removed (`ad71dd7~1`, 1,165 `def test_` lines, 1,151 different names) with the TypeScript titles and this file. 955 appear as a title, 194 are listed above as changed or removed with a reason, and 16 (15 names) were in neither: the sample-data tests of the bills and the books. They are ported now, with their names, to `desktop/backend/bills/sample.test.ts` and `desktop/backend/books/sample.test.ts`, each for the same six seeding days.
+
+### Changed
+
+- `test_each_payment_each_bill_and_each_paid_bill_has_its_entry_put_down_to_a_made_up_teammate` is `…_put_down_to_the_one_user`, and `test_the_opening_balance_is_posted_to_dana_on_its_date` is `…_posted_to_the_one_user_on_its_date`: there are no made-up teammates.
+- `test_a_paid_bill_was_last_changed_when_it_was_marked_paid`: there is one user, so it checks that the one user added and changed every bill, and that a paid bill was last changed on or the day before it was paid.
+- `test_the_four_checks_held_on_every_seeding_day`: Python's fixture ran the four checks while its database existed. The test now checks that the day has entries, that debits equal credits overall and in every entry; the four checks themselves are run by `books/checks.test.ts`.
+
+### Removed
+
+- None.

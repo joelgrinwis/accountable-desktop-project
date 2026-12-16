@@ -1,5 +1,80 @@
 # Evaluation of Accountable Desktop
 
+## Evaluation 3 of at most 3
+
+Done by a thread that built none of the app, from a fresh clone of `main` at `3619788`, on Linux x64 (Node 26, root, no display, so under `xvfb-run`). It changed no app behavior. It found 15 Python tests that were in neither the TypeScript tests nor `docs/TEST_CHANGES.md`, ported them (`desktop/backend/bills/sample.test.ts`, `desktop/backend/books/sample.test.ts`, one tiny export in `bills/sample.ts`) and listed them. Evaluations 2 and 1 are kept below.
+
+### Verdict: passed, with one limit
+
+All six criteria hold on Linux. The failure of evaluation 2 (unit tests that did not keep their names) is fixed: 15 names were still missing, they are ported now. The Mac and Windows installers could not be built or opened here, because this is Linux. The owner builds those.
+
+| # | Criterion | Result |
+| - | --------- | ------ |
+| 1 | `e2e/` passes; no skips; unit tests moved with their names; `TEST_CHANGES.md` complete | Pass (after the 15 ported tests) |
+| 2 | Same answers as the Python backend | Pass |
+| 3 | Offline, no outside requests, no open port | Pass |
+| 4 | `npm run make` gives an installer that installs and opens with sample data | Pass on Linux; Mac and Windows not tested here |
+| 5 | `npm run check` passes and the spec describes the desktop app | Pass |
+| 6 | Independent evaluation | This document |
+
+### The failure of evaluation 2: the real numbers
+
+Method: the Python tests were read from git at `ad71dd7~1` (the commit before the Python backend was removed): 57 files in `backend/tests/`, **1,165 `def test_` lines, 1,151 different names**. Each name was looked for as a quoted title in the TypeScript tests (`desktop/`, `shared/`) and as text in `docs/TEST_CHANGES.md`.
+
+| Where the old test went | Count |
+| ----------------------- | ----- |
+| Same name as a title in a TypeScript test | 955 |
+| Not a title, but listed in `TEST_CHANGES.md` as changed or removed, with the reason | 194 |
+| In neither (all `test_sample_data`, bills and books) | 16 (15 names) |
+
+The 194 listed ones are mostly the right kind of removal: sign-in and teammates (`test_auth`, `test_users`), Postgres and Alembic upgrades (56 in `test_migrations`), the Python server (`test_security`, `test_built_app`, `test_settings`, `test_cli`, `test_layout`). I did not judge each of the 194 reasons one by one, and some "changed" ones are named in `TEST_CHANGES.md` with a new title, so the old name is not a title in the code. Spot checks of ten matched their reasons.
+
+The 15 that were missing are now ported with their names (the three about a "made up teammate" got `one_user` names and are listed under "Changed"). They pass for all six seeding days (96 tests).
+
+Weak ports: of 1,063 test bodies in `desktop/` only 3 have no `expect` in them by a text search (they use a helper that asserts). No `skip`, `todo`, `only`, `fixme`, `skipIf` or `runIf` anywhere in `desktop/`, `e2e/`, `frontend/src`, `shared/` or `scripts/` (searched). One real change in kind: the unit tests that sent two requests at once now send them one after the other, as `TEST_CHANGES.md` says, because the desktop backend handles one request at a time.
+
+### 1. Tests
+
+- `CLAUDE_CODE_REMOTE=true xvfb-run npm run check` in the clone, with the ported tests added: `All 6756 tests passed in 10m 56s`, exit 0. (Evaluation 2 had 4,362; the difference is the ported unit tests, including the 96 new ones.) That includes every Playwright test against the built Electron app and the speed tests.
+- `e2e/` has no commit since evaluation 2 (`git log b4bf3bd..HEAD -- e2e` is empty), so its comparison with `TEST_CHANGES.md` from evaluation 1 still holds.
+- The 80% coverage threshold in `desktop/vitest.config.ts` is part of the run and passed.
+
+### 2. Same answers
+
+- `desktop/backend/parity.test.ts` passes in the run above, against the 1,364 recordings. The recordings and `backend/tests/characterization/` have not changed since they were added (`git diff 23b3cf7 HEAD` shows only `record.py` removed and `README.md` changed in `backend/reference/`).
+- I could not re-record the Python backend; it is gone. I trust the recordings as they are.
+
+### 3. Offline
+
+- The e2e "Left the computer" check and the `security` test "the app has no network port open" passed in the run above.
+- The installed app was opened and no data file or port was needed beyond its own window. `ss` is not installed here, so I did not list sockets again.
+
+### 4. Installer
+
+- `npm run make` exited 0 and built `out/make/deb/x64/accountable_0.1.0_amd64.deb` (97 MB).
+- `apt-get install ./accountable_0.1.0_amd64.deb` exited 0. `/usr/lib/accountable/accountable`, started under `xvfb-run` with an empty home, opened on the Dashboard with the sample data, signed in as `JG`, and made `accountable.db` in `~/.config/accountable/`. Screenshot: `docs/evaluation/installed-dashboard-eval3.png`.
+- **Not tested here:** the Mac `.dmg` and the Windows installer (they can only be built on those systems), the first-run steps for an unsigned app on Mac and Windows, a really clean machine, and the system's Save dialog and the browser and mail links on a real desktop.
+
+### 5. Check and spec
+
+- `npm run check` passes (above). The spec was checked in evaluation 2 and `docs/` has not changed since, apart from `TEST_CHANGES.md`. I did not read all 25 spec files again.
+
+### 6. INTENT.md
+
+- Two commits touch it: `4b4b426` (first) and `74b07be` "Update INTENT.md" by `joelgrinwis`. No agent commit changed it.
+
+### Screens
+
+Evaluation 1 went through all 22 screens of the installed app. Since then no screen changed, and the e2e tests visit every screen in the built app. This round I opened the installed app on the Dashboard only.
+
+### Small things left, none blocking
+
+- `e2e/sign-in.spec.ts` keeps its old file name (it checks that there is no sign-in).
+- A few comments say "before sign-in".
+- The owner builds and opens the Mac and Windows installers from a fresh clone.
+
+---
+
 ## Evaluation 2 of at most 3
 
 Done by a thread that built nothing, from a fresh clone of `main` at `b4bf3bd`, on Linux x64 (Node 26, root, no display, so under `xvfb-run`). It changed no code, only this file. Evaluation 1 is kept below.

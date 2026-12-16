@@ -18,7 +18,7 @@ import { DUE_AFTER } from "./routes.js";
 import { billNumberKey, type Category } from "./tables.js";
 
 // name, website slug, industry, notes. None has contacts or deals.
-const SUPPLIERS: [string, string, string, string][] = [
+export const SUPPLIERS: [string, string, string, string][] = [
   ["Kingsgate Properties", "kingsgate", "Real estate", "Our office landlord, at 48 Orchard Row."],
   ["Cloudline Hosting", "cloudline", "Software", "Hosting for our servers and backups, billed by use."],
   [
