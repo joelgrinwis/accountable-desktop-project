@@ -1,5 +1,5 @@
 import type { Database } from "./database.js";
-import { type Clock, type Hold, Router } from "./http.js";
+import { type Clock, type Hold, ok, Router } from "./http.js";
 import { crmRoutes } from "./crm/routes.js";
 
 /** The only person who uses the desktop app (INTENT.md). The email is a guess: INTENT.md gives only the name. */
@@ -23,6 +23,7 @@ export type App = {
 
 export function createApp(database: Database, clock: Clock, extraHolds: readonly Hold[] = []): App {
   const router = new Router();
+  router.get("/api/me", () => ok(USER));
   for (const addRoutes of AREAS) addRoutes(router);
   return {
     router,
