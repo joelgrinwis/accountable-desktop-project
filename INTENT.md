@@ -1,6 +1,6 @@
 # Intent: Accountable Desktop
 
-The fixed user of the Desktop app is named: Ed Donner
+The fixed user of the Desktop app is named: Joel Grinwis
 
 ## Problem
 
