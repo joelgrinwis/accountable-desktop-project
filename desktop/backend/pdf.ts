@@ -95,18 +95,21 @@ export function draw(pages: Page[], options: { title: string; logo: Uint8Array |
     pdf.on("end", () => resolve(Buffer.concat(chunks)));
     pdf.on("error", reject);
   });
-  for (const items of pages) {
-    pdf.addPage();
-    for (const item of items) drawItem(pdf, item, options.logo);
+  try {
+    for (const items of pages) {
+      pdf.addPage();
+      for (const item of items) drawItem(pdf, item, options.logo);
+    }
+  } finally {
+    pdf.end();
   }
-  pdf.end();
   return done;
 }
 
 /** The document laid out and drawn now. */
 export function documentPdf(values: DocumentValues, logo: Logo | null): Promise<Buffer> {
   const document = printable(values);
-  return draw(layOut(document), { title: values.number ?? "", logo: logo?.image ?? null });
+  return draw(layOut(document), { title: document.number ?? "", logo: logo?.image ?? null });
 }
 
 /** The document as a download named after its number, such as QT-0004.pdf. A number is a prefix's letters, digits and hyphens and its figures, so the name needs no escaping. */

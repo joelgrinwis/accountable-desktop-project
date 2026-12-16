@@ -65,6 +65,7 @@ describe("starting again", () => {
     expect(count(store.database, "organizations")).toBe(before - 1);
     expect(store.database.prepare("SELECT 1 FROM organizations WHERE name = 'Typed In Ltd'").get()).toBeUndefined();
     expect(count(store.database, "users")).toBe(1);
+    expect(count(store.database, "company_settings")).toBe(1);
   });
 
   it("runs what the areas add after emptying", () => {
