@@ -4,6 +4,9 @@ import { openDatabase, type Database } from "./database.js";
 import type { Clock } from "./http.js";
 import { addUser } from "./sample.js";
 
+/** A reply as the test reads it: any shape, checked by the expectations. */
+export type Json = ReturnType<typeof JSON.parse>;
+
 export const TODAY = "2026-10-31";
 export const NOW = new Date("2026-10-31T15:00:00Z");
 
@@ -34,8 +37,8 @@ export const NEW_BILL = {
   category: "software",
 };
 
-export async function addBill(app: App, bill: Record<string, unknown> = {}): Promise<Record<string, unknown>> {
+export async function addBill(app: App, bill: Record<string, unknown> = {}): Promise<Json> {
   const reply = await app.request("POST", "/api/bills", { ...NEW_BILL, ...bill });
   if (reply.status !== 201) throw new Error(JSON.stringify(reply.body));
-  return reply.body as Record<string, unknown>;
+  return reply.body as Json;
 }
