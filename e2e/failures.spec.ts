@@ -1,4 +1,5 @@
-import type { APIRequestContext, Locator, Page } from "@playwright/test";
+import type { Locator, Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
 import {
@@ -210,7 +211,7 @@ test("the cash flow says so when it can't load, leaves the rest of the Money sec
   await expect(cashFlow.getByText("Couldn't load this.")).toHaveCount(0);
 });
 
-async function solidRecords(request: APIRequestContext): Promise<Ids> {
+async function solidRecords(request: Api): Promise<Ids> {
   const { deal, contact, organization } = await addLinkedDeal(request, "Solid");
   await addActivity(request, { deal_id: deal.id, description: "Something happened" });
   const product = await addProduct(request, "Solid kit");

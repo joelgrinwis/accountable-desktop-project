@@ -25,7 +25,9 @@ import {
   type Values,
 } from "../common.js";
 import * as v from "../forms.js";
-import { companyIn, currentSettings, detailsNow, take, type Settings } from "../company/documents.js";
+import { companyIn, currentLogo, currentSettings, detailsNow, take, type Settings } from "../company/documents.js";
+import { look, type Design, type DocumentValues } from "../../../frontend/src/company/layout.js";
+import { pdfReply } from "../pdf.js";
 import {
   documentFigures,
   linesOf,
@@ -219,6 +221,20 @@ export function layoutValues(document: QuoteDocument, look: Values, draft: boole
     tax_rate: document.tax_rate,
     mark: draft ? "draft" : null,
   };
+}
+
+/** How quotes and invoices look now, and the logo they carry, from Company settings. */
+function lookNow(database: Database) {
+  const settings = currentSettings(database);
+  const logo = currentLogo(database);
+  const shown = look({ invoice_design: settings.invoice_design as Design, accent_color: settings.accent_color, logo });
+  return { shown, logo };
+}
+
+function pdfRoute(context: Context): Promise<Reply> {
+  const { document, draft } = quoteForPdf(context.database, pathId(context.params.quote_id, "quote_id"));
+  const { shown, logo } = lookNow(context.database);
+  return pdfReply(layoutValues(document, shown as unknown as Values, draft) as unknown as DocumentValues, logo);
 }
 
 const refuseUnlessDraft = (quote: QuoteRow): void => {
@@ -523,6 +539,7 @@ export function quoteRoutes(router: Router): void {
     ok(detail(context.database, find(context.database, pathId(context.params.quote_id, "quote_id")))),
   );
   router.add("PATCH", "/api/quotes/{quote_id}", save);
+  router.get("/api/quotes/{quote_id}/pdf", pdfRoute);
   router.add("POST", "/api/quotes/{quote_id}/send", send);
   router.add("POST", "/api/quotes/{quote_id}/decline", decline);
   router.add("POST", "/api/quotes/{quote_id}/accept", accept);

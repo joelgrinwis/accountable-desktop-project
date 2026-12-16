@@ -3,11 +3,10 @@ import path from "node:path";
 
 import type { Page, Response } from "@playwright/test";
 
-import { expect, test } from "./fixtures";
-import { API, ROOT, SESSION_KEY, SIGNED_IN, resetToSampleData, tokenFor } from "./helpers";
+import { expect, restartApp, test } from "./fixtures";
+import { API, ROOT, SIGNED_IN } from "./helpers";
 
 // Each test starts from the sample company, and no other spec reads the settings.
-test.beforeEach(resetToSampleData);
 
 const SAMPLE_COMPANY = {
   "Company name": "Plainsong Systems",
@@ -84,14 +83,14 @@ test("the menu opens Company settings, with no section marked as current", async
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Company settings");
   await expect(page).toHaveTitle("Company settings | Accountable");
   await expectValues(page, SAMPLE_COMPANY);
-  await expect(page.getByText(`Last changed by Dana Whitfield on ${today()}`)).toBeVisible();
+  await expect(page.getByText(`Last changed by ${SIGNED_IN.name} on ${today()}`)).toBeVisible();
   await expect(page.getByText("No company name yet.")).toHaveCount(0);
   const sections = page.getByRole("navigation", { name: "Sections" });
   await expect(sections.getByRole("link")).toHaveCount(9);
   await expect(sections.locator('[aria-current="page"]')).toHaveCount(0);
 });
 
-test("a save is seen by every teammate", async ({ page, browser, baseURL, request }) => {
+test("a save is kept when the app is closed and opened again", async ({ app, page }) => {
   const changed: Record<Label, string> = {
     "Company name": "Harbour Light Consulting",
     Address: "12 Quay Street\nPortland, ME 04101",
@@ -112,21 +111,11 @@ test("a save is seen by every teammate", async ({ page, browser, baseURL, reques
   await page.reload();
   await expectValues(page, changed);
 
-  // Dana Whitfield, signed in on another browser.
-  const token = await tokenFor(request, "Dana Whitfield");
-  const elsewhere = await browser.newContext({
-    baseURL,
-    storageState: { cookies: [], origins: [{ origin: baseURL!, localStorage: [{ name: SESSION_KEY, value: token }] }] },
-  });
-  try {
-    const danasPage = await elsewhere.newPage();
-    await openSettings(danasPage);
-    await expect(danasPage.getByRole("banner").getByRole("button", { name: "Menu for Dana Whitfield" })).toBeVisible();
-    await expectValues(danasPage, changed);
-    await expect(danasPage.getByText(`Last changed by ${SIGNED_IN.name} on ${today()}`)).toBeVisible();
-  } finally {
-    await elsewhere.close();
-  }
+  // Closed and opened again, as when the person comes back the next day.
+  const again = await restartApp(app);
+  await openSettings(again.page);
+  await expectValues(again.page, changed);
+  await expect(again.page.getByText(`Last changed by ${SIGNED_IN.name} on ${today()}`)).toBeVisible();
 });
 
 test("out-of-range values are refused on the page, without sending anything", async ({ page }) => {

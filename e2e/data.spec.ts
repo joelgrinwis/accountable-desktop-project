@@ -1,25 +1,21 @@
-import type { APIRequestContext, Browser, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
 
-import { expect, test } from "./fixtures";
+import { type Api } from "./api";
+import { answerDialogsWith, chooseFromMenu, shownDialogs } from "./desktop";
+import { expect, restartApp, test } from "./fixtures";
 import {
-  COPY_URL,
+  SIGNED_IN,
+  addOrganization,
   card,
   cardOrder,
   chooseInPicker,
-  chooseTeammate,
-  dataCommand,
   dropAbove,
-  makeCopyFolder,
+  emptyDatabase,
   savedMove,
-  startCopy,
-  tokenFor,
-  type AppCopy,
 } from "./helpers";
 
-// startCopy waits up to 60s for a copy to start on a busy machine, so anything that starts one
-// needs that and time for its own work. Hooks don't take the tests' timeout, so they set it too.
-const ONE_START_MS = 120_000;
-test.describe.configure({ mode: "serial", timeout: ONE_START_MS });
+// The app's data is a SQLite file of its own. These tests restart the app, and start again from the sample
+// data or empty from its menu, which warns first.
 
 const SCREENS = [
   "/",
@@ -32,67 +28,16 @@ const SCREENS = [
   "/invoices",
   "/bills",
 ];
-const TEAMMATES = ["Alex Rivera", "Dana Whitfield", "Theo Brandt", "robin@accountable.example"];
-
-let folder: ReturnType<typeof makeCopyFolder>;
-let copy: AppCopy;
-/** The copy's API, signed in as one of its teammates. The copy has its own key, so the fixture's token won't do. */
-let api: APIRequestContext;
-
-test.beforeAll(async ({ playwright }) => {
-  test.setTimeout(ONE_START_MS);
-  folder = makeCopyFolder();
-  copy = await startCopy(folder.database);
-
-  const signedOut = await playwright.request.newContext({ baseURL: COPY_URL });
-  const token = await tokenFor(signedOut, "Theo Brandt");
-  await signedOut.dispose();
-  api = await playwright.request.newContext({
-    baseURL: COPY_URL,
-    extraHTTPHeaders: { Authorization: `Bearer ${token}` },
-  });
-});
-
-// The copy goes first, and each step allows for beforeAll having stopped partway.
-test.afterAll(async () => {
-  await copy?.stop();
-  await api?.dispose();
-  folder?.remove();
-});
-
-/** Restarts the copy. Left open, the page's Vite client reloads it as the server returns, cutting off the next goto. */
-async function restart(page: Page) {
-  await page.goto("about:blank");
-  await copy.stop();
-  copy = await startCopy(folder.database);
-}
 
 async function goto(page: Page, path: string) {
-  await page.goto(`${COPY_URL}${path}`);
+  await page.goto(path);
 }
 
-/** Opens an address in a browser that hasn't signed in to the copy yet, and signs in there. */
-async function openSignedIn(page: Page, path: string) {
-  await goto(page, path);
-  await chooseTeammate(page, "Alex Rivera");
-}
-
-/** Checks a browser that has never signed in can still choose any of the four teammates. */
-async function expectAllTeammatesToChooseFrom(browser: Browser) {
-  const context = await browser.newContext();
-  try {
-    const page = await context.newPage();
-    await page.goto(COPY_URL);
-    for (const name of TEAMMATES) {
-      await expect(page.getByRole("button", { name })).toBeVisible();
-    }
-  } finally {
-    await context.close();
-  }
-}
+const START_AGAIN = "Start again from sample data…";
+const START_EMPTY = "Start empty…";
 
 /** Every account's balance in the copy's books, in cents. */
-async function booksOf(copyApi: APIRequestContext) {
+async function booksOf(copyApi: Api) {
   const { accounts } = (await (await copyApi.get("/api/books/balances")).json()) as {
     accounts: { key: string; type: string; balance_cents: string }[];
   };
@@ -105,12 +50,10 @@ function expectBalanced(accounts: { type: string; cents: bigint }[]) {
   expect(sum(["asset", "expense"])).toBe(sum(["liability", "equity", "revenue"]));
 }
 
-test("changes survive a restart, including a card's place on the board and being signed in", async ({ page }) => {
-  await openSignedIn(page, "/pipeline");
-  const order = await (async () => {
-    await expect(page.locator("[data-deal]").first()).toBeVisible();
-    return cardOrder(page, "negotiation");
-  })();
+test("changes survive a restart, including a card's place on the board", async ({ app, page, request }) => {
+  await page.goto("/pipeline");
+  await expect(page.locator("[data-deal]").first()).toBeVisible();
+  const order = await cardOrder(page, "negotiation");
   const [first, second, third] = order as string[];
 
   // Saved before the restart, which would otherwise cut off the request.
@@ -119,42 +62,67 @@ test("changes survive a restart, including a card's place on the board and being
     .poll(() => cardOrder(page, "negotiation"))
     .toEqual([third, first, second, ...(order.slice(3) as string[])]);
 
-  expect((await api.post("/api/organizations", { data: { name: "Survives Restart Ltd" } })).ok()).toBe(true);
+  expect((await request.post("/api/organizations", { data: { name: "Survives Restart Ltd" } })).ok()).toBe(true);
 
-  await restart(page);
+  const again = await restartApp(app);
 
-  await goto(page, "/pipeline");
-  await expect(card(page, third)).toBeVisible();
-  expect((await cardOrder(page, "negotiation")).slice(0, 3)).toEqual([third, first, second]);
+  await again.page.goto("/pipeline");
+  await expect(card(again.page, third)).toBeVisible();
+  expect((await cardOrder(again.page, "negotiation")).slice(0, 3)).toEqual([third, first, second]);
 
+  await again.page.goto("/organizations?q=survives");
+  await expect(again.page.locator("tbody tr")).toHaveCount(1);
+  // Still the one person, who is signed in without being asked.
+  await expect(again.page.getByRole("button", { name: `Menu for ${SIGNED_IN.name}` })).toBeVisible();
+});
+
+test("without a yes, nothing is wiped: the warning names what would go, and Cancel changes nothing", async ({
+  app,
+  page,
+  request,
+}) => {
+  const before = (await (await request.get("/api/deals")).json()).length;
+  expect(before).toBeGreaterThan(0);
+  await page.goto("/deals");
+  await answerDialogsWith(app, "Cancel");
+
+  await chooseFromMenu(app, "File", START_EMPTY);
+  await expect.poll(async () => (await shownDialogs(app)).length).toBe(1);
+  const [warning] = await shownDialogs(app);
+  expect(warning!.message).toBe("Start empty?");
+  expect(warning!.detail).toContain("Every record is removed");
+  expect(warning!.buttons).toEqual(["Start empty", "Cancel"]);
+
+  await chooseFromMenu(app, "File", START_AGAIN);
+  await expect.poll(async () => (await shownDialogs(app)).length).toBe(2);
+  expect((await shownDialogs(app))[1]!.message).toBe("Start again from the sample data?");
+
+  expect((await (await request.get("/api/deals")).json()).length).toBe(before);
+  await page.reload();
+  await expect(page.locator("tbody tr").first()).toBeVisible();
+});
+
+test("Start again from the sample data, in the menu, brings back the sample data and keeps the one user, and a refresh shows it", async ({
+  app,
+  page,
+  request,
+}) => {
+  await addOrganization(request, "Survives Restart Ltd");
   await goto(page, "/organizations?q=survives");
   await expect(page.locator("tbody tr")).toHaveCount(1);
-});
 
-test("without yes, nothing is wiped", async () => {
-  const before = (await (await api.get("/api/deals")).json()).length;
-  expect(before).toBeGreaterThan(0);
+  await answerDialogsWith(app, "Start again from the sample data");
+  await chooseFromMenu(app, "File", START_AGAIN);
+  await expect
+    .poll(
+      async () =>
+        (await request.get("/api/organizations").then((reply) => reply.json())).filter((each: { name: string }) =>
+          each.name.startsWith("Survives"),
+        ).length,
+    )
+    .toBe(0);
 
-  const declined = dataCommand(folder.database, "empty", [], "no\n");
-  expect(declined).toContain("deals");
-  expect(declined).toContain("Nothing was changed.");
-
-  const unanswered = dataCommand(folder.database, "seed");
-  expect(unanswered).toContain("Nothing was changed.");
-
-  expect((await (await api.get("/api/deals")).json()).length).toBe(before);
-});
-
-test("npm run seed with the app running brings back the sample data and keeps the teammates, and a refresh shows it", async ({
-  page,
-  browser,
-}) => {
-  await openSignedIn(page, "/organizations?q=survives");
-  await expect(page.locator("tbody tr")).toHaveCount(1);
-
-  expect(dataCommand(folder.database, "seed", ["--yes"])).toContain("Sample data restored.");
-
-  await page.reload();
+  // The app reloads its window itself once the data is changed, and the page shows it.
   await expect(page.getByText("No organizations match.")).toBeVisible();
 
   await goto(page, "/organizations");
@@ -192,24 +160,26 @@ test("npm run seed with the app running brings back the sample data and keeps th
   for (const month of await months.all()) await expect(month.locator("td").last()).not.toHaveText("$0.00");
 
   // The books are posted with the records, and balance (J10).
-  const accounts = await booksOf(api);
+  const accounts = await booksOf(request);
   expectBalanced(accounts);
   expect(accounts.find(({ key }) => key === "receivable")!.cents).toBeGreaterThan(0n);
   expect(accounts.find(({ key }) => key === "payable")!.cents).toBeGreaterThan(0n);
 
-  await expectAllTeammatesToChooseFrom(browser);
+  expect((await (await request.get("/api/me")).json()).name).toBe(SIGNED_IN.name);
 });
 
-test("npm run empty with the app running keeps the teammates and leaves every screen working and inviting the first record", async ({
+test("Start empty, in the menu, keeps the one user and leaves every screen working and inviting the first record", async ({
+  app,
   page,
-  browser,
+  request,
 }) => {
-  await openSignedIn(page, "/deals");
+  await goto(page, "/deals");
   await expect(page.locator("tbody tr").first()).toBeVisible();
 
-  expect(dataCommand(folder.database, "empty", ["--yes"])).toContain("Database emptied.");
+  await answerDialogsWith(app, "Start empty");
+  await chooseFromMenu(app, "File", START_EMPTY);
+  await expect.poll(async () => (await request.get("/api/deals").then((reply) => reply.json())).length).toBe(0);
 
-  await page.reload();
   await expect(page.getByText("No deals yet. Add the first one.")).toBeVisible();
 
   await goto(page, "/organizations");
@@ -246,26 +216,28 @@ test("npm run empty with the app running keeps the teammates and leaves every sc
   }
 
   // Only the opening balance's entry is left, so Cash is the settings' opening balance and the books balance (J10).
-  const accounts = await booksOf(api);
+  const accounts = await booksOf(request);
   expectBalanced(accounts);
-  const settings = (await (await api.get("/api/settings")).json()) as { opening_balance_cents: number };
+  const settings = (await (await request.get("/api/settings")).json()) as { opening_balance_cents: number };
   expect(accounts.find(({ key }) => key === "cash")!.cents).toBe(BigInt(settings.opening_balance_cents));
-  const entries = (await (await api.get("/api/books/entries")).json()) as { total: number };
+  const entries = (await (await request.get("/api/books/entries")).json()) as { total: number };
   expect(entries.total).toBe(1);
 
-  await expectAllTeammatesToChooseFrom(browser);
+  expect((await (await request.get("/api/me")).json()).name).toBe(SIGNED_IN.name);
 });
 
-test("an emptied database stays empty after a restart", async ({ page }) => {
-  await restart(page);
-  await openSignedIn(page, "/deals");
-  await expect(page.getByText("No deals yet. Add the first one.")).toBeVisible();
+test("an emptied database stays empty after a restart", async ({ app }) => {
+  emptyDatabase();
+  const again = await restartApp(app);
+  await again.page.goto("/deals");
+  await expect(again.page.getByText("No deals yet. Add the first one.")).toBeVisible();
 });
 
 test("from an empty database, the first organization, contact, deal, product, bill, quote and invoice can be added", async ({
   page,
 }) => {
-  await openSignedIn(page, "/organizations");
+  emptyDatabase();
+  await page.goto("/organizations");
   await page.getByRole("button", { name: "Add organization" }).first().click();
   await page.getByRole("dialog").getByLabel("Name").fill("First Co");
   await page.getByRole("dialog").getByRole("button", { name: "Save organization" }).click();

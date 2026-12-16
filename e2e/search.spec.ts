@@ -1,5 +1,7 @@
-import type { APIRequestContext, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import type { Api } from "./api";
 
+import { ORIGIN } from "./app";
 import { expect, test } from "./fixtures";
 import { addContact, addDeal, addOrganization, addProduct, emptyDatabase } from "./helpers";
 
@@ -23,7 +25,7 @@ function heading(page: Page, name: string) {
   return page.getByRole("heading", { level: 1, name });
 }
 
-async function addHarbor(request: APIRequestContext) {
+async function addHarbor(request: Api) {
   const organization = await addOrganization(request, "Harbor & Pine", { industry: "Logistics" });
   const contact = await addContact(request, "Émile Harbinger", organization.id);
   const deal = await addDeal(request, "Harbor refit", {
@@ -52,19 +54,19 @@ test("finds an organization, a contact and a deal by part of a name in another c
   await expect(deals.getByRole("option")).toHaveText(["Harbor refitProposalHarbor & Pine"]);
 
   await result(page, "Harbor & Pine").click();
-  await expect(page).toHaveURL(`/organizations/${organization.id}`);
+  await expect(page).toHaveURL(`${ORIGIN}/organizations/${organization.id}`);
   await expect(heading(page, "Harbor & Pine")).toBeVisible();
   await expect(searchBox(page)).toHaveValue("");
   await expect(results(page)).toHaveCount(0);
 
   await searchBox(page).fill("ÉMILE");
   await result(page, "Émile Harbinger").click();
-  await expect(page).toHaveURL(`/contacts/${contact.id}`);
+  await expect(page).toHaveURL(`${ORIGIN}/contacts/${contact.id}`);
   await expect(heading(page, "Émile Harbinger")).toBeVisible();
 
   await searchBox(page).fill("REFIT");
   await result(page, "Harbor refit").click();
-  await expect(page).toHaveURL(`/deals/${deal.id}`);
+  await expect(page).toHaveURL(`${ORIGIN}/deals/${deal.id}`);
   await expect(heading(page, "Harbor refit")).toBeVisible();
 });
 
@@ -82,7 +84,7 @@ test("opens each kind by keyboard, with the arrow keys and Enter", async ({ page
     await expect(result(page, "Harbor & Pine")).toHaveAttribute("aria-selected", "true");
     for (let press = 0; press < presses; press += 1) await page.keyboard.press("ArrowDown");
     await page.keyboard.press("Enter");
-    await expect(page).toHaveURL(address);
+    await expect(page).toHaveURL(`${ORIGIN}${address}`);
     await expect(searchBox(page)).toHaveValue("");
     await expect(results(page)).toHaveCount(0);
   }
@@ -100,7 +102,7 @@ test("See all opens the table with the same search", async ({ page, request }) =
   await expect(results(page).getByRole("group", { name: "Contacts" }).getByRole("option")).toHaveCount(6);
   await result(page, "See all 6 contacts").click();
 
-  await expect(page).toHaveURL("/contacts?q=sam");
+  await expect(page).toHaveURL(/\/contacts\?q=sam$/);
   await expect(page.getByRole("searchbox", { name: "Search contacts" })).toHaveValue("sam");
   await expect(page.locator("tbody tr")).toHaveCount(6);
   await expect(searchBox(page)).toHaveValue("");
@@ -156,7 +158,7 @@ test("Escape closes the list, and a second Escape clears the box", async ({ page
 
   await page.keyboard.press("Escape");
   await expect(searchBox(page)).toHaveValue("");
-  await expect(page).toHaveURL("/");
+  await expect(page).toHaveURL(/^app:\/\/accountable\/$/);
 });
 
 test("finds active products, fourth, with their prices, and opens one", async ({ page, request }) => {
@@ -177,7 +179,7 @@ test("finds active products, fourth, with their prices, and opens one", async ({
   await expect(products.getByText("$1,250.50")).toHaveCSS("font-family", /JetBrains Mono/);
 
   await result(page, "Harbor survey").click();
-  await expect(page).toHaveURL(`/products/${survey.id}`);
+  await expect(page).toHaveURL(`${ORIGIN}/products/${survey.id}`);
   await expect(heading(page, "Harbor survey")).toBeVisible();
 });
 
@@ -192,7 +194,7 @@ test("See all 6 products opens Products with the same search", async ({ page, re
   await expect(results(page).getByRole("group", { name: "Products" }).getByRole("option")).toHaveCount(6);
   await result(page, "See all 6 products").click();
 
-  await expect(page).toHaveURL("/products?q=seat");
+  await expect(page).toHaveURL(/\/products\?q=seat$/);
   await expect(page.getByRole("searchbox", { name: "Search products" })).toHaveValue("seat");
   await expect(page.locator("tbody tr")).toHaveCount(6);
 });

@@ -1,12 +1,10 @@
-import type { APIRequestContext, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import { isoDay, resetToSampleData } from "./helpers";
+import { isoDay } from "./helpers";
 
 // The Journal, the ledgers and the Accounting panels (J17 to J22), on the sample data.
-
-test.describe.configure({ mode: "serial" });
-test.beforeAll(resetToSampleData);
 
 const PANEL = { light: "rgb(255, 255, 255)", dark: "rgb(11, 50, 64)" };
 const FOCUS = { light: "rgb(17, 138, 178)", dark: "rgb(76, 179, 214)" };
@@ -21,13 +19,13 @@ function dollars(cents: bigint) {
 
 type Entries = { total: number; entries: { entry_date: string; description: string; link: string }[] };
 
-async function entries(request: APIRequestContext, query = "limit=100"): Promise<Entries> {
+async function entries(request: Api, query = "limit=100"): Promise<Entries> {
   const reply = await request.get(`/api/books/entries?${query}`);
   expect(reply.ok()).toBe(true);
   return (await reply.json()) as Entries;
 }
 
-async function balance(request: APIRequestContext, key: string) {
+async function balance(request: Api, key: string) {
   const reply = await request.get("/api/books/balances");
   const { accounts } = (await reply.json()) as { accounts: { key: string; balance_cents: string }[] };
   return BigInt(accounts.find((account) => account.key === key)!.balance_cents);

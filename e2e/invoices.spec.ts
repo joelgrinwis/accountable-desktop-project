@@ -2,20 +2,11 @@ import { readFileSync } from "node:fs";
 
 import type { Page, Response } from "@playwright/test";
 
+import { saveFile } from "./desktop";
 import { expect, test } from "./fixtures";
-import {
-  API,
-  addIssuedInvoice,
-  addLinkedDeal,
-  addProduct,
-  isoDay,
-  resetToSampleData,
-  saveDraft,
-  startInvoice,
-} from "./helpers";
+import { API, addIssuedInvoice, addLinkedDeal, addProduct, isoDay, saveDraft, startInvoice } from "./helpers";
 
 // The sample company issues invoices, and some tests need the sample invoices, so each starts from them.
-test.beforeEach(resetToSampleData);
 
 /** $1,250.00, from whole cents, as the app writes money on invoices. */
 function dollars(cents: number) {
@@ -73,7 +64,7 @@ async function recordPayment(page: Page, amount?: string) {
   return dialog;
 }
 
-test("a won deal's invoice, from draft to paid", async ({ page, request }) => {
+test("a won deal's invoice, from draft to paid", async ({ app, page, request }) => {
   const { deal } = await addLinkedDeal(request, "Flow", { stage: "won", close_date: isoDay() });
   await addProduct(request, "Flow license", { unit_price_cents: 4950 });
   await addProduct(request, "Flow support", { unit_price_cents: 360000 });
@@ -112,15 +103,9 @@ test("a won deal's invoice, from draft to paid", async ({ page, request }) => {
   await expect(header(page)).toHaveText(issued.number);
   await expect(page.getByRole("region", { name: "Details" })).toContainText(shown(isoDay(30)));
 
-  const downloading = page.waitForEvent("download");
-  await page.getByRole("button", { name: "Download PDF" }).click();
-  const pdf = await downloading;
-  expect(pdf.suggestedFilename()).toBe(`${issued.number}.pdf`);
-  expect(
-    readFileSync(await pdf.path())
-      .subarray(0, 4)
-      .toString(),
-  ).toBe("%PDF");
+  const pdf = await saveFile(app, () => page.getByRole("button", { name: "Download PDF" }).click());
+  expect(pdf.name).toBe(`${issued.number}.pdf`);
+  expect(readFileSync(pdf.path).subarray(0, 4).toString()).toBe("%PDF");
 
   const tooMuch = await recordPayment(page, "5395.86");
   await tooMuch.getByRole("button", { name: "Record payment" }).click();

@@ -1,12 +1,10 @@
-import type { APIRequestContext, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import { addBill, addIssuedInvoice, isoDay, resetToSampleData } from "./helpers";
+import { addBill, addIssuedInvoice, isoDay } from "./helpers";
 
 // The books (J5 to J7, J13) and the Accounting pages (J15, J16), on the sample data.
-
-test.describe.configure({ mode: "serial" });
-test.beforeAll(resetToSampleData);
 
 // Every page has its report now. Profit and loss, Balance sheet and Aged balances have files of their own.
 const PAGES: { label: string; path: string; words: string | null }[] = [
@@ -45,11 +43,7 @@ test("the menu has Accounting with its four links, in order, between the themes 
 }) => {
   await page.goto("/");
   await menuButton(page).click();
-  await expect(menu(page).getByRole("menuitem")).toHaveText([
-    ...PAGES.map(({ label }) => label),
-    "Company settings",
-    "Sign out",
-  ]);
+  await expect(menu(page).getByRole("menuitem")).toHaveText([...PAGES.map(({ label }) => label), "Company settings"]);
   await expect(menu(page).getByRole("group", { name: "Accounting" })).toBeVisible();
   await expect(menu(page).getByText("Accounting", { exact: true })).toHaveCSS("font-weight", "600");
   await expect(menu(page)).toHaveCSS("width", "240px");
@@ -152,7 +146,7 @@ test("/accounting lands on Profit and loss, and an unknown address under it says
 
 type Balances = Record<string, bigint>;
 
-async function balances(request: APIRequestContext): Promise<Balances> {
+async function balances(request: Api): Promise<Balances> {
   const reply = await request.get("/api/books/balances");
   expect(reply.ok()).toBe(true);
   const { accounts } = (await reply.json()) as { accounts: { key: string; type: string; balance_cents: string }[] };
@@ -160,7 +154,7 @@ async function balances(request: APIRequestContext): Promise<Balances> {
 }
 
 /** Assets and expenses on one side, liabilities, equity and revenue on the other: the books balance. */
-async function expectBalanced(request: APIRequestContext) {
+async function expectBalanced(request: Api) {
   const reply = await request.get("/api/books/balances");
   const { accounts } = (await reply.json()) as { accounts: { type: string; balance_cents: string }[] };
   const sum = (types: string[]) =>
@@ -170,17 +164,17 @@ async function expectBalanced(request: APIRequestContext) {
   expect(sum(["asset", "expense"])).toBe(sum(["liability", "equity", "revenue"]));
 }
 
-async function owedOnInvoices(request: APIRequestContext) {
+async function owedOnInvoices(request: Api) {
   const invoices = (await (await request.get("/api/invoices")).json()) as { owed_cents: number }[];
   return BigInt(invoices.reduce((total, invoice) => total + invoice.owed_cents, 0));
 }
 
-async function owedOnBills(request: APIRequestContext) {
+async function owedOnBills(request: Api) {
   const { owed } = (await (await request.get("/api/bills/dashboard")).json()) as { owed: { total_cents: string } };
   return BigInt(owed.total_cents);
 }
 
-async function expectBooksToAgree(request: APIRequestContext) {
+async function expectBooksToAgree(request: Api) {
   const found = await balances(request);
   expect(found.receivable).toBe(await owedOnInvoices(request));
   expect(found.payable).toBe(await owedOnBills(request));
@@ -226,7 +220,7 @@ test("an invoice, a payment, a bill and their changes keep Receivable and Payabl
   await expectBooksToAgree(request);
 });
 
-async function anyOrganization(request: APIRequestContext) {
+async function anyOrganization(request: Api) {
   const [first] = (await (await request.get("/api/organizations")).json()) as { id: number }[];
   return first.id;
 }

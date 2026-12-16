@@ -1,4 +1,5 @@
-import type { APIRequestContext, Locator, Page } from "@playwright/test";
+import type { Locator, Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
 import {
@@ -14,13 +15,10 @@ import {
   dropAtEnd,
   findProduct,
   isoDay,
-  resetToSampleData,
   saveDraft,
   sendQuote,
   startInvoice,
 } from "./helpers";
-
-test.beforeAll(resetToSampleData);
 
 const SECTIONS = [
   "/",
@@ -39,7 +37,7 @@ const SIZES = [
   { width: 1440, height: 900 },
 ];
 
-async function recordPaths(request: APIRequestContext) {
+async function recordPaths(request: Api) {
   const get = async (route: string) => (await (await request.get(`/api${route}`)).json())[0].id;
   const quotes: { id: number; status: string }[] = await (await request.get("/api/quotes")).json();
   return [
@@ -55,7 +53,7 @@ async function recordPaths(request: APIRequestContext) {
 }
 
 /** A draft on a deal of its own, with two lines from the sample price list. */
-async function addDraft(request: APIRequestContext, name: string) {
+async function addDraft(request: Api, name: string) {
   const { deal } = await addLinkedDeal(request, name, { stage: "proposal" });
   const product = await findProduct(request, "Standard license, per user per year");
   const line = { product_id: product.id, quantity: 2, unit_price_cents: product.unit_price_cents };
@@ -63,7 +61,7 @@ async function addDraft(request: APIRequestContext, name: string) {
 }
 
 /** A draft's page and an issued invoice's, from the sample invoices. */
-async function invoicePaths(request: APIRequestContext) {
+async function invoicePaths(request: Api) {
   const invoices: { id: number; shows_as: string }[] = await (await request.get("/api/invoices")).json();
   const first = (shows: string) => invoices.find((invoice) => invoice.shows_as === shows)!.id;
   return [`/invoices/${first("draft")}`, `/invoices/${first("part_paid")}`];
@@ -490,16 +488,17 @@ test("after the browser reports offline, a drag and a follow-up tick still save"
     .toBe(true);
 });
 
-test("the run uses the installed Chrome", async ({ page, browser, browserName }) => {
-  expect(browserName).toBe("chromium");
+test("the run uses the built desktop app, in Electron's Chromium", async ({ page, app }) => {
   await page.goto("/");
   const brands = await page.evaluate(() =>
     (navigator as Navigator & { userAgentData: { brands: { brand: string }[] } }).userAgentData.brands.map(
       (item) => item.brand,
     ),
   );
-  expect(brands).toContain("Google Chrome");
-  expect(browser.version()).toMatch(/^\d+\./);
+  expect(brands).toContain("Chromium");
+  expect(await page.evaluate(() => navigator.userAgent)).toContain("Electron/");
+  expect(page.url()).toMatch(/^app:\/\/accountable\//);
+  expect(await app.electron.evaluate(({ app: electronApp }) => electronApp.getVersion())).toMatch(/^\d+\./);
 });
 
 test.describe("a tab left open past midnight", () => {

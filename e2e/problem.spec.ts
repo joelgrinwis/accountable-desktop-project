@@ -1,7 +1,4 @@
 import { expect, test } from "./fixtures";
-import { resetToSampleData } from "./helpers";
-
-test.beforeAll(resetToSampleData);
 
 test.beforeEach(async ({ page }) => {
   await page.goto("/");

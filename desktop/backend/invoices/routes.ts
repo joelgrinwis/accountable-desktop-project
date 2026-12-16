@@ -33,7 +33,9 @@ import { INVOICES_CASH } from "./cash.js";
 import { labels as invoiceLabels } from "./labels.js";
 import * as books from "../books/post.js";
 import * as characters from "../company/characters.js";
-import { companyIn, currentSettings, detailsNow, take, type Settings } from "../company/documents.js";
+import { companyIn, currentLogo, currentSettings, detailsNow, take, type Settings } from "../company/documents.js";
+import { look, type Design, type DocumentValues } from "../../../frontend/src/company/layout.js";
+import { pdfReply } from "../pdf.js";
 import {
   documentFigures,
   INVOICE_LINES,
@@ -274,6 +276,21 @@ export function detail(database: Database, invoiceId: number, today: string) {
 }
 
 export type InvoiceDetail = ReturnType<typeof detail>;
+
+/** How quotes and invoices look now, and the logo they carry, from Company settings. */
+function lookNow(database: Database) {
+  const settings = currentSettings(database);
+  const logo = currentLogo(database);
+  const shown = look({ invoice_design: settings.invoice_design as Design, accent_color: settings.accent_color, logo });
+  return { shown, logo };
+}
+
+function pdfRoute(context: Context): Promise<Reply> {
+  const invoice = detail(context.database, pathId(context.params.invoice_id, "invoice_id"), context.clock.today());
+  if (invoice.status === DRAFT) throw conflict(DRAFT_HAS_NO_PDF);
+  const { shown, logo } = lookNow(context.database);
+  return pdfReply(layoutValues(invoice, shown as unknown as Values) as unknown as DocumentValues, logo);
+}
 
 const MARKS: Record<string, string> = { draft: "draft", paid: "paid", overdue: "overdue", void: "void" };
 
@@ -732,6 +749,7 @@ export function invoiceRoutes(router: Router): void {
   router.get("/api/invoices/{invoice_id}", (context) =>
     ok(detail(context.database, pathId(context.params.invoice_id, "invoice_id"), context.clock.today())),
   );
+  router.get("/api/invoices/{invoice_id}/pdf", pdfRoute);
   router.add("PATCH", "/api/invoices/{invoice_id}", saveDraft);
   router.add("POST", "/api/invoices/{invoice_id}/issue", issueRoute);
   router.add("POST", "/api/invoices/{invoice_id}/void", voidRoute);

@@ -1,19 +1,7 @@
 import type { Page, Response } from "@playwright/test";
 
 import { expect, test } from "./fixtures";
-import {
-  addActivity,
-  addLinkedDeal,
-  card,
-  column,
-  dropAtEnd,
-  isoDay,
-  resetToSampleData,
-  SIGNED_IN,
-  signInAs,
-} from "./helpers";
-
-test.beforeAll(resetToSampleData);
+import { addActivity, addLinkedDeal, card, column, dropAtEnd, isoDay, SIGNED_IN } from "./helpers";
 
 function entries(page: Page) {
   return page.getByTestId("timeline-entry");
@@ -117,17 +105,15 @@ test("each logged activity shows who logged it", async ({ page, request }) => {
   await page.goto(`/deals/${deal.id}`);
   await logActivity(page, "Asked about the budget");
 
-  await signInAs(page, "teammate-dana-whitfield");
   await logActivity(page, "Sent the price list");
 
   await expect(entries(page).filter({ hasText: "Asked about the budget" })).toContainText(`by ${SIGNED_IN.name}`);
-  await expect(entries(page).filter({ hasText: "Sent the price list" })).toContainText("by Dana Whitfield");
+  await expect(entries(page).filter({ hasText: "Sent the price list" })).toContainText(`by ${SIGNED_IN.name}`);
 });
 
 test("a deal moved on the board shows who moved it on the deal's timeline", async ({ page, request }) => {
   const { deal } = await addLinkedDeal(request, "Whose move");
   await page.goto("/pipeline");
-  await signInAs(page, "teammate-dana-whitfield");
   await expect(card(page, "Whose move")).toBeVisible();
 
   const moved = page.waitForResponse((reply) => reply.url().endsWith(`/api/deals/${deal.id}/move`));
@@ -136,7 +122,7 @@ test("a deal moved on the board shows who moved it on the deal's timeline", asyn
   await expect(column(page, "qualified").locator('[data-deal="Whose move"]')).toBeVisible();
 
   await page.goto(`/deals/${deal.id}`);
-  await expect(entries(page).filter({ hasText: "Moved from New to Qualified" })).toContainText("by Dana Whitfield");
+  await expect(entries(page).filter({ hasText: "Moved from New to Qualified" })).toContainText(`by ${SIGNED_IN.name}`);
 });
 
 test("a stage change shows in recent activity", async ({ page, request }) => {

@@ -12,7 +12,6 @@ import {
   dropAbove,
   dropAtEnd,
   emptyDatabase,
-  holdDatabaseWrites,
   holdOver,
   isoDay,
   pressKeys,
@@ -473,13 +472,13 @@ test.describe("moves that overlap", () => {
     await page.goto("/pipeline");
     await expect(card(page, "Slow save")).toBeVisible();
 
-    const release = await holdDatabaseWrites();
+    // The backend runs in the app's own process, so a busy database is a save held up on the way to it.
+    const release = await holdMoves(page);
     try {
       await dropAtEnd(page, "Slow save", "won");
       await leaveTheBoardFor(page, "Deals");
       expect((await (await request.get(`/api/deals/${deal.id}`)).json()).stage).toBe("new");
     } finally {
-      // Left locked, every test after this one on the same worker would stall.
       release();
     }
 

@@ -1,11 +1,10 @@
-import type { APIRequestContext, Locator, Page } from "@playwright/test";
+import type { Locator, Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import { API, addBill, addIssuedInvoice, isoDay, resetToSampleData } from "./helpers";
+import { API, addBill, addIssuedInvoice, isoDay } from "./helpers";
 
 // The Profit and loss page (X1 to X19), on a fresh copy with the sample data.
-
-test.beforeEach(resetToSampleData);
 
 const CATEGORIES = ["software", "contractors", "travel", "office", "marketing", "other"];
 const RGB = {
@@ -37,7 +36,7 @@ type Statement = {
   };
 };
 
-async function read(request: APIRequestContext, query = ""): Promise<Statement> {
+async function read(request: Api, query = ""): Promise<Statement> {
   const reply = await request.get(`${API}/books/profit-and-loss${query}`);
   expect(reply.ok()).toBe(true);
   return reply.json();

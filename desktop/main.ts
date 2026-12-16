@@ -1,4 +1,4 @@
-import { app, BrowserWindow, Menu, protocol, session } from "electron";
+import { app, BrowserWindow, dialog, Menu, protocol, session } from "electron";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
@@ -56,7 +56,8 @@ function openWindow() {
     width: 1280,
     height: 860,
     title: "Accountable",
-    webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false },
+    // No spell checker: it would fetch its dictionary from Google.
+    webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false, spellcheck: false },
   });
   // Links go to the system's browser or mail app, never into the app's own window.
   window.webContents.setWindowOpenHandler(({ url }) => {
@@ -68,13 +69,32 @@ function openWindow() {
     event.preventDefault();
     openOutside(url);
   });
+  // A page with changes not saved asks before it goes, on a reload or when the window is closed, which Electron would otherwise refuse without a word.
+  window.webContents.on("will-prevent-unload", (event) => {
+    const choice = dialog.showMessageBoxSync(window, {
+      type: "question",
+      message: "Leave this page?",
+      detail: "Changes you made may not be saved.",
+      buttons: ["Leave", "Stay"],
+      defaultId: 1,
+      cancelId: 1,
+    });
+    if (choice === 0) event.preventDefault();
+  });
   void window.loadURL(`${SCHEME}://${HOST}/`);
+}
+
+// Chromium's own background services, such as its component updater, would call out to Google. The app stays offline.
+for (const name of ["disable-component-update", "disable-background-networking", "disable-sync", "no-pings"]) {
+  app.commandLine.appendSwitch(name);
 }
 
 void app.whenReady().then(() => {
   // The data file is in the usual folder for app data, and a new one starts with the sample data.
   backend = startBackend(path.join(app.getPath("userData"), "accountable.db"));
   protocol.handle(SCHEME, handle);
+  session.defaultSession.setSpellCheckerEnabled(false);
+  session.defaultSession.setSpellCheckerLanguages([]);
   // Offline for good: anything that isn't the app's own address is refused.
   session.defaultSession.webRequest.onBeforeRequest((details, callback) => {
     callback({ cancel: !/^(app|devtools|data|blob):/.test(details.url) });

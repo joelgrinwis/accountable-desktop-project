@@ -1,11 +1,10 @@
-import type { APIRequestContext, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import { addBill, addIssuedInvoice, isoDay, resetToSampleData } from "./helpers";
+import { addBill, addIssuedInvoice, isoDay } from "./helpers";
 
 // The Balance sheet page (X1 to X18), on a fresh copy with the sample data.
-
-test.beforeEach(resetToSampleData);
 
 const ACCOUNTS = ["Cash", "Receivable", "Payable", "Tax payable", "Owner's equity", "Profit to date"] as const;
 const OWNS = "What the business owns";
@@ -48,7 +47,7 @@ function isoOf(written: string | null) {
 
 type Books = Record<string, bigint>;
 
-async function booksOn(request: APIRequestContext, day: string): Promise<Books> {
+async function booksOn(request: Api, day: string): Promise<Books> {
   const reply = await request.get(`/api/books/balances?on=${day}`);
   expect(reply.ok()).toBe(true);
   const { accounts } = (await reply.json()) as { accounts: { key: string; balance_cents: string }[] };

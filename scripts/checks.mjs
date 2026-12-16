@@ -20,6 +20,7 @@ import { createRequire } from "node:module";
 import { availableParallelism, tmpdir, totalmem } from "node:os";
 import path from "node:path";
 
+import { buildDesktop } from "./build-desktop.mjs";
 import { ROOT, localEnv, setup, start, stop } from "./setup.mjs";
 import { TURNS, chooseWorkers, workerPorts } from "./test-plan.mjs";
 import { duration, readPlaywright, readPytest, readVitest, summarize } from "./test-report.mjs";
@@ -111,12 +112,19 @@ function unitLayers(report, text) {
   ];
 }
 
+// The desktop app opens a real window. The cloud has no display, so there it opens on a virtual one.
+const needsDisplay = process.platform === "linux" && !process.env.DISPLAY;
+const XVFB_HELP =
+  "The end-to-end tests need xvfb-run to open the app's window without a display. Install xvfb and try again.";
+
 function browserLayer(name, project, count, report, text) {
   const file = `${project}.json`;
+  const playwrightArgs = [playwright, "test", `--project=${project}`];
   return {
     name,
-    command: node,
-    args: [playwright, "test", `--project=${project}`],
+    command: needsDisplay ? "xvfb-run" : node,
+    args: needsDisplay ? ["-a", "-s", "-screen 0 1920x1080x24", node, ...playwrightArgs] : playwrightArgs,
+    missing: XVFB_HELP,
     live: true,
     env: {
       ACCOUNTABLE_TEST_WORKERS: String(count),
@@ -175,6 +183,8 @@ function plural(count, word) {
 
 /** The end-to-end tests, sharing the machine with any other busy runs. Playwright's own args, such as a file or -g, pick which. */
 async function runEndToEnd(thisRun, env, report, text, args = []) {
+  console.log("\nBuilding the desktop app\n");
+  buildDesktop();
   const otherRuns = await thisRun.otherBusyRuns();
   const workers = chooseBrowserWorkers(otherRuns);
   const sharing = otherRuns > 0 ? `, sharing this computer with ${plural(otherRuns, "other test run")}` : "";

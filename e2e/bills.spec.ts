@@ -1,7 +1,7 @@
 import type { Page } from "@playwright/test";
 
 import { expect, test } from "./fixtures";
-import { addBill, addOrganization, chooseInPicker, emptyDatabase, isoDay } from "./helpers";
+import { SIGNED_IN, addBill, addOrganization, chooseInPicker, emptyDatabase, isoDay } from "./helpers";
 
 // Bills from suppliers (E1 to E24), on a database holding only what each test adds.
 
@@ -348,16 +348,15 @@ test("the table keeps its search, sort, filter and page, and says what its filte
   await expect(page.locator("tbody tr")).toHaveCount(6);
 });
 
-test("a bill's page says who added it and who marked it paid", async ({ page, request, requestAs }) => {
+test("a bill's page says who added it and who marked it paid", async ({ page, request }) => {
   const supplier = await addOrganization(request, "Northwind Software");
   const bill = await addBill(request, { organization_id: supplier.id, bill_number: "NS-1" });
-  const dana = await requestAs("Dana Whitfield");
-  const paid = await dana.patch(`/api/bills/${bill.id}`, { data: { paid_on: isoDay() } });
+  const paid = await request.patch(`/api/bills/${bill.id}`, { data: { paid_on: isoDay() } });
   expect(paid.ok()).toBe(true);
 
   await page.goto(`/bills/${bill.id}`);
-  await expect(details(page)).toContainText(`Added by Alex Rivera on ${shown(isoDay())}`);
-  await expect(details(page)).toContainText(`Last changed by Dana Whitfield on ${shown(isoDay())}`);
+  await expect(details(page)).toContainText(`Added by ${SIGNED_IN.name} on ${shown(isoDay())}`);
+  await expect(details(page)).toContainText(`Last changed by ${SIGNED_IN.name} on ${shown(isoDay())}`);
   await expect(pageHeader(page).getByText("Paid", { exact: true })).toBeVisible();
 });
 

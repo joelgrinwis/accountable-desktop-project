@@ -1,7 +1,7 @@
 import type { Page } from "@playwright/test";
 
 import { expect, test } from "./fixtures";
-import { addProduct, emptyDatabase } from "./helpers";
+import { SIGNED_IN, addProduct, emptyDatabase } from "./helpers";
 
 // The price list (G1 to G12), on a database holding only what each test adds.
 
@@ -209,17 +209,16 @@ test("every product archived says so, with a button that shows them", async ({ p
   await expect(page.getByText("Every product is archived.")).toBeVisible();
   await page.getByRole("button", { name: "Show archived products" }).click();
   await expect(names(page)).toHaveText(["Label printerArchived", "Phone system starter packArchived"]);
-  await expect(page).toHaveURL("/products?archived=1");
+  await expect(page).toHaveURL(/\/products\?archived=1$/);
 });
 
-test("a product's page says who added it and who archived it", async ({ page, request, requestAs }) => {
+test("a product's page says who added it and who archived it", async ({ page, request }) => {
   const product = await addProduct(request, "Rooftop survey");
-  const dana = await requestAs("Dana Whitfield");
-  expect((await dana.patch(`/api/products/${product.id}`, { data: { active: false } })).ok()).toBe(true);
+  expect((await request.patch(`/api/products/${product.id}`, { data: { active: false } })).ok()).toBe(true);
 
   await page.goto(`/products/${product.id}`);
   const details = page.getByRole("region", { name: "Details" });
-  await expect(details).toContainText(`Added by Alex Rivera on ${today()}`);
-  await expect(details).toContainText(`Last changed by Dana Whitfield on ${today()}`);
+  await expect(details).toContainText(`Added by ${SIGNED_IN.name} on ${today()}`);
+  await expect(details).toContainText(`Last changed by ${SIGNED_IN.name} on ${today()}`);
   await expect(details).toContainText("Archived");
 });

@@ -1,10 +1,9 @@
 import type { Locator, Page } from "@playwright/test";
 
 import { expect, test } from "./fixtures";
-import { API, isoDay, resetToSampleData, setOpeningBalance } from "./helpers";
+import { API, isoDay, setOpeningBalance } from "./helpers";
 
 // A fresh copy each time, with the sample company's opening balance as of the chart's first day (B12).
-test.beforeEach(resetToSampleData);
 
 function row(page: Page) {
   return page.getByRole("region", { name: "Cash flow" });

@@ -1,16 +1,8 @@
-import type { APIRequestContext, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import {
-  addActivity,
-  addContact,
-  addDeal,
-  addLinkedDeal,
-  addOrganization,
-  emptyDatabase,
-  isoDay,
-  resetToSampleData,
-} from "./helpers";
+import { addActivity, addContact, addDeal, addLinkedDeal, addOrganization, emptyDatabase, isoDay } from "./helpers";
 
 const API = "/api";
 
@@ -27,7 +19,7 @@ function dayLastMonth() {
   return isoDay(-(new Date().getDate() + 3));
 }
 
-function dealFor(request: APIRequestContext) {
+function dealFor(request: Api) {
   return async () => {
     const organization = await addOrganization(request, "Known Co");
     const contact = await addContact(request, "Known Person", organization.id);
@@ -36,7 +28,7 @@ function dealFor(request: APIRequestContext) {
 }
 
 /** Known answers: two wins this month, one last month, three open deals, one late. */
-async function knownData(request: APIRequestContext) {
+async function knownData(request: Api) {
   const links = await dealFor(request)();
   await addDeal(request, "Win one", { ...links, stage: "won", value: 30000, close_date: isoDay(0) });
   await addDeal(request, "Win two", { ...links, stage: "won", value: 12000, close_date: isoDay(0) });
@@ -263,8 +255,6 @@ test.describe("with a small known dataset", () => {
 });
 
 test.describe("with the sample data", () => {
-  test.beforeAll(resetToSampleData);
-
   test("both charts cover 12 months with the current one marked so far, and each has a hover tooltip", async ({
     page,
     request,

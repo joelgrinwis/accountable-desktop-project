@@ -1,11 +1,10 @@
-import type { APIRequestContext, Page, Response } from "@playwright/test";
+import type { Page, Response } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import { API, addLinkedDeal, addProduct, addQuote, resetToSampleData, sendQuote } from "./helpers";
+import { API, addLinkedDeal, addProduct, addQuote, sendQuote } from "./helpers";
 
 // An invoice made from an accepted quote (V33 to V38, Q38), on a temporary database.
-
-test.beforeEach(resetToSampleData);
 
 type Line = {
   product_id: number;
@@ -25,14 +24,14 @@ function pageHeader(page: Page) {
   return page.getByRole("main").getByRole("heading", { level: 1 }).locator("xpath=../../..");
 }
 
-async function readJson<T>(request: APIRequestContext, path: string) {
+async function readJson<T>(request: Api, path: string) {
   const reply = await request.get(`${API}${path}`);
   expect(reply.ok()).toBe(true);
   return (await reply.json()) as T;
 }
 
 /** An accepted quote with three lines, priced by hand, on a new deal that the accepting makes won. */
-async function acceptedQuote(request: APIRequestContext, name: string) {
+async function acceptedQuote(request: Api, name: string) {
   const set = await request.patch(`${API}/settings`, { data: { tax_label: "Sales tax", tax_rate: "8.875" } });
   expect(set.ok()).toBe(true);
   const { deal } = await addLinkedDeal(request, name, { stage: "proposal" });

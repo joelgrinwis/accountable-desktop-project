@@ -1,9 +1,7 @@
 import type { Locator, Page, Route } from "@playwright/test";
 
-import { expect, test } from "./fixtures";
-import { SIGNED_IN, addLinkedDeal, card, chooseTeammate, column, isoDay, resetToSampleData } from "./helpers";
-
-test.beforeAll(resetToSampleData);
+import { expect, restartApp, test } from "./fixtures";
+import { SIGNED_IN, addLinkedDeal, card, column, isoDay } from "./helpers";
 
 type Mode = "light" | "dark";
 type Theme = "Light" | "Dark" | "System";
@@ -53,16 +51,6 @@ async function expectChecked(page: Page, theme: Theme) {
   await expect(menu(page)).toHaveCount(0);
 }
 
-async function signOut(page: Page) {
-  await menuButton(page).click();
-  await menu(page).getByRole("menuitem", { name: "Sign out" }).click();
-  await expect(page.getByRole("heading", { level: 1, name: "Sign in" })).toBeVisible();
-}
-
-function signInPanel(page: Page) {
-  return page.getByRole("main").locator(":scope > div");
-}
-
 /** The page in this mode, judged by its colors and a panel on it: the top bar unless another is named. */
 async function expectMode(page: Page, mode: Mode, panel: Locator = page.getByRole("banner")) {
   const colors = SURFACES[mode];
@@ -81,7 +69,7 @@ async function switchBothWays(page: Page) {
   await expectMode(page, "light");
 }
 
-test("the menu shows the initials, the name and email, the themes, Company settings and Sign out", async ({
+test("the menu shows the initials, the name and email, the themes and Company settings, and no Sign out", async ({
   page,
   request,
 }) => {
@@ -109,7 +97,6 @@ test("the menu shows the initials, the name and email, the themes, Company setti
     "Journal",
     "Aged balances",
     "Company settings",
-    "Sign out",
   ]);
 
   // 240px wide on the raised surface, below the button and lined up with its right edge.
@@ -180,7 +167,7 @@ for (const [theme, mode] of [
   ["System", "dark"],
   ["Light", "light"],
 ] as const) {
-  test(`${theme} on a dark device survives a reload, a new tab and signing out`, async ({ page, context }) => {
+  test(`${theme} on a dark device survives a reload and a restart of the app`, async ({ app, page }) => {
     await page.emulateMedia({ colorScheme: "dark" });
     await page.goto("/");
     await chooseTheme(page, theme);
@@ -190,21 +177,15 @@ for (const [theme, mode] of [
     await expectMode(page, mode);
     await expectChecked(page, theme);
 
-    const tab = await context.newPage();
-    await tab.emulateMedia({ colorScheme: "dark" });
-    await tab.goto("/pipeline");
-    await expectMode(tab, mode);
-    await tab.close();
-
-    await signOut(page);
-    await expectMode(page, mode, signInPanel(page));
-    await chooseTeammate(page, SIGNED_IN.name);
-    await expectMode(page, mode);
-    await expectChecked(page, theme);
+    const again = await restartApp(app);
+    await again.page.emulateMedia({ colorScheme: "dark" });
+    await again.page.goto("/pipeline");
+    await expectMode(again.page, mode);
+    await expectChecked(again.page, theme);
   });
 }
 
-test("System follows the device while the page is open, on the sign-in screen too", async ({ page }) => {
+test("System follows the device while the page is open", async ({ page }) => {
   await page.emulateMedia({ colorScheme: "light" });
   await page.goto("/organizations");
   await chooseTheme(page, "System");
@@ -216,9 +197,6 @@ test("System follows the device while the page is open, on the sign-in screen to
   await page.emulateMedia({ colorScheme: "light" });
   await expectMode(page, "light");
 
-  await signOut(page);
-  await page.emulateMedia({ colorScheme: "dark" });
-  await expectMode(page, "dark", signInPanel(page));
   expect(await page.evaluate(() => "notReloaded" in window)).toBe(true);
 });
 
@@ -232,9 +210,9 @@ for (const [theme, device] of [
     await chooseTheme(page, theme);
     await expectMode(page, "dark");
 
-    // The app's script also brings the styles, so until it runs the page has none.
+    // Held back, the app's script hasn't run, so what is in place is only what the page itself set.
     const held: Route[] = [];
-    await page.route("**/src/main.tsx", (route) => {
+    await page.route("**/assets/index-*.js", (route) => {
       held.push(route);
     });
     await page.reload({ waitUntil: "commit" });
@@ -254,7 +232,7 @@ for (const [theme, device] of [
 
 test("the menu is on every screen and works there", async ({ page, request, expectConsoleError }) => {
   expectConsoleError(/404 \(Not Found\).*\/api\/deals\/\d+/);
-  expectConsoleError(/ERR_CONNECTION_REFUSED|Failed to fetch/);
+  expectConsoleError(/ERR_CONNECTION_REFUSED|ERR_UNEXPECTED|Failed to fetch/);
   const { deal } = await addLinkedDeal(request, "Menu everywhere");
   const { deal: gone } = await addLinkedDeal(request, "Menu gone");
   await request.delete(`/api/deals/${gone.id}`);
@@ -613,14 +591,6 @@ for (const mode of ["light", "dark"] as const) {
           await page.getByRole("combobox", { name: SEARCH_BOX }).fill("an");
           const results = page.getByRole("listbox", { name: "Search results" });
           await expect(results.getByRole("option").first()).toBeVisible();
-        },
-      },
-      // Last, since it signs out.
-      {
-        path: "/",
-        ready: async (page) => {
-          await signOut(page);
-          await expect(page.getByRole("button", { name: SIGNED_IN.name })).toBeVisible();
         },
       },
     ];

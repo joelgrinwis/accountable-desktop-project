@@ -10,9 +10,7 @@ import {
   chooseInPicker,
   emptyDatabase,
   isoDay,
-  resetToSampleData,
   SIGNED_IN,
-  signInAs,
   startInvoice,
 } from "./helpers";
 
@@ -38,8 +36,6 @@ function today() {
 }
 
 test.describe("tables", () => {
-  test.beforeAll(resetToSampleData);
-
   test("organizations can be added, found, sorted, edited and deleted, and each change survives a refresh", async ({
     page,
   }) => {
@@ -465,8 +461,6 @@ test.describe("tables", () => {
 });
 
 test.describe("record pages", () => {
-  test.beforeAll(resetToSampleData);
-
   test("clicking a row opens the record", async ({ page }) => {
     await page.goto("/deals?q=security+review");
     await page.getByRole("cell", { name: "Marlowe Insurance" }).click();
@@ -577,9 +571,7 @@ test.describe("record pages", () => {
     await expect(heading(page, "Organizations")).toBeVisible();
   });
 
-  test("a new organization shows who added it, and who last changed it once another teammate edits it", async ({
-    page,
-  }) => {
+  test("a new organization shows who added it, and who last changed it once it is edited", async ({ page }) => {
     await page.goto("/organizations");
     await page.getByRole("button", { name: "Add organization" }).click();
     await dialog(page).getByLabel("Name").fill("Whose Idea Ltd");
@@ -592,17 +584,16 @@ test.describe("record pages", () => {
     await expect(details).toContainText(`Added by ${SIGNED_IN.name} on ${today()}`);
     await expect(details).not.toContainText("Last changed");
 
-    await signInAs(page, "teammate-dana-whitfield");
     await page.getByRole("button", { name: "Edit", exact: true }).click();
     await dialog(page).getByLabel("Industry").fill("Consulting");
     await dialog(page).getByRole("button", { name: "Save organization" }).click();
-    await expect(details).toContainText(`Last changed by Dana Whitfield on ${today()}`);
+    await expect(details).toContainText(`Last changed by ${SIGNED_IN.name} on ${today()}`);
     await expect(details).toContainText(`Added by ${SIGNED_IN.name} on ${today()}`);
   });
 });
 
 test.describe("empty tables", () => {
-  test.beforeAll(emptyDatabase);
+  test.beforeEach(emptyDatabase);
 
   test("an empty table invites the first record, and a search with no matches offers to clear it", async ({ page }) => {
     for (const [path, noun] of [

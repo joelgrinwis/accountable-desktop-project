@@ -309,7 +309,8 @@ function logo(context: Context): Reply {
     "SELECT id, image, media_type FROM company_logo",
   );
   if (!found) throw new HttpError(404, "No logo");
-  return { status: 200, body: { binary: found.image, media_type: found.media_type } };
+  // The picture itself, with its type, as a browser would be given it.
+  return { status: 200, body: new Uint8Array(found.image), headers: { "content-type": found.media_type } };
 }
 
 export function settingsRoutes(router: Router): void {

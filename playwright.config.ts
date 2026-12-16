@@ -3,8 +3,6 @@ import { fileURLToPath } from "node:url";
 
 import { defineConfig } from "@playwright/test";
 
-import { READY } from "./scripts/test-plan.mjs";
-
 const root = path.dirname(fileURLToPath(import.meta.url));
 const database = process.env.ACCOUNTABLE_DB;
 
@@ -47,20 +45,7 @@ export default defineConfig({
     { name: "speed", testMatch: "stress.spec.ts", fullyParallel: false },
   ],
   use: {
-    // The installed Google Chrome. GitHub's Ubuntu runner has one too, so CI tests with it as well.
-    channel: "chrome",
-    // Each Chrome starts with no shader cache, and browsers compiling shaders side by
-    // side can stall on macOS's shared Metal cache. A stalled GPU process stops the
-    // page drawing, which hangs the test. Nothing here needs a real GPU.
-    launchOptions: { args: ["--disable-gpu"] },
     viewport: { width: 1440, height: 900 },
     trace: "off",
-    screenshot: "only-on-failure",
-  },
-  webServer: {
-    command: "node scripts/test-servers.mjs",
-    wait: { stdout: new RegExp(READY) },
-    cwd: root,
-    reuseExistingServer: false,
   },
 });

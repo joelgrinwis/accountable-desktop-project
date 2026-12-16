@@ -1,23 +1,14 @@
 import { readFileSync } from "node:fs";
 
-import type { APIRequestContext, Page, TestInfo } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import type { RunningApp } from "./app";
+import { saveFile } from "./desktop";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import {
-  API,
-  addLinkedDeal,
-  addQuote,
-  findDeal,
-  findProduct,
-  pdfText,
-  resetToSampleData,
-  sendQuote,
-  SIGNED_IN,
-} from "./helpers";
+import { API, addLinkedDeal, addQuote, findDeal, findProduct, pdfText, sendQuote, SIGNED_IN } from "./helpers";
 
 // Quotes (Q5 to Q37), from the sample data, with any quote a test needs made through the API.
-
-test.beforeEach(resetToSampleData);
 
 const LICENSE = "Standard license, per user per year";
 const TRAINING = "Training day, on site";
@@ -55,26 +46,21 @@ function squashed(text: string | null) {
   return (text ?? "").replace(/\s+/g, " ");
 }
 
-async function lineOf(request: APIRequestContext, name: string, quantity = 1) {
+async function lineOf(request: Api, name: string, quantity = 1) {
   const product = await findProduct(request, name);
   return { product_id: product.id, quantity, unit_price_cents: product.unit_price_cents };
 }
 
 /** A sent quote on a new deal in Proposal, for tests that need one of their own. */
-async function sentQuoteOnANewDeal(request: APIRequestContext, name: string) {
+async function sentQuoteOnANewDeal(request: Api, name: string) {
   const { deal, contact } = await addLinkedDeal(request, name, { stage: "proposal" });
   const quote = await sendQuote(request, (await addQuote(request, deal.id, [await lineOf(request, LICENSE, 3)])).id);
   return { deal, contact, quote };
 }
 
-async function download(page: Page, testInfo: TestInfo) {
-  const [file] = await Promise.all([
-    page.waitForEvent("download"),
-    pageHeader(page).getByRole("button", { name: "Download PDF" }).click(),
-  ]);
-  const saved = testInfo.outputPath(file.suggestedFilename());
-  await file.saveAs(saved);
-  return { name: file.suggestedFilename(), bytes: readFileSync(saved), text: squashed(pdfText(saved)) };
+async function download(app: RunningApp, page: Page) {
+  const file = await saveFile(app, () => pageHeader(page).getByRole("button", { name: "Download PDF" }).click());
+  return { name: file.name, bytes: readFileSync(file.path), text: squashed(await pdfText(file.path)) };
 }
 
 async function addProduct(page: Page, name: string) {
@@ -84,9 +70,10 @@ async function addProduct(page: Page, name: string) {
 }
 
 test("a quote with three lines adds up the same in the form, the preview, the table and the PDF", async ({
+  app,
   page,
   request,
-}, testInfo) => {
+}) => {
   const deal = await findDeal(request, "Network refresh");
   await page.goto(`/deals/${deal.id}`);
   await page.getByRole("region", { name: "Quotes" }).getByRole("link", { name: "New quote" }).click();
@@ -114,7 +101,7 @@ test("a quote with three lines adds up the same in the form, the preview, the ta
   await expect(heading(page, quote.number)).toBeVisible();
   expect([quote.subtotal_cents, quote.tax_cents, quote.total_cents]).toEqual([700850, 62200, 763050]);
 
-  const pdf = await download(page, testInfo);
+  const pdf = await download(app, page);
   for (const sum of sums) expect(pdf.text).toContain(sum);
   // The line's description, taken from the product, sits between its name and its figures.
   expect(pdf.text).toContain(LICENSE);
@@ -214,15 +201,16 @@ test("copying makes a new draft with the same lines, and declining marks the old
 });
 
 test("the PDF downloads named after its number, with the company, Prepared for and the lines", async ({
+  app,
   page,
   request,
-}, testInfo) => {
+}) => {
   const deal = await findDeal(request, "Press line monitoring");
   const quote = await sendQuote(request, (await addQuote(request, deal.id, [await lineOf(request, TRAINING, 2)])).id);
   await page.goto(`/quotes/${quote.id}`);
   await expect(heading(page, quote.number)).toBeVisible();
 
-  const pdf = await download(page, testInfo);
+  const pdf = await download(app, page);
   expect(pdf.name).toBe(`${quote.number}.pdf`);
   expect(pdf.bytes.subarray(0, 5).toString()).toBe("%PDF-");
   for (const part of [

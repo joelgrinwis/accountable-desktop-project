@@ -1,12 +1,10 @@
-import type { APIRequestContext, Page } from "@playwright/test";
+import type { Page } from "@playwright/test";
+import type { Api } from "./api";
 
 import { expect, test } from "./fixtures";
-import { isoDay, resetToSampleData } from "./helpers";
+import { isoDay } from "./helpers";
 
 // The Aged balances page (X1 to X20) on the sample data, which has customers and suppliers in every part (X19).
-
-test.describe.configure({ mode: "serial" });
-test.beforeAll(resetToSampleData);
 
 const PARTS = ["Not yet due", "1 to 30 days", "31 to 60 days", "61 to 90 days", "Over 90 days"];
 const COLORS = {
@@ -43,7 +41,7 @@ async function openFromMenu(page: Page) {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Aged balances");
 }
 
-async function totalFor(request: APIRequestContext, view: "customers" | "suppliers") {
+async function totalFor(request: Api, view: "customers" | "suppliers") {
   const reply = await request.get(`/api/aged-balances/${view}`);
   expect(reply.ok()).toBe(true);
   return (await reply.json()) as {
