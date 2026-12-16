@@ -682,32 +682,32 @@ function money(context: Context): Reply {
      LEFT JOIN (SELECT invoice_id, SUM(amount_cents) AS paid FROM payments GROUP BY invoice_id) paid ON paid.invoice_id = invoices.id
      WHERE invoices.status = 'issued'`,
   );
-  const groups = new Map(figures.GROUPS.map((group) => [group, { cents: 0, count: 0 }]));
+  const groups = new Map(figures.GROUPS.map((group) => [group, { cents: 0n, count: 0 }]));
   for (const row of issued) {
     const owed = figures.owed(ISSUED, row.total_cents as number, row.paid as number);
     if (owed > 0) {
       const group = groups.get(figures.lateGroup(row.due_date as string, today))!;
-      group.cents += owed;
+      group.cents += BigInt(owed);
       group.count += 1;
     }
   }
   const shown = lastMonths(today);
   const byMonth = new Map(
-    shown.map((month) => [month.key, { month: month.key, label: month.label, cents: 0, count: 0 }]),
+    shown.map((month) => [month.key, { month: month.key, label: month.label, cents: 0n, count: 0 }]),
   );
-  const payments = rows<{ paid_on: string; cents: number; count: number }>(
+  const payments = rows<{ paid_on: string; cents: string; count: number }>(
     database,
-    `SELECT paid_on, SUM(amount_cents) AS cents, COUNT(*) AS count FROM payments WHERE paid_on >= ? AND paid_on <= ? GROUP BY paid_on`,
+    `SELECT paid_on, CAST(SUM(amount_cents) AS TEXT) AS cents, COUNT(*) AS count FROM payments WHERE paid_on >= ? AND paid_on <= ? GROUP BY paid_on`,
     `${shown[0]!.key}-01`,
     today,
   );
   for (const payment of payments) {
     const month = byMonth.get(monthKey(payment.paid_on))!;
-    month.cents += payment.cents;
+    month.cents += BigInt(payment.cents);
     month.count += payment.count;
   }
-  const total = (items: { cents: number; count: number }[]) => ({
-    cents: String(items.reduce((sum, item) => sum + item.cents, 0)),
+  const total = (items: { cents: bigint; count: number }[]) => ({
+    cents: String(items.reduce((sum, item) => sum + item.cents, 0n)),
     count: items.reduce((sum, item) => sum + item.count, 0),
   });
   const all = [...groups.values()];
