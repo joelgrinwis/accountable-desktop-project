@@ -19,7 +19,7 @@ export type Kind = {
 
 const holding = (column: string) => `lower(${column}) LIKE '%' || :text || '%' ESCAPE '/'`;
 
-/** The text to look for, escaped so % and _ match only themselves, and lowered as the database lowers. */
+/** The text to look for, escaped so % and _ match only themselves. */
 function searchText(context: Context): string {
   const value = (context.query.get("q") ?? "").trim();
   if (!context.query.has("q")) throw fieldError({ q: "Check this field" });
@@ -28,10 +28,8 @@ function searchText(context: Context): string {
   return value;
 }
 
-const lowerAscii = (text: string) => text.replace(/[A-Z]/g, (letter) => letter.toLowerCase());
-
 function escapeLike(text: string): string {
-  return lowerAscii(text).replaceAll("/", "//").replaceAll("%", "/%").replaceAll("_", "/_");
+  return text.toLowerCase().replaceAll("/", "//").replaceAll("%", "/%").replaceAll("_", "/_");
 }
 
 /** Letters before their accents, so Émile sorts among the Es. */

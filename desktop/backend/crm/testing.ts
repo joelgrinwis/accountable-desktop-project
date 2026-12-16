@@ -1,5 +1,7 @@
 /** What the CRM tests share: records put straight in the database, and the body of a new deal. */
-import { type Body, NOW, TODAY, type TestApp } from "../area-testing.js";
+import { createApp } from "../app.js";
+import { type Body, NOW, type Reply, TODAY, type TestApp } from "../area-testing.js";
+import type { Hold } from "../http.js";
 import { insert, stored } from "../common.js";
 import type { Values } from "../common.js";
 import { addDeal, type Stage } from "./rules.js";
@@ -62,3 +64,12 @@ export const at = (text: string): string => stored(new Date(`${text.replace(" ",
 
 export const get = (t: TestApp, table: string, id: number): Body =>
   t.database.prepare(`SELECT * FROM ${table} WHERE id = ?`).get(id) as unknown as Body;
+
+/** The app on the same data with other holds, as a later area would add them. */
+export function withHolds(t: TestApp, holds: Hold[]): Pick<TestApp, "get" | "delete"> {
+  const held = createApp(t.database, t.clock, holds);
+  return {
+    get: (url) => held.request("GET", url) as Promise<Reply>,
+    delete: (url) => held.request("DELETE", url) as Promise<Reply>,
+  };
+}

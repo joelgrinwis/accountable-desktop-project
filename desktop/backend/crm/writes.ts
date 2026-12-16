@@ -110,10 +110,10 @@ function exists(database: Database, table: string, id: number): boolean {
   return database.prepare(`SELECT 1 FROM ${table} WHERE id = ?`).get(id) !== undefined;
 }
 
-const plural = (count: number, noun: string) =>
+export const plural = (count: number, noun: string) =>
   count === 1 ? `1 ${noun}` : `${count} ${noun.endsWith("y") ? `${noun.slice(0, -1)}ies` : `${noun}s`}`;
 
-const listed = (items: string[]) =>
+export const listed = (items: string[]) =>
   items.length === 1 ? items[0]! : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`;
 
 /** Stops the delete of a held record with a 409, in the words its dialog uses. */

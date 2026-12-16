@@ -21,6 +21,10 @@ export function openDatabase(file: string): Database {
   if (file !== ":memory:") mkdirSync(path.dirname(file), { recursive: true });
   const database = new DatabaseSync(file);
   database.exec("PRAGMA foreign_keys = ON");
+  // Takes the place of SQLite's own lower(), which knows only A to Z, so search ignores case in every language (K2).
+  database.function("lower", { deterministic: true }, (value) =>
+    typeof value === "string" ? value.toLowerCase() : value,
+  );
   if (file !== ":memory:") database.exec("PRAGMA journal_mode = DELETE");
   if (!hasTables(database)) database.exec(readFileSync(SCHEMA, "utf8"));
   return database;
