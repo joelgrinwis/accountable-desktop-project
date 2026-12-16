@@ -18,7 +18,7 @@ function addRecords(database: ReturnType<typeof openDatabase>): void {
     .prepare("INSERT INTO organizations (name, created_at, updated_at) VALUES ('Typed In Ltd', ?, ?)")
     .run(at, at);
   database
-    .prepare("INSERT INTO number_counters (kind, last_number, created_at, updated_at) VALUES ('quote', 5, ?, ?)")
+    .prepare("INSERT INTO number_counters (kind, last_number, created_at, updated_at) VALUES ('typed_in', 5, ?, ?)")
     .run(at, at);
   database
     .prepare(
