@@ -46,6 +46,8 @@ export const website: Parser<string | null> = (value) => {
   let found = optionalText(value);
   if (found === null) return null;
   if (!HAS_SCHEME.test(found)) found = `https://${found}`;
+  // new URL would repair "http:example.com" and "https:////example.com", which are no address.
+  if (!/^https?:\/\/[^/]/i.test(found)) throw new Invalid(WEBSITE_MESSAGE);
   try {
     const url = new URL(found);
     if (!["http:", "https:"].includes(url.protocol) || !url.hostname || /\s/.test(found))
@@ -89,7 +91,9 @@ export const day: Parser<string> = (value) => {
   const found = text(value);
   const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(found);
   if (!match) throw new Invalid();
-  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+  // Date.UTC reads a year under 100 as 19xx, so the year is set apart.
+  const date = new Date(0);
+  date.setUTCFullYear(Number(match[1]), Number(match[2]) - 1, Number(match[3]));
   if (date.toISOString().slice(0, 10) !== found || Number(match[1]) < 1) throw new Invalid();
   return found;
 };
@@ -103,7 +107,9 @@ export const incomingTime: Parser<string> = (value) => {
   const [, date, clock = "00:00", seconds = "00", fraction = "", zone = "Z"] = match;
   const offset = zone.toUpperCase() === "Z" ? "Z" : `${zone.slice(0, 3)}:${zone.slice(-2)}`;
   const parsed = new Date(`${date}T${clock}:${seconds}${offset}`);
-  if (Number.isNaN(parsed.getTime())) throw new Invalid();
+  // The calendar runs from year 1 to year 9999, as the database's dates do.
+  if (Number.isNaN(parsed.getTime()) || parsed.getUTCFullYear() < 1 || parsed.getUTCFullYear() > 9999)
+    throw new Invalid();
   const iso = parsed.toISOString();
   return `${iso.slice(0, 10)} ${iso.slice(11, 19)}.${fraction.padEnd(6, "0")}`;
 };
