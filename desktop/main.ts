@@ -1,10 +1,13 @@
-import { app, BrowserWindow, protocol, session, shell } from "electron";
+import { app, BrowserWindow, Menu, protocol, session } from "electron";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { answerApi } from "./api.js";
+import { dataActions } from "./data.js";
+import { openOutside } from "./links.js";
+import { buildMenu } from "./menu.js";
 
 const SCHEME = "app";
 const HOST = "accountable";
@@ -54,11 +57,13 @@ function openWindow() {
   });
   // Links go to the system's browser or mail app, never into the app's own window.
   window.webContents.setWindowOpenHandler(({ url }) => {
-    if (/^(https?|mailto):/.test(url)) void shell.openExternal(url);
+    openOutside(url);
     return { action: "deny" };
   });
   window.webContents.on("will-navigate", (event, url) => {
-    if (!url.startsWith(`${SCHEME}://${HOST}/`)) event.preventDefault();
+    if (url.startsWith(`${SCHEME}://${HOST}/`)) return;
+    event.preventDefault();
+    openOutside(url);
   });
   void window.loadURL(`${SCHEME}://${HOST}/`);
 }
@@ -69,6 +74,11 @@ void app.whenReady().then(() => {
   session.defaultSession.webRequest.onBeforeRequest((details, callback) => {
     callback({ cancel: !/^(app|devtools|data|blob):/.test(details.url) });
   });
+  // PDFs and other files the app makes are saved through the system's Save dialog.
+  session.defaultSession.on("will-download", (_event, item) => {
+    item.setSaveDialogOptions({ defaultPath: path.join(app.getPath("downloads"), item.getFilename()) });
+  });
+  Menu.setApplicationMenu(buildMenu(dataActions));
   openWindow();
   app.on("activate", () => {
     if (BrowserWindow.getAllWindows().length === 0) openWindow();
