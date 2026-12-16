@@ -1,6 +1,6 @@
 /** The sentence for each event an entry records, written once when the entry is posted. */
 
-const WITH_DOCUMENT: Record<string, string> = {
+export const WITH_DOCUMENT: Record<string, string> = {
   invoice_issued: "Invoice {} issued",
   payment_recorded: "Payment received on {}",
   bill_added: "Bill {}",
@@ -11,7 +11,7 @@ const WITH_DOCUMENT: Record<string, string> = {
   bill_unpaid: "Bill {} marked unpaid",
   bill_deleted: "Bill {} deleted",
 };
-const WITHOUT_DOCUMENT: Record<string, string> = {
+export const WITHOUT_DOCUMENT: Record<string, string> = {
   invoice_issued: "Invoice issued",
   payment_recorded: "Payment received",
   bill_added: "Bill added",
