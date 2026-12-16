@@ -7,7 +7,7 @@
 import { inTransaction, type Database } from "../database.js";
 import { addDays, replyTime, storedTime } from "../days.js";
 import { USER } from "../app.js";
-import { HttpError, ok, type Context, type Reply, type Router } from "../http.js";
+import { HttpError, created, deleted, ok, type Context, type Reply, type Router } from "../http.js";
 import { lastMonths, monthKey } from "../chartMonths.js";
 import { all, get, run } from "../sql.js";
 import {
@@ -291,7 +291,7 @@ function addBill(context: Context): Reply {
     billAdded(database, created, bill, supplier?.name ?? null, USER.id, now);
     return created;
   });
-  return { status: 201, body: detail(find(database, newId)) };
+  return created(detail(find(database, newId)));
 }
 
 function editBill(context: Context): Reply {
@@ -334,7 +334,7 @@ function deleteBill(context: Context): Reply {
     billDeleted(database, billId, USER.id, clock.now());
     run(database, "DELETE FROM bills WHERE id = ?", billId);
   });
-  return { status: 204, body: null };
+  return deleted();
 }
 
 type Owing = {

@@ -29,7 +29,7 @@ describe("starting the backend", () => {
     const second = startBackend(file, clock);
     const organizations = (await second.app.request("GET", "/api/organizations")).body as { name: string }[];
     expect(organizations.map((each) => each.name)).toContain("Mine");
-    expect(organizations).toHaveLength(25);
+    expect(organizations).toHaveLength(31);
   });
 
   it("answers the frontend's requests as JSON, with no body for a delete", async () => {
