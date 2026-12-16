@@ -28,10 +28,8 @@ const PENDING = [
   "/api/contacts",
   "/api/dashboard",
   "/api/deals",
-  "/api/invoices",
   "/api/meta",
   "/api/organizations",
-  "/api/quotes",
   "/api/search",
 ];
 

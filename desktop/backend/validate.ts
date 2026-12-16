@@ -1,10 +1,48 @@
 import { invalid, MAX_CENTS, MAX_ID } from "./common.js";
+import { HttpError } from "./http.js";
 
 /** Thrown by a check for a value that is the right kind but breaks a rule, with the rule's own message. */
 export class Refusal extends Error {}
 
 export type Check = (value: unknown) => unknown;
 export type Spec = Record<string, { check: Check; required?: boolean; message?: string }>;
+
+/** Several bad fields at once, such as the places inside a list of lines. */
+export class Problems extends Error {
+  constructor(readonly fields: Record<string, string>) {
+    super("Check the form.");
+  }
+}
+
+/** A list of records, each read against its own spec. A line is keyed by its whole place, such as lines.2.quantity. */
+export function list(
+  name: string,
+  spec: Spec,
+  messages: Record<string, string>,
+  limit: { max: number; message: string; before?: boolean },
+): Check {
+  return (value) => {
+    if (!Array.isArray(value)) throw new Error("not a list");
+    if (limit.before && value.length > limit.max) throw new Refusal(limit.message);
+    const problems: Record<string, string> = {};
+    const items = value.map((item, place) => {
+      try {
+        return read(item, spec, messages);
+      } catch (error) {
+        if (error instanceof HttpError && error.fields) {
+          const isBody = "body" in error.fields;
+          if (isBody) problems[`${name}.${place}`] = messages[name] ?? "Check this field";
+          else for (const [field, message] of Object.entries(error.fields)) problems[`${name}.${place}.${field}`] = message;
+          return null;
+        }
+        throw error;
+      }
+    });
+    if (Object.keys(problems).length > 0) throw new Problems(problems);
+    if (!limit.before && value.length > limit.max) throw new Refusal(limit.message);
+    return items;
+  };
+}
 export const MISSING = Symbol("missing");
 
 export function isStorable(text: string): boolean {
@@ -33,7 +71,8 @@ export function read(body: unknown, spec: Spec, messages: Record<string, string>
       const value = object[name];
       values[name] = typeof value === "string" ? field.check(storable(value)) : field.check(value);
     } catch (error) {
-      problems[name] = error instanceof Refusal ? error.message : fallback;
+      if (error instanceof Problems) Object.assign(problems, error.fields);
+      else problems[name] = error instanceof Refusal ? error.message : fallback;
     }
   }
   if (Object.keys(problems).length > 0) throw invalid(problems);

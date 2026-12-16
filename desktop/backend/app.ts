@@ -3,6 +3,8 @@ import { type Clock, Router } from "./http.js";
 import { crmRoutes } from "./crm/routes.js";
 import { settingsRoutes } from "./company/settings.js";
 import { productRoutes } from "./products/routes.js";
+import { quoteRoutes } from "./quotes/routes.js";
+import { invoiceRoutes } from "./invoices/routes.js";
 
 /** The only person who uses the desktop app (INTENT.md). The email is a guess: INTENT.md gives only the name. */
 export const USER = {
@@ -13,7 +15,7 @@ export const USER = {
 } as const;
 
 /** Each area adds its routes here. */
-const AREAS: ((router: Router) => void)[] = [crmRoutes, productRoutes, settingsRoutes];
+const AREAS: ((router: Router) => void)[] = [crmRoutes, productRoutes, settingsRoutes, quoteRoutes, invoiceRoutes];
 
 export type App = {
   router: Router;
