@@ -21,11 +21,12 @@ export type App = {
   request: (method: string, url: string, body?: unknown) => Promise<{ status: number; body: unknown }>;
 };
 
-export function createApp(database: Database, clock: Clock): App {
+export function createApp(database: Database, clock: Clock, extraHolds: readonly Hold[] = []): App {
   const router = new Router();
   for (const addRoutes of AREAS) addRoutes(router);
   return {
     router,
-    request: (method, url, body) => router.dispatch({ database, clock, holds: HOLDS }, method, url, body),
+    request: (method, url, body) =>
+      router.dispatch({ database, clock, holds: [...HOLDS, ...extraHolds] }, method, url, body),
   };
 }

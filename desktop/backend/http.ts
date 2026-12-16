@@ -47,6 +47,9 @@ export class HttpError extends Error {
 }
 
 export const ok = (body: unknown): Reply => ({ status: 200, body });
+export const created = (body: unknown): Reply => ({ status: 201, body });
+/** A delete that worked: no body. */
+export const deleted = (): Reply => ({ status: 204, body: null });
 
 type Route = { method: string; segments: string[]; handler: Handler };
 
@@ -69,6 +72,18 @@ export class Router {
 
   get(pattern: string, handler: Handler): void {
     this.add("GET", pattern, handler);
+  }
+
+  post(pattern: string, handler: Handler): void {
+    this.add("POST", pattern, handler);
+  }
+
+  patch(pattern: string, handler: Handler): void {
+    this.add("PATCH", pattern, handler);
+  }
+
+  delete(pattern: string, handler: Handler): void {
+    this.add("DELETE", pattern, handler);
   }
 
   /** Every route's method and pattern, as the Python backend's OpenAPI listed them. */
