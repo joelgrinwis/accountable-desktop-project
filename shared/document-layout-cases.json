@@ -1,5 +1,5 @@
 {
-  "about": "Quotes and invoices given to company/layout.py and company/layout.ts, and the text of every line drawn, page by page, in the order drawn. Both sides must give these exactly.",
+  "about": "Quotes and invoices given to frontend/src/company/layout.ts, and the text of every line drawn, page by page, in the order drawn. The layout must give these exactly.",
   "cases": [
     {
       "name": "a short invoice in Classic",

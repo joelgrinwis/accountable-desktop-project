@@ -1,6 +1,6 @@
 import cases from "../../../shared/accent-cases.json";
 
-// The accent color's check (B20), as company/schemas.py makes it: # and six hex digits,
+// The accent color's check (B20), as the backend makes it: # and six hex digits,
 // at least 4.5:1 against white by WCAG's contrast ratio, kept in capitals. Both sides run
 // the cases in shared/accent-cases.json, which also holds the messages, since one of them
 // names a color as an example.

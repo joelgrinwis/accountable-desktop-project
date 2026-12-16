@@ -45,29 +45,6 @@ export function envGuardReply({ tool_name: toolName, tool_input: toolInput = {} 
   return reason ? deny(reason) : null;
 }
 
-const UV_REASON =
-  "This project runs Python through uv, so the project's own Python and packages are used: uv run python, " +
-  "uv run --no-sync python - <<'EOF' for a script, and uv add for a package. A bare python, python3 or pip " +
-  "runs whichever one the computer finds first.";
-
-// A heredoc's body is text, not commands, so a line in it may start with python.
-const HEREDOC_BODY = /<<-?[ \t]*(['"]?)(\w+)\1([^\n]*)\n[\s\S]*?\n[ \t]*\2[ \t]*(?=\n|$)/g;
-const QUOTED = /'[^']*'|"(?:\\.|[^"\\])*"/g;
-// python, python3, python3.12, pip or pip3 where a command starts, after any NAME=value settings.
-const BARE_PYTHON = /(?:^|[;&|(\n])[ \t]*(?:\w+=\S*[ \t]+)*(?:python(?:3(?:\.\d+)?)?|pip3?)(?=[ \t\n;&|)]|$)/;
-
-/** True if a shell command line runs python or pip itself, rather than through uv run. */
-export function runsBarePython(line) {
-  const commands = line.replace(HEREDOC_BODY, "$3").replace(QUOTED, "''");
-  return BARE_PYTHON.test(commands);
-}
-
-/** The coding agent's PreToolUse hook for the shell: null lets a command go ahead, unless it skips uv. */
-export function uvGuardReply({ tool_name: toolName, tool_input: toolInput = {} }) {
-  if (toolName !== "Bash" || !runsBarePython(toolInput.command ?? "")) return null;
-  return deny(UV_REASON);
-}
-
 // Commands that only read, each with the flags that would let it write a file or run another program.
 const READ_ONLY_COMMANDS = new Map([
   ["cat", null],

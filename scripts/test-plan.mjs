@@ -20,8 +20,7 @@ const WORKERS_PER_CORE = 0.6;
 const GB_PER_WORKER = 1;
 const GB_SET_ASIDE = 4;
 
-// Clear of npm run dev's 5173 and 8765, npm start's 8000, the ports from 5200 to 8963 that
-// tests on older branches use, and the ports macOS, Linux and Windows hand out for connections.
+// Clear of the ports from 5200 to 8963 that tests on older branches use, and the ports macOS, Linux and Windows hand out for connections.
 const FIRST_PORT = 20000;
 const PORTS_PER_WORKER = 4;
 

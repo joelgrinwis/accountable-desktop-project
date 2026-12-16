@@ -1,7 +1,7 @@
 import fonts from "../../../shared/document-fonts.json" with { type: "json" };
 
 // Which characters invoices can show, and the words for those they can't (V9, V10), as
-// company/characters.py says them, from the same table in shared/document-fonts.json.
+// the backend says them, from the same table in shared/document-fonts.json.
 
 /** Every character the invoice's five fonts share, and the line break, which the layout keeps. */
 const SHOWN = new Set([...fonts.characters, "\n"]);
@@ -17,7 +17,7 @@ export function unprintable(text: string | null | undefined): string[] {
 
 /**
  * A character as a message says it. One that can't be seen would show as empty quotes, so it
- * gets a name, from its Unicode category, as characters.py names it.
+ * gets a name, from its Unicode category.
  */
 function nameOf(character: string): string {
   if (character === "\t") return "a tab";

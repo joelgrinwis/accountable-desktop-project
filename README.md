@@ -1,6 +1,6 @@
 # Accountable Desktop
 
-[Accountable](https://github.com/ed-donner/accountable) is a business management system: a sales CRM that grows into the core of an ERP. It's a web app with a React frontend and a Python backend. This repo starts as Accountable as it was at the end of Week 2 Day 4 of my AI SDLC course, with three files written for a desktop version:
+[Accountable](https://github.com/ed-donner/accountable) is a business management system: a sales CRM that grows into the core of an ERP. It began as a web app. This repo holds Accountable as a desktop app, and started as that web app with three files written for a desktop version:
 
 - `INTENT.md`: the desktop app to build and its success criteria
 - `docs/TECH_STACK.md`: the stack for the desktop app
@@ -112,7 +112,7 @@ The installers aren't signed, so each system warns you the first time. Here is h
 
 ### Develop and test
 
-- `npm run desktop` builds and opens the app without an installer.
+- `npm run dev` fetches what is missing on the first run, then builds and opens the app without an installer.
 - `npm run check` runs the formatting, lint, type and secrets checks and every test. `npm run check:quick` leaves out the end-to-end tests.
 - `npm run format` fixes the formatting.
 

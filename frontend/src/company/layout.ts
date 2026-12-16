@@ -4,13 +4,13 @@ import fontsJson from "../../../shared/document-fonts.json" with { type: "json" 
 // Where everything goes on each page of a quote or an invoice (V24, V26 to V28, Q31), from
 // shared/document-designs.json, in the design, accent color and logo Company settings have.
 //
-// backend/accountable/company/layout.py does the same, step for step, from the same JSON and
-// the same widths in shared/document-fonts.json, so the preview and the PDF break lines and turn
-// pages at the same places. Both run the cases in shared/document-layout-cases.json. Text is
+// The desktop backend lays the PDF out with this same code, from the same JSON and the same
+// widths in shared/document-fonts.json, so the preview and the PDF break lines and turn pages
+// at the same places. Both run the cases in shared/document-layout-cases.json. Text is
 // measured from those widths alone, never by the browser.
 //
 // A layout is a list of pages, each a list of items in points from the top left of the page:
-// text, at its baseline, a block of color, or the logo. The pages' previews and pdf.py draw the
+// text, at its baseline, a block of color, or the logo. The pages' previews and the PDF draw the
 // items and decide nothing. A text's angle turns it counterclockwise about its point.
 
 export type FontKey = "sans" | "sans_semibold" | "serif" | "mono" | "mono_medium";
@@ -97,7 +97,7 @@ type Fonts = Record<FontKey, { units_per_em: number; widths: Record<string, numb
 export const DESIGNS = designsJson as unknown as Designs;
 const FONTS = fontsJson.fonts as unknown as Fonts;
 
-/** A quote or an invoice as the layout takes it: plain values, as the backend gives layout.py. */
+/** A quote or an invoice as the layout takes it: plain values, as the backend gives them. */
 export type DocumentValues = {
   kind: Kind;
   design: Design;
@@ -128,7 +128,7 @@ export type DocumentValues = {
 /** How a quote or an invoice looks: the design, the accent color and the logo's size. */
 export type DocumentLook = Pick<DocumentValues, "design" | "accent" | "logo">;
 
-/** How quotes and invoices look, from Company settings as they are now (B18, V13), as pdf.py's look() gives it. */
+/** How quotes and invoices look, from Company settings as they are now (B18, V13). */
 export function look(settings: {
   invoice_design: Design;
   accent_color: string;
@@ -699,7 +699,7 @@ function footerAndWatermark(pages: Page[], doc: DocumentValues) {
   });
 }
 
-/** A quote's or an invoice's pages, from its plain values, as layout.py lays them out. */
+/** A quote's or an invoice's pages, from its plain values. */
 export function layOut(doc: DocumentValues): Page[] {
   const design = DESIGNS.designs[doc.design];
   const [first, placed] = firstPage(design, doc);

@@ -5,31 +5,6 @@ const MOST_NAMES_SHOWN = 15;
 // Every unit test should take under a second here, because CI runs on a much slower machine.
 export const SLOW_UNIT_TEST_MS = 1000;
 
-function unescapeXml(text) {
-  return text
-    .replaceAll("&lt;", "<")
-    .replaceAll("&gt;", ">")
-    .replaceAll("&quot;", '"')
-    .replaceAll("&apos;", "'")
-    .replaceAll("&amp;", "&");
-}
-
-export function readPytest(xml) {
-  const total = (name) => Number(xml.match(new RegExp(`<testsuite\\b[^>]*\\b${name}="(\\d+)"`))?.[1] ?? 0);
-  const attribute = (text, name) => unescapeXml(text.match(new RegExp(`\\b${name}="([^"]*)"`))?.[1] ?? "");
-
-  const tests = xml.split("<testcase ").slice(1);
-  const nameOf = (test) => [attribute(test, "classname"), attribute(test, "name")].filter(Boolean).join("::");
-
-  // A test that passed closes itself with "/>", so only these go straight into a problem.
-  const failures = tests.filter((test) => /^[^>]*[^/]>\s*<(failure|error)\b/.test(test)).map(nameOf);
-  const slow = slowest(tests.map((test) => ({ name: nameOf(test), ms: Number(attribute(test, "time")) * 1000 })));
-
-  const failed = total("failures") + total("errors");
-  const skipped = total("skipped");
-  return { passed: total("tests") - failed - skipped, failed, skipped, failures, slow };
-}
-
 /** The tests that took a second or more, slowest first. */
 function slowest(timings) {
   return timings.filter(({ ms }) => ms >= SLOW_UNIT_TEST_MS).sort((a, b) => b.ms - a.ms);

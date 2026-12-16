@@ -25,24 +25,6 @@ playwright/.cache/
 blob-report/
 .playwright-mcp/
 
-# Python (backend, uv)
-.venv/
-__pycache__/
-*.py[cod]
-*.egg-info/
-*.egg
-.eggs/
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-.pyright/
-.hypothesis/
-htmlcov/
-.coverage
-.coverage.*
-coverage.xml
-coverage/
-
 # The local copy's database and the key it signs its tokens with
 /data/
 
@@ -55,8 +37,6 @@ coverage/
 *.db-shm
 
 # Supabase CLI local state
-supabase/.temp/
-supabase/.branches/
 
 # Coding agents' personal settings
 .claude/settings.local.json

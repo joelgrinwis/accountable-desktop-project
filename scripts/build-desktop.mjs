@@ -1,5 +1,5 @@
 // Builds the desktop app the end-to-end tests drive: the frontend, the compiled app, and the
-// files the compiled backend reads at run time. npm run desktop builds the same way.
+// files the compiled backend reads at run time. npm run dev builds the same way.
 
 import path from "node:path";
 

@@ -82,7 +82,7 @@ describe("stackFor", () => {
 
   it("stays clear of the app's own ports, the older test ports and the ports handed out for connections", () => {
     for (const port of everyPort) {
-      // Past npm run dev's 5173 and 8765, npm start's 8000, and the 5200 to 8963 that tests used before slots.
+      // Past the 5200 to 8963 that tests used before slots.
       expect(port).toBeGreaterThan(8963);
       // Linux hands out ports for connections from 32768, and macOS and Windows from 49152.
       expect(port).toBeLessThan(32768);

@@ -1,8 +1,8 @@
 import { MAX_CENTS } from "../lib/money";
 
-// The sums on a quote or an invoice, in whole cents (B16, B17), done as the backend's
-// company/tax.py does them, with the same cases from shared/totals-cases.json, so what a
-// page shows before it saves is what the backend saves.
+// The sums on a quote or an invoice, in whole cents (B16, B17), done as the backend
+// does them, with the same cases from shared/totals-cases.json, so what a page shows
+// before it saves is what the backend saves.
 
 export const MAX_QUANTITY = 1_000_000;
 export const QUANTITY_MESSAGE = "Enter a whole number from 1 to 1,000,000";

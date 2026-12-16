@@ -1,51 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { readPlaywright, readPytest, readVitest, summarize } from "./test-report.mjs";
-
-describe("readPytest", () => {
-  const xml = [
-    '<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests">',
-    '<testsuite name="pytest" errors="1" failures="1" skipped="1" tests="5" time="1.2">',
-    '<testcase classname="backend.tests.test_rules" name="test_passes" time="0.1" />',
-    '<testcase classname="backend.tests.test_rules" name="test_fails[a&gt;b]" time="0.1"><failure message="assert 1 == 2">details</failure></testcase>',
-    '<testcase classname="backend.tests.test_rules" name="test_also_passes" time="0.1" />',
-    '<testcase classname="" name="backend.tests.test_broken" time="0.0"><error message="collection failure">details</error></testcase>',
-    '<testcase classname="backend.tests.test_rules" name="test_skipped" time="0.0"><skipped message="later" /></testcase>',
-    "</testsuite></testsuites>",
-  ].join("");
-
-  it("counts every outcome", () => {
-    const { passed, failed, skipped } = readPytest(xml);
-    expect({ passed, failed, skipped }).toEqual({ passed: 2, failed: 2, skipped: 1 });
-  });
-
-  it("names only the tests that failed, including a file that couldn't load", () => {
-    expect(readPytest(xml).failures).toEqual([
-      "backend.tests.test_rules::test_fails[a>b]",
-      "backend.tests.test_broken",
-    ]);
-  });
-
-  it("lists the tests that took a second or more, slowest first, whether they passed or not", () => {
-    const timed = [
-      '<testsuite name="pytest" errors="0" failures="1" skipped="0" tests="4" time="4.0">',
-      '<testcase classname="backend.tests.test_auth" name="test_quick" time="0.999" />',
-      '<testcase classname="backend.tests.test_auth" name="test_keys" time="1.000" />',
-      '<testcase classname="backend.tests.test_auth" name="test_slow_failure" time="2.500"><failure message="no">details</failure></testcase>',
-      '<testcase classname="backend.tests.test_search" name="test_pause[a&amp;b]" time="1.250" />',
-      "</testsuite>",
-    ].join("");
-    expect(readPytest(timed).slow).toEqual([
-      { name: "backend.tests.test_auth::test_slow_failure", ms: 2500 },
-      { name: "backend.tests.test_search::test_pause[a&b]", ms: 1250 },
-      { name: "backend.tests.test_auth::test_keys", ms: 1000 },
-    ]);
-  });
-
-  it("lists none when every test is quick", () => {
-    expect(readPytest(xml).slow).toEqual([]);
-  });
-});
+import { readPlaywright, readVitest, summarize } from "./test-report.mjs";
 
 describe("readVitest", () => {
   const root = "/project";

@@ -21,9 +21,9 @@ import { availableParallelism, tmpdir, totalmem } from "node:os";
 import path from "node:path";
 
 import { buildDesktop } from "./build-desktop.mjs";
-import { ROOT, localEnv, setup, start, stop } from "./setup.mjs";
+import { ROOT, setup, start, stop } from "./setup.mjs";
 import { TURNS, chooseWorkers, workerPorts } from "./test-plan.mjs";
-import { duration, readPlaywright, readPytest, readVitest, summarize } from "./test-report.mjs";
+import { duration, readPlaywright, readVitest, summarize } from "./test-report.mjs";
 import { joinTestRuns } from "./test-runs.mjs";
 
 const node = process.execPath;
@@ -44,8 +44,6 @@ const color = process.stdout.isTTY && !process.env.NO_COLOR ? { FORCE_COLOR: "1"
 const codeChecks = [
   { name: "Prettier", command: node, args: [bin("prettier", "bin", "prettier.cjs"), "--check", "."] },
   { name: "ESLint", command: node, args: [bin("eslint", "bin", "eslint.js"), "--max-warnings=0", "."] },
-  { name: "Ruff format", command: "uv", args: ["run", "--no-sync", "ruff", "format", "--check"] },
-  { name: "Ruff check", command: "uv", args: ["run", "--no-sync", "ruff", "check"] },
   {
     name: "Secrets in git history",
     command: "gitleaks",
@@ -63,22 +61,7 @@ const codeChecks = [
 function unitLayers(report, text) {
   return [
     { name: "Frontend types", command: node, args: [tsc, "--noEmit", "-p", "frontend"] },
-    { name: "Backend types", command: "uv", args: ["run", "--no-sync", "ty", "check"] },
-    {
-      name: "Backend",
-      command: "uv",
-      args: [
-        "run",
-        "--no-sync",
-        "pytest",
-        "-q",
-        "--cov",
-        "--cov-report=term:skip-covered",
-        `--junit-xml=${report("backend.xml")}`,
-      ],
-      env: { COVERAGE_FILE: report(".coverage") },
-      read: () => readPytest(text("backend.xml")),
-    },
+    { name: "Desktop types", command: node, args: [tsc, "--noEmit", "-p", "desktop"] },
     {
       name: "Desktop",
       command: node,
@@ -87,6 +70,8 @@ function unitLayers(report, text) {
         "run",
         "--root",
         "desktop",
+        "--coverage.enabled",
+        `--coverage.reportsDirectory=${report("desktop-coverage")}`,
         "--reporter=default",
         "--reporter=json",
         `--outputFile.json=${report("desktop.json")}`,
@@ -246,9 +231,8 @@ async function startRun(mostWorkers) {
   const report = (name) => path.join(folder, name);
   const text = (file) => readFileSync(report(file), "utf8");
 
-  // Without the shared app's settings, so no check or test can reach Supabase.
   const env = {
-    ...localEnv(),
+    ...process.env,
     ACCOUNTABLE_DB: report("test.db"),
     ACCOUNTABLE_TEST_SLOT: String(thisRun.slot),
     // Kept between runs to save filling it each time, and apart from the cache npm run dev uses.

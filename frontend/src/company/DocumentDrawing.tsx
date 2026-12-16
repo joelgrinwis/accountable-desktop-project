@@ -90,7 +90,7 @@ type Props = {
 
 /**
  * A quote or an invoice exactly as the customer will see it (V19, V24, Q31): the layout's pages
- * as SVG, one under another, scaled to the column, as pdf.py draws them. Text is SVG text drawn
+ * as SVG, one under another, scaled to the column, as the PDF draws them. Text is SVG text drawn
  * by React, never markup (V25, Q32). Each page is named for screen readers, such as "Quote
  * preview, page 1 of 2".
  */
