@@ -3,7 +3,7 @@ export default {
   packagerConfig: {
     name: "Accountable",
     executableName: "accountable",
-    asar: true,
+    asar: false,
     // The packaged app needs just these folders and its dependencies. The sources and tests stay out.
     ignore: (file) => {
       if (file === "") return false;
