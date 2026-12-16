@@ -26,7 +26,15 @@ export default {
       },
     },
     { name: "@electron-forge/maker-zip", platforms: ["darwin", "linux", "win32"], config: {} },
-    { name: "@electron-forge/maker-squirrel", platforms: ["win32"], config: { name: "Accountable" } },
+    {
+      name: "@electron-forge/maker-squirrel",
+      platforms: ["win32"],
+      config: {
+        name: "Accountable",
+        authors: "Accountable",
+        description: "Sales, money and books for a small business, on your own computer.",
+      },
+    },
     { name: "@electron-forge/maker-dmg", platforms: ["darwin"], config: { name: "Accountable" } },
   ],
 };
