@@ -12,7 +12,7 @@ import { buildMenu } from "./menu.js";
 const SCHEME = "app";
 const HOST = "accountable";
 const here = path.dirname(fileURLToPath(import.meta.url));
-const frontend = path.resolve(here, "../../frontend/dist");
+const frontend = path.resolve(here, "../../../frontend/dist");
 
 // The app opens its own pages and answers its own API on this address, so no network port is open.
 protocol.registerSchemesAsPrivileged([
@@ -44,7 +44,7 @@ async function serve(file: string): Promise<Response> {
 
 function handle(request: Request): Response | Promise<Response> {
   const { pathname } = new URL(request.url);
-  if (pathname.startsWith("/api/")) return answerApi(request.method, pathname);
+  if (pathname.startsWith("/api/")) return answerApi(request);
   return serve(fileFor(pathname));
 }
 

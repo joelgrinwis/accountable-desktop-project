@@ -1,4 +1,4 @@
-import fonts from "../../../shared/document-fonts.json";
+import fonts from "../../../shared/document-fonts.json" with { type: "json" };
 
 // Which characters invoices can show, and the words for those they can't (V9, V10), as
 // company/characters.py says them, from the same table in shared/document-fonts.json.

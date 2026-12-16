@@ -1,21 +1,28 @@
 /**
- * The JSON API the frontend calls, answered inside the app. This is only a stand-in:
- * the real backend moves here in a later change, and until then only /me has an answer.
+ * The JSON API the frontend calls, answered inside the app by the backend's router,
+ * with no network port open.
  */
 
-/** The one user of the desktop app (INTENT.md). The email is a guess: INTENT.md gives only the name. */
-export const USER = {
-  id: "00000000-0000-4000-8000-000000000001",
-  name: "Joel Grinwis",
-  email: "joel@accountable.example",
-  initials: "JG",
-} as const;
+import { USER } from "./backend/app.js";
+import type { Reply } from "./backend/http.js";
+import { store } from "./data.js";
 
-function json(status: number, body: unknown): Response {
-  return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+function respond(reply: Reply): Response {
+  if (reply.body instanceof Uint8Array) return new Response(new Uint8Array(reply.body), reply);
+  return new Response(JSON.stringify(reply.body), {
+    status: reply.status,
+    headers: reply.headers ?? { "content-type": "application/json" },
+  });
 }
 
-export function answerApi(method: string, path: string): Response {
-  if (method === "GET" && path === "/api/me") return json(200, USER);
-  return json(501, { detail: "This part of Accountable Desktop isn't built yet." });
+async function bodyOf(request: Request): Promise<unknown> {
+  if (request.method === "GET" || request.method === "HEAD") return undefined;
+  const text = await request.text();
+  return text ? (JSON.parse(text) as unknown) : undefined;
+}
+
+export async function answerApi(request: Request): Promise<Response> {
+  const { pathname, search } = new URL(request.url);
+  if (request.method === "GET" && pathname === "/api/me") return respond({ status: 200, body: USER });
+  return respond(await store().app.request(request.method, pathname + search, await bodyOf(request)));
 }
