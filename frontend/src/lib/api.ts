@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from "react";
 
-export type ApiErrorKind = "fields" | "missing" | "connection" | "server" | "signed-out";
+export type ApiErrorKind = "fields" | "missing" | "connection" | "server";
 
 export class ApiError extends Error {
   readonly kind: ApiErrorKind;

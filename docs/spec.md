@@ -202,7 +202,7 @@ Around them, a search box in the top bar finds any organization, contact, deal o
 
 ## Area files
 
-Each area of the product has a file in `docs/specs/` with its requirements and, where it has one, its screen. The files under Across every area describe how the whole product looks and is built. Requirement ids, such as T5 or P4, are unique across the files. Q1 to Q4 are the quality rules above, and the quotes' requirements carry on from Q5, to Q38.
+Each area of the product has a file in `docs/specs/` with its requirements and, where it has one, its screen. The files under "Across every area" describe how the whole product looks and is built. Requirement ids, such as T5 or P4, are unique across the files. Q1 to Q4 are the quality rules above, and the quotes' requirements carry on from Q5, to Q38.
 
 **Product areas**
 

@@ -36,8 +36,6 @@ blob-report/
 *.db-wal
 *.db-shm
 
-# Supabase CLI local state
-
 # Coding agents' personal settings
 .claude/settings.local.json
 .github/copilot/settings.local.json

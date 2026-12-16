@@ -23,7 +23,7 @@ Accountable Desktop is an Electron desktop app, converted from the Accountable w
 ## Checks and tests
 
 - `npm run check` runs the formatting, lint, type and secrets checks and every test. `npm run check:quick` leaves out the end-to-end tests, and `npm run format` fixes the formatting.
-- Pytest and Playwright refuse to start on their own, because `npm test` sets up their databases. To run chosen end-to-end tests, use `npm run e2e -- e2e/settings.spec.ts`.
+- Playwright refuses to start on its own, because `npm test` sets up its data files. To run chosen end-to-end tests, use `npm run e2e -- e2e/settings.spec.ts`.
 - Fix the code, not the rules: no disable comments, ignores or loosened settings.
 - In an end-to-end test, wait for the exact thing the next step needs, never for the page to load or the network to go quiet.
 - A full run takes several minutes, so run it in the background and wait for it. When a test fails, read its report in `playwright-report/` before you run it again.
