@@ -21,10 +21,6 @@ const CLOCK: Clock = { today: () => "2026-10-31", now: () => FIXED_NOW };
  * in, and the test fails if a route is in while its line is still here, or the other way round.
  */
 const PENDING = [
-  "/api/aged-balances",
-  "/api/bills",
-  "/api/books",
-  "/api/cash-flow",
   "/api/contacts",
   "/api/dashboard",
   "/api/deals",
