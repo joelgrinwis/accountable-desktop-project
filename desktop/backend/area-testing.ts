@@ -209,3 +209,10 @@ export async function billing(): Promise<Billing> {
     },
   };
 }
+
+/** A PDF's text, page by page, read back through its fonts. */
+export async function pagesText(pdf: unknown): Promise<string[]> {
+  const { extractText, getDocumentProxy } = await import("unpdf");
+  const { text } = await extractText(await getDocumentProxy(new Uint8Array(pdf as Uint8Array)));
+  return text;
+}
