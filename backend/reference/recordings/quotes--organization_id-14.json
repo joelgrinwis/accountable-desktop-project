@@ -1,0 +1,54 @@
+{
+  "body": [
+    {
+      "deal_id": 30,
+      "deal_name": "Support add-on",
+      "deal_stage": "negotiation",
+      "id": 29,
+      "number": "QT-0029",
+      "organization_id": 14,
+      "organization_name": "Juniper Health",
+      "quote_date": "2026-10-25",
+      "status": "draft",
+      "subtotal_cents": 1250000,
+      "tax_cents": 110938,
+      "total_cents": 1360938,
+      "valid_until": "2026-11-24"
+    },
+    {
+      "deal_id": 30,
+      "deal_name": "Support add-on",
+      "deal_stage": "negotiation",
+      "id": 20,
+      "number": "QT-0020",
+      "organization_id": 14,
+      "organization_name": "Juniper Health",
+      "quote_date": "2026-10-20",
+      "status": "sent",
+      "subtotal_cents": 1152992,
+      "tax_cents": 102328,
+      "total_cents": 1255320,
+      "valid_until": "2026-10-30"
+    },
+    {
+      "deal_id": 56,
+      "deal_name": "Onboarding package",
+      "deal_stage": "won",
+      "id": 3,
+      "number": "QT-0003",
+      "organization_id": 14,
+      "organization_name": "Juniper Health",
+      "quote_date": "2026-08-12",
+      "status": "accepted",
+      "subtotal_cents": 1750000,
+      "tax_cents": 155313,
+      "total_cents": 1905313,
+      "valid_until": "2026-09-11"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 14
+  },
+  "status": 200
+}

@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 55,
+      "deal_name": "Renewal",
+      "deal_stage": "won",
+      "id": 2,
+      "number": "QT-0002",
+      "organization_id": 21,
+      "organization_name": "Copperline Electric",
+      "quote_date": "2026-07-30",
+      "status": "accepted",
+      "subtotal_cents": 1100000,
+      "tax_cents": 97625,
+      "total_cents": 1197625,
+      "valid_until": "2026-08-29"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 55
+  },
+  "status": 200
+}

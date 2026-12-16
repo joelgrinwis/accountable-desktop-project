@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 124000,
+    "bill_date": "2026-08-03",
+    "bill_number": "NS-10481",
+    "category": "software",
+    "created_at": "2026-08-04T11:42:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "due_date": "2026-09-02",
+    "id": 67,
+    "notes": "Subscription, 25 seats",
+    "organization": {
+      "id": 27,
+      "name": "Northwind Software"
+    },
+    "paid_on": "2026-08-30",
+    "tax_cents": 11005,
+    "total_cents": 135005,
+    "updated_at": "2026-08-30T16:59:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/bills/67",
+  "query": {},
+  "status": 200
+}

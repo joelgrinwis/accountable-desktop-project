@@ -1,0 +1,64 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-30T13:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 5,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-30T10:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 6,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-29T16:51:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 4,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 3
+  },
+  "path": "/api/deals/2/timeline",
+  "query": {},
+  "status": 200
+}

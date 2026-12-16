@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 34,
+          "kind": "contact",
+          "name": "Felix Nolan"
+        },
+        "at": "2026-07-11T14:21:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 274,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/34/timeline",
+  "query": {},
+  "status": 200
+}

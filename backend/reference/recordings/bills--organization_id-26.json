@@ -1,0 +1,201 @@
+{
+  "body": [
+    {
+      "amount_cents": 38000,
+      "bill_date": "2025-11-01",
+      "bill_number": "CLH-004410",
+      "category": "software",
+      "due_date": "2025-12-01",
+      "id": 2,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2025-11-28",
+      "tax_cents": 0,
+      "total_cents": 38000
+    },
+    {
+      "amount_cents": 38650,
+      "bill_date": "2025-12-01",
+      "bill_number": "CLH-004411",
+      "category": "software",
+      "due_date": "2025-12-31",
+      "id": 8,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2025-12-27",
+      "tax_cents": 0,
+      "total_cents": 38650
+    },
+    {
+      "amount_cents": 39120,
+      "bill_date": "2026-01-01",
+      "bill_number": "CLH-004412",
+      "category": "software",
+      "due_date": "2026-01-31",
+      "id": 15,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-01-25",
+      "tax_cents": 0,
+      "total_cents": 39120
+    },
+    {
+      "amount_cents": 39800,
+      "bill_date": "2026-02-01",
+      "bill_number": "CLH-004413",
+      "category": "software",
+      "due_date": "2026-03-03",
+      "id": 21,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-03-01",
+      "tax_cents": 0,
+      "total_cents": 39800
+    },
+    {
+      "amount_cents": 40240,
+      "bill_date": "2026-03-01",
+      "bill_number": "CLH-004414",
+      "category": "software",
+      "due_date": "2026-03-31",
+      "id": 28,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-03-27",
+      "tax_cents": 0,
+      "total_cents": 40240
+    },
+    {
+      "amount_cents": 41075,
+      "bill_date": "2026-04-01",
+      "bill_number": "CLH-004415",
+      "category": "software",
+      "due_date": "2026-05-01",
+      "id": 35,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-04-25",
+      "tax_cents": 0,
+      "total_cents": 41075
+    },
+    {
+      "amount_cents": 41630,
+      "bill_date": "2026-05-01",
+      "bill_number": "CLH-004416",
+      "category": "software",
+      "due_date": "2026-05-31",
+      "id": 42,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-05-28",
+      "tax_cents": 0,
+      "total_cents": 41630
+    },
+    {
+      "amount_cents": 42310,
+      "bill_date": "2026-06-01",
+      "bill_number": "CLH-004417",
+      "category": "software",
+      "due_date": "2026-07-01",
+      "id": 49,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-06-26",
+      "tax_cents": 0,
+      "total_cents": 42310
+    },
+    {
+      "amount_cents": 43085,
+      "bill_date": "2026-07-01",
+      "bill_number": "CLH-004418",
+      "category": "software",
+      "due_date": "2026-07-31",
+      "id": 58,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-07-27",
+      "tax_cents": 0,
+      "total_cents": 43085
+    },
+    {
+      "amount_cents": 43900,
+      "bill_date": "2026-08-01",
+      "bill_number": "CLH-004419",
+      "category": "software",
+      "due_date": "2026-08-31",
+      "id": 66,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-08-29",
+      "tax_cents": 0,
+      "total_cents": 43900
+    },
+    {
+      "amount_cents": 44720,
+      "bill_date": "2026-09-01",
+      "bill_number": "CLH-004420",
+      "category": "software",
+      "due_date": "2026-10-01",
+      "id": 74,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-09-26",
+      "tax_cents": 0,
+      "total_cents": 44720
+    },
+    {
+      "amount_cents": 46000,
+      "bill_date": "2026-10-01",
+      "bill_number": "CLH-004421",
+      "category": "software",
+      "due_date": "2026-10-31",
+      "id": 81,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 46000
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 26
+  },
+  "status": 200
+}

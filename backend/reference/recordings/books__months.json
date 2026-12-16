@@ -1,0 +1,957 @@
+{
+  "body": {
+    "months": [
+      {
+        "accounts": [
+          {
+            "balance_cents": "4356870",
+            "credit_cents": "623005",
+            "debit_cents": "4979875",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "979875",
+            "credit_cents": "979875",
+            "debit_cents": "1959750",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "433269",
+            "credit_cents": "1056274",
+            "debit_cents": "623005",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "159750",
+            "credit_cents": "159750",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "4000000",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "1800000",
+            "credit_cents": "1800000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "173005",
+            "credit_cents": "0",
+            "debit_cents": "173005",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "212500",
+            "credit_cents": "0",
+            "debit_cents": "212500",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "0",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "520769",
+            "credit_cents": "0",
+            "debit_cents": "520769",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "150000",
+            "credit_cents": "0",
+            "debit_cents": "150000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "0",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Nov",
+        "month": "2025-11",
+        "year": 2025
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "4157881",
+            "credit_cents": "1178864",
+            "debit_cents": "979875",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "1578688",
+            "credit_cents": "979875",
+            "debit_cents": "1578688",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "600975",
+            "credit_cents": "1346570",
+            "debit_cents": "1178864",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "288438",
+            "credit_cents": "128688",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "3250000",
+            "credit_cents": "1450000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "346660",
+            "credit_cents": "0",
+            "debit_cents": "173655",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "442500",
+            "credit_cents": "0",
+            "debit_cents": "230000",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "121940",
+            "credit_cents": "0",
+            "debit_cents": "121940",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "970769",
+            "credit_cents": "0",
+            "debit_cents": "450000",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "325000",
+            "credit_cents": "0",
+            "debit_cents": "175000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "195975",
+            "credit_cents": "0",
+            "debit_cents": "195975",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Dec",
+        "month": "2025-12",
+        "year": 2025
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "4511469",
+            "credit_cents": "1225100",
+            "debit_cents": "1578688",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "2286375",
+            "credit_cents": "1578688",
+            "debit_cents": "2286375",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "509000",
+            "credit_cents": "1133125",
+            "debit_cents": "1225100",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "474813",
+            "credit_cents": "186375",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "5350000",
+            "credit_cents": "2100000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "520785",
+            "credit_cents": "0",
+            "debit_cents": "174125",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "687500",
+            "credit_cents": "0",
+            "debit_cents": "245000",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "175940",
+            "credit_cents": "0",
+            "debit_cents": "54000",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "1420769",
+            "credit_cents": "0",
+            "debit_cents": "450000",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "535000",
+            "credit_cents": "0",
+            "debit_cents": "210000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "195975",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Jan",
+        "month": "2026-01",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "5838844",
+            "credit_cents": "959000",
+            "debit_cents": "2286375",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "2830750",
+            "credit_cents": "2286375",
+            "debit_cents": "2830750",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "930743",
+            "credit_cents": "1380743",
+            "debit_cents": "959000",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "705563",
+            "credit_cents": "230750",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "7950000",
+            "credit_cents": "2600000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "695590",
+            "credit_cents": "0",
+            "debit_cents": "174805",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "986250",
+            "credit_cents": "0",
+            "debit_cents": "298750",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "377359",
+            "credit_cents": "0",
+            "debit_cents": "201419",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "1941538",
+            "credit_cents": "0",
+            "debit_cents": "520769",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "720000",
+            "credit_cents": "0",
+            "debit_cents": "185000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "195975",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Feb",
+        "month": "2026-02",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "6828606",
+            "credit_cents": "1840988",
+            "debit_cents": "2830750",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "3429563",
+            "credit_cents": "2830750",
+            "debit_cents": "3429563",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "589466",
+            "credit_cents": "1499711",
+            "debit_cents": "1840988",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "985126",
+            "credit_cents": "279563",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "11100000",
+            "credit_cents": "3150000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "870835",
+            "credit_cents": "0",
+            "debit_cents": "175245",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "1306250",
+            "credit_cents": "0",
+            "debit_cents": "320000",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "450850",
+            "credit_cents": "0",
+            "debit_cents": "73491",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "2391538",
+            "credit_cents": "0",
+            "debit_cents": "450000",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "1005000",
+            "credit_cents": "0",
+            "debit_cents": "285000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "391950",
+            "credit_cents": "0",
+            "debit_cents": "195975",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Mar",
+        "month": "2026-03",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "9042623",
+            "credit_cents": "1215546",
+            "debit_cents": "3429563",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "3048500",
+            "credit_cents": "3429563",
+            "debit_cents": "3048500",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "1794459",
+            "credit_cents": "2420539",
+            "debit_cents": "1215546",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "1233626",
+            "credit_cents": "248500",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "13900000",
+            "credit_cents": "2800000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "2092115",
+            "credit_cents": "0",
+            "debit_cents": "1221280",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "1671250",
+            "credit_cents": "0",
+            "debit_cents": "365000",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "595109",
+            "credit_cents": "0",
+            "debit_cents": "144259",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "2841538",
+            "credit_cents": "0",
+            "debit_cents": "450000",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "1245000",
+            "credit_cents": "0",
+            "debit_cents": "240000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "391950",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Apr",
+        "month": "2026-04",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "9299854",
+            "credit_cents": "1375894",
+            "debit_cents": "1633125",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "5661500",
+            "credit_cents": "1633125",
+            "debit_cents": "4246125",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "2007167",
+            "credit_cents": "1588602",
+            "debit_cents": "1375894",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "1579751",
+            "credit_cents": "346125",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "17800000",
+            "credit_cents": "3900000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "2268750",
+            "credit_cents": "0",
+            "debit_cents": "176635",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "2155750",
+            "credit_cents": "0",
+            "debit_cents": "484500",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "701807",
+            "credit_cents": "0",
+            "debit_cents": "106698",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "3362307",
+            "credit_cents": "0",
+            "debit_cents": "520769",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "1545000",
+            "credit_cents": "0",
+            "debit_cents": "300000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "391950",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "May",
+        "month": "2026-05",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "11029390",
+            "credit_cents": "2135527",
+            "debit_cents": "3865063",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "4355000",
+            "credit_cents": "6151438",
+            "debit_cents": "4844938",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "2522480",
+            "credit_cents": "2650840",
+            "debit_cents": "2135527",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "1788314",
+            "credit_cents": "394938",
+            "debit_cents": "186375",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "20150000",
+            "credit_cents": "4450000",
+            "debit_cents": "2100000",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "2446065",
+            "credit_cents": "0",
+            "debit_cents": "177315",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "2775750",
+            "credit_cents": "0",
+            "debit_cents": "620000",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "1004357",
+            "credit_cents": "0",
+            "debit_cents": "302550",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "3812307",
+            "credit_cents": "0",
+            "debit_cents": "450000",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "1810000",
+            "credit_cents": "0",
+            "debit_cents": "265000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "1227925",
+            "credit_cents": "0",
+            "debit_cents": "835975",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Jun",
+        "month": "2026-06",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "13322570",
+            "credit_cents": "1844070",
+            "debit_cents": "4137250",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "8165625",
+            "credit_cents": "4137250",
+            "debit_cents": "7947875",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "4659735",
+            "credit_cents": "3981325",
+            "debit_cents": "1844070",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "2436189",
+            "credit_cents": "647875",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "27450000",
+            "credit_cents": "7300000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "2624155",
+            "credit_cents": "0",
+            "debit_cents": "178090",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "3512000",
+            "credit_cents": "0",
+            "debit_cents": "736250",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "1175291",
+            "credit_cents": "0",
+            "debit_cents": "170934",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "5122420",
+            "credit_cents": "0",
+            "debit_cents": "1310113",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "3395938",
+            "credit_cents": "0",
+            "debit_cents": "1585938",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "1227925",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Jul",
+        "month": "2026-07",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "14182102",
+            "credit_cents": "2450268",
+            "debit_cents": "3309800",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "11769388",
+            "credit_cents": "3309800",
+            "debit_cents": "6913563",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "4113584",
+            "credit_cents": "1904117",
+            "debit_cents": "2450268",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "2999752",
+            "credit_cents": "563563",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "33800000",
+            "credit_cents": "6350000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "2803060",
+            "credit_cents": "0",
+            "debit_cents": "178905",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "4302000",
+            "credit_cents": "0",
+            "debit_cents": "790000",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "1304734",
+            "credit_cents": "0",
+            "debit_cents": "129443",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "5643189",
+            "credit_cents": "0",
+            "debit_cents": "520769",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "3680938",
+            "credit_cents": "0",
+            "debit_cents": "285000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "1227925",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Aug",
+        "month": "2026-08",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "18723828",
+            "credit_cents": "1587937",
+            "debit_cents": "6129663",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "13478725",
+            "credit_cents": "6129663",
+            "debit_cents": "7839000",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "4636840",
+            "credit_cents": "2111193",
+            "debit_cents": "1587937",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "3638752",
+            "credit_cents": "639000",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "41000000",
+            "credit_cents": "7200000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "2982785",
+            "credit_cents": "0",
+            "debit_cents": "179725",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "5159500",
+            "credit_cents": "0",
+            "debit_cents": "857500",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "1537727",
+            "credit_cents": "0",
+            "debit_cents": "232993",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "6093189",
+            "credit_cents": "0",
+            "debit_cents": "450000",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "3875938",
+            "credit_cents": "0",
+            "debit_cents": "195000",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "1423900",
+            "credit_cents": "0",
+            "debit_cents": "195975",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Sep",
+        "month": "2026-09",
+        "year": 2026
+      },
+      {
+        "accounts": [
+          {
+            "balance_cents": "22346533",
+            "credit_cents": "1053475",
+            "debit_cents": "4676180",
+            "key": "cash"
+          },
+          {
+            "balance_cents": "12830920",
+            "credit_cents": "4676180",
+            "debit_cents": "4028375",
+            "key": "receivable"
+          },
+          {
+            "balance_cents": "5308107",
+            "credit_cents": "1724742",
+            "debit_cents": "1053475",
+            "key": "payable"
+          },
+          {
+            "balance_cents": "3967127",
+            "credit_cents": "328375",
+            "debit_cents": "0",
+            "key": "tax_payable"
+          },
+          {
+            "balance_cents": "4000000",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "owners_equity"
+          },
+          {
+            "balance_cents": "44700000",
+            "credit_cents": "3700000",
+            "debit_cents": "0",
+            "key": "revenue"
+          },
+          {
+            "balance_cents": "3163790",
+            "credit_cents": "0",
+            "debit_cents": "181005",
+            "key": "expense_software"
+          },
+          {
+            "balance_cents": "6063250",
+            "credit_cents": "0",
+            "debit_cents": "903750",
+            "key": "expense_contractors"
+          },
+          {
+            "balance_cents": "1727714",
+            "credit_cents": "0",
+            "debit_cents": "189987",
+            "key": "expense_travel"
+          },
+          {
+            "balance_cents": "6543189",
+            "credit_cents": "0",
+            "debit_cents": "450000",
+            "key": "expense_office"
+          },
+          {
+            "balance_cents": "3875938",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_marketing"
+          },
+          {
+            "balance_cents": "1423900",
+            "credit_cents": "0",
+            "debit_cents": "0",
+            "key": "expense_other"
+          }
+        ],
+        "label": "Oct",
+        "month": "2026-10",
+        "year": 2026
+      }
+    ]
+  },
+  "path": "/api/books/months",
+  "query": {},
+  "status": 200
+}

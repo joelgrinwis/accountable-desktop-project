@@ -1,0 +1,43 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-03-05T13:08:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Payment received on INV-0005",
+        "document": "INV-0005",
+        "entry_date": "2026-03-05",
+        "event": "payment_recorded",
+        "id": 170,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1742000
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1742000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/5",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 8
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/books/entries",
+  "query": {
+    "kind": "payment",
+    "source_id": 8
+  },
+  "status": 200
+}

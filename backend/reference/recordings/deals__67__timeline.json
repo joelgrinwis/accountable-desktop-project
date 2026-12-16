@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 67,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-10-25T15:50:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 173,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 67,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-10-18T10:33:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 172,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 67,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-10-15T09:40:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 201,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 67,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-10-11T13:16:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 171,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 67,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-10-06T12:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 200,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 67,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-10-04T16:59:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 170,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 67,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-09-27T15:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": "2026-09-30",
+        "follow_up_done": true,
+        "id": 199,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/67/timeline",
+  "query": {},
+  "status": 200
+}

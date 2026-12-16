@@ -1,0 +1,190 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 31,
+          "kind": "deal",
+          "name": "Label printing"
+        },
+        "at": "2026-10-28T14:21:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 34,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 7,
+          "kind": "deal",
+          "name": "Taproom tablets"
+        },
+        "at": "2026-10-26T13:40:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Wants a phased rollout",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 21,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 7,
+          "kind": "deal",
+          "name": "Taproom tablets"
+        },
+        "at": "2026-10-25T16:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Sent the onboarding checklist",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 20,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 7,
+          "kind": "deal",
+          "name": "Taproom tablets"
+        },
+        "at": "2026-10-24T11:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Discussed the start date",
+        "follow_up_date": "2026-10-27",
+        "follow_up_done": true,
+        "id": 19,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 31,
+          "kind": "deal",
+          "name": "Label printing"
+        },
+        "at": "2026-10-22T13:04:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Wants a phased rollout",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 93,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 31,
+          "kind": "deal",
+          "name": "Label printing"
+        },
+        "at": "2026-10-22T09:04:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 33,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 31,
+          "kind": "deal",
+          "name": "Label printing"
+        },
+        "at": "2026-10-16T16:47:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Sent the onboarding checklist",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 92,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 31,
+          "kind": "deal",
+          "name": "Label printing"
+        },
+        "at": "2026-10-16T12:47:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 32,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 31,
+          "kind": "deal",
+          "name": "Label printing"
+        },
+        "at": "2026-10-10T11:30:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Discussed the start date",
+        "follow_up_date": "2026-10-13",
+        "follow_up_done": true,
+        "id": 91,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 5,
+          "kind": "contact",
+          "name": "Ben Adler"
+        },
+        "at": "2026-08-03T13:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 245,
+        "kind": "activity",
+        "type": "email"
+      }
+    ],
+    "total": 10
+  },
+  "path": "/api/contacts/5/timeline",
+  "query": {},
+  "status": 200
+}

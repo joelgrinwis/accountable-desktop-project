@@ -1,0 +1,120 @@
+{
+  "body": {
+    "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-02-23T17:11:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 40,
+      "name": "Team training"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-03-25",
+    "id": 4,
+    "issue_date": "2026-02-23",
+    "issue_order": 4,
+    "issued_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "lines": [
+      {
+        "amount_cents": 192000,
+        "description": "One named user, with every module and updates.",
+        "id": 9,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 4,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 170000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 10,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 2,
+        "unit_price_cents": 85000
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 11,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 398000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 12,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 398000
+      }
+    ],
+    "number": "INV-0004",
+    "organization": {
+      "id": 15,
+      "name": "Brightwater Solar"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1088750,
+    "payments": [
+      {
+        "amount_cents": 653250,
+        "created_at": "2026-03-14T16:51:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "id": 6,
+        "method": "bank_transfer",
+        "paid_on": "2026-03-14",
+        "reference": null
+      },
+      {
+        "amount_cents": 435500,
+        "created_at": "2026-03-21T13:08:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "id": 7,
+        "method": "card",
+        "paid_on": "2026-03-21",
+        "reference": null
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1000000,
+    "tax_cents": 88750,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1088750,
+    "updated_at": "2026-02-23T18:11:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/4",
+  "query": {},
+  "status": 200
+}

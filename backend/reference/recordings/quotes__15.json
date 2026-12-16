@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-15T13:56:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "deal": {
+      "id": 35,
+      "name": "Payroll integration",
+      "stage": "negotiation"
+    },
+    "decided_on": null,
+    "id": 15,
+    "lines": [
+      {
+        "amount_cents": 3909966,
+        "description": "A touch screen kiosk for check-ins, with a stand.",
+        "id": 40,
+        "name": "Front desk kiosk",
+        "product_id": 10,
+        "quantity": 34,
+        "unit_price_cents": 114999
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 41,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 85000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 42,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 1,
+        "unit_price_cents": 85000
+      }
+    ],
+    "number": "QT-0015",
+    "prepared_for": {
+      "contact": "Grace Lindqvist",
+      "email": "grace.lindqvist@oakhavencare.example",
+      "organization": "Oakhaven Care"
+    },
+    "quote_date": "2026-10-15",
+    "sent_on": "2026-10-15",
+    "status": "sent",
+    "subtotal_cents": 4234966,
+    "tax_cents": 375853,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 4610819,
+    "updated_at": "2026-10-15T15:56:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "valid_until": "2026-11-14"
+  },
+  "path": "/api/quotes/15",
+  "query": {},
+  "status": 200
+}

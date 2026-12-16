@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2025-11-28",
+    "created_at": "2025-10-31T13:12:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 18000,
+    "id": 37,
+    "main_contact_id": 1,
+    "main_contact_name": "Sam Carter",
+    "name": "Onboarding package",
+    "organization_id": 1,
+    "organization_name": "Harbor & Pine",
+    "position": 0,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2025-11-28T09:20:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 18000
+  },
+  "path": "/api/deals/37",
+  "query": {},
+  "status": 200
+}

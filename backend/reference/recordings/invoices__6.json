@@ -1,0 +1,111 @@
+{
+  "body": {
+    "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-03-23T11:45:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 42,
+      "name": "Upgrade"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-04-22",
+    "id": 6,
+    "issue_date": "2026-03-23",
+    "issue_order": 6,
+    "issued_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "lines": [
+      {
+        "amount_cents": 288000,
+        "description": "One named user, with every module and updates.",
+        "id": 16,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 6,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 780000,
+        "description": "Phone support around the clock, with a four-hour response.\nA named account manager and a yearly review.",
+        "id": 17,
+        "name": "Premium support plan",
+        "product_id": 5,
+        "quantity": 1,
+        "unit_price_cents": 780000
+      },
+      {
+        "amount_cents": 132000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 18,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 132000
+      }
+    ],
+    "number": "INV-0006",
+    "organization": {
+      "id": 1,
+      "name": "Harbor & Pine"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1306500,
+    "payments": [
+      {
+        "amount_cents": 783900,
+        "created_at": "2026-04-04T10:25:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "id": 9,
+        "method": "check",
+        "paid_on": "2026-04-04",
+        "reference": "Check 1165"
+      },
+      {
+        "amount_cents": 522600,
+        "created_at": "2026-04-13T15:42:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "id": 10,
+        "method": "bank_transfer",
+        "paid_on": "2026-04-13",
+        "reference": null
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1200000,
+    "tax_cents": 106500,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1306500,
+    "updated_at": "2026-03-23T12:45:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/6",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,116 @@
+{
+  "body": {
+    "bill_to": "Redwood Print\nAttn: Peter Novak\npeter.novak@redwoodprint.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-08-28T14:00:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 57,
+      "name": "Support plan"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-09-27",
+    "id": 22,
+    "issue_date": "2026-08-28",
+    "issue_order": 22,
+    "issued_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "lines": [
+      {
+        "amount_cents": 2414979,
+        "description": "A touch screen kiosk for check-ins, with a stand.",
+        "id": 66,
+        "name": "Front desk kiosk",
+        "product_id": 10,
+        "quantity": 21,
+        "unit_price_cents": 114999
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 67,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 145021,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 68,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 1,
+        "unit_price_cents": 145021
+      }
+    ],
+    "number": "INV-0022",
+    "organization": {
+      "id": 24,
+      "name": "Redwood Print"
+    },
+    "owed_cents": 0,
+    "paid_cents": 3048500,
+    "payments": [
+      {
+        "amount_cents": 1829100,
+        "created_at": "2026-09-02T10:57:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "id": 25,
+        "method": "bank_transfer",
+        "paid_on": "2026-09-02",
+        "reference": null
+      },
+      {
+        "amount_cents": 1219400,
+        "created_at": "2026-09-08T15:14:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "id": 26,
+        "method": "card",
+        "paid_on": "2026-09-08",
+        "reference": null
+      }
+    ],
+    "quote": {
+      "id": 4,
+      "number": "QT-0004",
+      "tax_label": "Sales tax",
+      "tax_rate": "8.875"
+    },
+    "quote_id": 4,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 2800000,
+    "tax_cents": 248500,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 3048500,
+    "updated_at": "2026-08-28T15:00:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/22",
+  "query": {},
+  "status": 200
+}

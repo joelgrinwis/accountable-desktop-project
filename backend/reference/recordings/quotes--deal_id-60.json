@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 60,
+      "deal_name": "Reporting add-on",
+      "deal_stage": "won",
+      "id": 7,
+      "number": "QT-0007",
+      "organization_id": 23,
+      "organization_name": "Alder & Finch Legal",
+      "quote_date": "2026-08-30",
+      "status": "accepted",
+      "subtotal_cents": 1300000,
+      "tax_cents": 115375,
+      "total_cents": 1415375,
+      "valid_until": "2026-09-29"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 60
+  },
+  "status": 200
+}

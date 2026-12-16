@@ -1,0 +1,111 @@
+{
+  "body": {
+    "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2025-11-28T10:20:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 37,
+      "name": "Onboarding package"
+    },
+    "deal_stage": "won",
+    "due_date": "2025-12-28",
+    "id": 1,
+    "issue_date": "2025-11-28",
+    "issue_order": 1,
+    "issued_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "lines": [
+      {
+        "amount_cents": 1379988,
+        "description": "A touch screen kiosk for check-ins, with a stand.",
+        "id": 1,
+        "name": "Front desk kiosk",
+        "product_id": 10,
+        "quantity": 12,
+        "unit_price_cents": 114999
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 2,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 180012,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 3,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 1,
+        "unit_price_cents": 180012
+      }
+    ],
+    "number": "INV-0001",
+    "organization": {
+      "id": 1,
+      "name": "Harbor & Pine"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1959750,
+    "payments": [
+      {
+        "amount_cents": 979875,
+        "created_at": "2025-11-28T12:20:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "id": 1,
+        "method": "bank_transfer",
+        "paid_on": "2025-11-28",
+        "reference": "Wire 4400"
+      },
+      {
+        "amount_cents": 979875,
+        "created_at": "2025-12-10T14:17:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "id": 2,
+        "method": "card",
+        "paid_on": "2025-12-10",
+        "reference": null
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1800000,
+    "tax_cents": 159750,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1959750,
+    "updated_at": "2025-11-28T11:20:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/1",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 65000,
+    "bill_date": "2025-11-15",
+    "bill_number": "KP-2602",
+    "category": "office",
+    "created_at": "2025-11-16T16:51:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2025-12-15",
+    "id": 4,
+    "notes": "Quarterly deep clean",
+    "organization": {
+      "id": 25,
+      "name": "Kingsgate Properties"
+    },
+    "paid_on": "2025-12-10",
+    "tax_cents": 5769,
+    "total_cents": 70769,
+    "updated_at": "2025-12-10T13:08:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/4",
+  "query": {},
+  "status": 200
+}

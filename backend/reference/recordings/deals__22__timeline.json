@@ -1,0 +1,118 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 22,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-10-29T14:09:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Agree training dates",
+        "follow_up_date": "2026-11-10",
+        "follow_up_done": false,
+        "id": 298,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 22,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-10-29T12:31:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 13,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 22,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-10-24T14:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 66,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 22,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-10-22T15:14:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 12,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 22,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-10-19T09:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent a summary of the meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 65,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 22,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-10-15T12:51:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": "2026-10-18",
+        "follow_up_done": true,
+        "id": 64,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 6
+  },
+  "path": "/api/deals/22/timeline",
+  "query": {},
+  "status": 200
+}

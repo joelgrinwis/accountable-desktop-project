@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 65000,
+    "bill_date": "2026-08-15",
+    "bill_number": "KP-2614",
+    "category": "office",
+    "created_at": "2026-08-16T13:16:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "due_date": "2026-09-14",
+    "id": 69,
+    "notes": "Quarterly deep clean",
+    "organization": {
+      "id": 25,
+      "name": "Kingsgate Properties"
+    },
+    "paid_on": "2026-09-09",
+    "tax_cents": 5769,
+    "total_cents": 70769,
+    "updated_at": "2026-09-09T10:33:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    }
+  },
+  "path": "/api/bills/69",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 40,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-02-23T16:11:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 65,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 40,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-02-13T11:54:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 64,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 40,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-02-09T12:43:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Renewal date is in their contract",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 120,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 40,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-02-03T14:37:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 63,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 40,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-01-27T15:26:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Confirmed the meeting time",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 119,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 40,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-01-24T09:20:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 62,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 40,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-01-14T10:09:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Went over the scope on a call",
+        "follow_up_date": "2026-01-17",
+        "follow_up_done": true,
+        "id": 118,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/40/timeline",
+  "query": {},
+  "status": 200
+}

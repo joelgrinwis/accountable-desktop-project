@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-06",
+    "created_at": "2026-10-15T10:57:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 4000,
+    "id": 22,
+    "main_contact_id": 4,
+    "main_contact_name": "Priya Nair",
+    "name": "Team training",
+    "organization_id": 4,
+    "organization_name": "Northlight Dental",
+    "position": -1,
+    "probability": 40,
+    "stage": "proposal",
+    "updated_at": "2026-10-29T12:31:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "value": 10000
+  },
+  "path": "/api/deals/22",
+  "query": {},
+  "status": 200
+}

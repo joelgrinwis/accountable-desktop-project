@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Ironwood Joinery\nAttn: Ruth Adeyemi\nruth.adeyemi@ironwoodjoinery.example",
+      "deal": {
+        "id": 52,
+        "name": "Data clean-up"
+      },
+      "due_date": "2026-08-22",
+      "id": 17,
+      "issue_date": "2026-07-23",
+      "issue_order": 17,
+      "number": "INV-0017",
+      "organization": {
+        "id": 19,
+        "name": "Ironwood Joinery"
+      },
+      "owed_cents": 871000,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 1742000
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 52
+  },
+  "status": 200
+}

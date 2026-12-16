@@ -1,0 +1,86 @@
+{
+  "body": {
+    "bill_to": "Copperline Electric\nAttn: Carlos Vega\ncarlos.vega@copperline.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-04-23T13:19:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "days_late": 161,
+    "deal": {
+      "id": 44,
+      "name": "Site survey"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-05-23",
+    "id": 8,
+    "issue_date": "2026-04-23",
+    "issue_order": 8,
+    "issued_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "lines": [
+      {
+        "amount_cents": 919992,
+        "description": "A touch screen kiosk for check-ins, with a stand.",
+        "id": 22,
+        "name": "Front desk kiosk",
+        "product_id": 10,
+        "quantity": 8,
+        "unit_price_cents": 114999
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 23,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 140008,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 24,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 1,
+        "unit_price_cents": 140008
+      }
+    ],
+    "number": "INV-0008",
+    "organization": {
+      "id": 21,
+      "name": "Copperline Electric"
+    },
+    "owed_cents": 1415375,
+    "paid_cents": 0,
+    "payments": [],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "overdue",
+    "status": "issued",
+    "subtotal_cents": 1300000,
+    "tax_cents": 115375,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1415375,
+    "updated_at": "2026-04-23T14:19:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/8",
+  "query": {},
+  "status": 200
+}

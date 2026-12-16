@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2027-01-29",
+    "created_at": "2026-10-21T14:33:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 2100,
+    "id": 10,
+    "main_contact_id": 2,
+    "main_contact_name": "Elena Petrova",
+    "name": "Multi-site rollout",
+    "organization_id": 2,
+    "organization_name": "Lantern Hotels",
+    "position": -9,
+    "probability": 5,
+    "stage": "new",
+    "updated_at": "2026-10-21T14:33:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "value": 42000
+  },
+  "path": "/api/deals/10",
+  "query": {},
+  "status": 200
+}

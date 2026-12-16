@@ -1,0 +1,1367 @@
+{
+  "body": [
+    {
+      "amount_cents": 450000,
+      "bill_date": "2025-11-01",
+      "bill_number": "KP-2601",
+      "category": "office",
+      "due_date": "2025-12-01",
+      "id": 1,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2025-11-29",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 38000,
+      "bill_date": "2025-11-01",
+      "bill_number": "CLH-004410",
+      "category": "software",
+      "due_date": "2025-12-01",
+      "id": 2,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2025-11-28",
+      "tax_cents": 0,
+      "total_cents": 38000
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2025-11-03",
+      "bill_number": "NS-10471",
+      "category": "software",
+      "due_date": "2025-12-03",
+      "id": 3,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2025-11-29",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2025-11-15",
+      "bill_number": "KP-2602",
+      "category": "office",
+      "due_date": "2025-12-15",
+      "id": 4,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2025-12-10",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 150000,
+      "bill_date": "2025-11-20",
+      "bill_number": "SB-1290",
+      "category": "marketing",
+      "due_date": "2025-12-20",
+      "id": 5,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2025-12-14",
+      "tax_cents": 0,
+      "total_cents": 150000
+    },
+    {
+      "amount_cents": 212500,
+      "bill_date": "2025-11-28",
+      "bill_number": "FD-0318",
+      "category": "contractors",
+      "due_date": "2025-12-28",
+      "id": 6,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2025-12-26",
+      "tax_cents": 0,
+      "total_cents": 212500
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2025-12-01",
+      "bill_number": "KP-2603",
+      "category": "office",
+      "due_date": "2025-12-31",
+      "id": 7,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2025-12-28",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 38650,
+      "bill_date": "2025-12-01",
+      "bill_number": "CLH-004411",
+      "category": "software",
+      "due_date": "2025-12-31",
+      "id": 8,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2025-12-27",
+      "tax_cents": 0,
+      "total_cents": 38650
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2025-12-03",
+      "bill_number": "NS-10472",
+      "category": "software",
+      "due_date": "2026-01-02",
+      "id": 9,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2025-12-28",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 112000,
+      "bill_date": "2025-12-05",
+      "bill_number": "WT77120",
+      "category": "travel",
+      "due_date": "2026-01-04",
+      "id": 10,
+      "notes": "Flights, Greyfriars Property",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2025-12-29",
+      "tax_cents": 9940,
+      "total_cents": 121940
+    },
+    {
+      "amount_cents": 180000,
+      "bill_date": "2025-12-10",
+      "bill_number": "SA-2210",
+      "category": "other",
+      "due_date": "2026-01-09",
+      "id": 11,
+      "notes": "Quarterly accounts",
+      "organization": {
+        "id": 11,
+        "name": "Stonebridge Accounting"
+      },
+      "paid_on": "2026-01-07",
+      "tax_cents": 15975,
+      "total_cents": 195975
+    },
+    {
+      "amount_cents": 175000,
+      "bill_date": "2025-12-20",
+      "bill_number": "SB-1291",
+      "category": "marketing",
+      "due_date": "2026-01-19",
+      "id": 12,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-01-16",
+      "tax_cents": 0,
+      "total_cents": 175000
+    },
+    {
+      "amount_cents": 230000,
+      "bill_date": "2025-12-28",
+      "bill_number": "FD-0319",
+      "category": "contractors",
+      "due_date": "2026-01-27",
+      "id": 13,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-01-23",
+      "tax_cents": 0,
+      "total_cents": 230000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-01-01",
+      "bill_number": "KP-2604",
+      "category": "office",
+      "due_date": "2026-01-31",
+      "id": 14,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-01-26",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 39120,
+      "bill_date": "2026-01-01",
+      "bill_number": "CLH-004412",
+      "category": "software",
+      "due_date": "2026-01-31",
+      "id": 15,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-01-25",
+      "tax_cents": 0,
+      "total_cents": 39120
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-01-03",
+      "bill_number": "NS-10473",
+      "category": "software",
+      "due_date": "2026-02-02",
+      "id": 16,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-01-31",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 54000,
+      "bill_date": "2026-01-17",
+      "bill_number": "WT77121",
+      "category": "travel",
+      "due_date": "2026-02-16",
+      "id": 17,
+      "notes": "Train and hotel, Copperline Electric",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-02-13",
+      "tax_cents": 0,
+      "total_cents": 54000
+    },
+    {
+      "amount_cents": 210000,
+      "bill_date": "2026-01-20",
+      "bill_number": "SB-1292",
+      "category": "marketing",
+      "due_date": "2026-02-19",
+      "id": 18,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-02-15",
+      "tax_cents": 0,
+      "total_cents": 210000
+    },
+    {
+      "amount_cents": 245000,
+      "bill_date": "2026-01-28",
+      "bill_number": "FD-0320",
+      "category": "contractors",
+      "due_date": "2026-02-27",
+      "id": 19,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-02-22",
+      "tax_cents": 0,
+      "total_cents": 245000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-02-01",
+      "bill_number": "KP-2605",
+      "category": "office",
+      "due_date": "2026-03-03",
+      "id": 20,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-02-25",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 39800,
+      "bill_date": "2026-02-01",
+      "bill_number": "CLH-004413",
+      "category": "software",
+      "due_date": "2026-03-03",
+      "id": 21,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-03-01",
+      "tax_cents": 0,
+      "total_cents": 39800
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-02-03",
+      "bill_number": "NS-10474",
+      "category": "software",
+      "due_date": "2026-03-05",
+      "id": 22,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-03-02",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2026-02-15",
+      "bill_number": "KP-2606",
+      "category": "office",
+      "due_date": "2026-03-17",
+      "id": 23,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-03-13",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 185000,
+      "bill_date": "2026-02-20",
+      "bill_number": "SB-1293",
+      "category": "marketing",
+      "due_date": "2026-03-22",
+      "id": 24,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-03-17",
+      "tax_cents": 0,
+      "total_cents": 185000
+    },
+    {
+      "amount_cents": 185000,
+      "bill_date": "2026-02-22",
+      "bill_number": "WT77122",
+      "category": "travel",
+      "due_date": "2026-03-24",
+      "id": 25,
+      "notes": "Flights and three nights, Lantern Hotels",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-03-18",
+      "tax_cents": 16419,
+      "total_cents": 201419
+    },
+    {
+      "amount_cents": 298750,
+      "bill_date": "2026-02-28",
+      "bill_number": "FD-0321",
+      "category": "contractors",
+      "due_date": "2026-03-30",
+      "id": 26,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-03-28",
+      "tax_cents": 0,
+      "total_cents": 298750
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-03-01",
+      "bill_number": "KP-2607",
+      "category": "office",
+      "due_date": "2026-03-31",
+      "id": 27,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-03-28",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 40240,
+      "bill_date": "2026-03-01",
+      "bill_number": "CLH-004414",
+      "category": "software",
+      "due_date": "2026-03-31",
+      "id": 28,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-03-27",
+      "tax_cents": 0,
+      "total_cents": 40240
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-03-03",
+      "bill_number": "NS-10475",
+      "category": "software",
+      "due_date": "2026-04-02",
+      "id": 29,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-03-28",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 285000,
+      "bill_date": "2026-03-05",
+      "bill_number": "SS-0141",
+      "category": "marketing",
+      "due_date": "2026-04-04",
+      "id": 30,
+      "notes": "Brochure design",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "paid_on": "2026-03-29",
+      "tax_cents": 0,
+      "total_cents": 285000
+    },
+    {
+      "amount_cents": 180000,
+      "bill_date": "2026-03-10",
+      "bill_number": "SA-2211",
+      "category": "other",
+      "due_date": "2026-04-09",
+      "id": 31,
+      "notes": "Quarterly accounts",
+      "organization": {
+        "id": 11,
+        "name": "Stonebridge Accounting"
+      },
+      "paid_on": "2026-04-07",
+      "tax_cents": 15975,
+      "total_cents": 195975
+    },
+    {
+      "amount_cents": 67500,
+      "bill_date": "2026-03-22",
+      "bill_number": "WT77123",
+      "category": "travel",
+      "due_date": "2026-04-21",
+      "id": 32,
+      "notes": "Hotel, Fernhill Veterinary",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-04-18",
+      "tax_cents": 5991,
+      "total_cents": 73491
+    },
+    {
+      "amount_cents": 320000,
+      "bill_date": "2026-03-28",
+      "bill_number": "FD-0322",
+      "category": "contractors",
+      "due_date": "2026-04-27",
+      "id": 33,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-04-23",
+      "tax_cents": 0,
+      "total_cents": 320000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-04-01",
+      "bill_number": "KP-2608",
+      "category": "office",
+      "due_date": "2026-05-01",
+      "id": 34,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-04-26",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 41075,
+      "bill_date": "2026-04-01",
+      "bill_number": "CLH-004415",
+      "category": "software",
+      "due_date": "2026-05-01",
+      "id": 35,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-04-25",
+      "tax_cents": 0,
+      "total_cents": 41075
+    },
+    {
+      "amount_cents": 960000,
+      "bill_date": "2026-04-02",
+      "bill_number": "NS-10476",
+      "category": "software",
+      "due_date": "2026-05-02",
+      "id": 36,
+      "notes": "Yearly license renewal",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": null,
+      "tax_cents": 85200,
+      "total_cents": 1045200
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-04-03",
+      "bill_number": "NS-10477",
+      "category": "software",
+      "due_date": "2026-05-03",
+      "id": 37,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-04-30",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 132500,
+      "bill_date": "2026-04-15",
+      "bill_number": "WT77124",
+      "category": "travel",
+      "due_date": "2026-05-15",
+      "id": 38,
+      "notes": "Flights and hotel, Willow Creek Schools",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-05-11",
+      "tax_cents": 11759,
+      "total_cents": 144259
+    },
+    {
+      "amount_cents": 240000,
+      "bill_date": "2026-04-20",
+      "bill_number": "SB-1294",
+      "category": "marketing",
+      "due_date": "2026-05-20",
+      "id": 39,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-05-15",
+      "tax_cents": 0,
+      "total_cents": 240000
+    },
+    {
+      "amount_cents": 365000,
+      "bill_date": "2026-04-28",
+      "bill_number": "FD-0323",
+      "category": "contractors",
+      "due_date": "2026-05-28",
+      "id": 40,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-05-22",
+      "tax_cents": 0,
+      "total_cents": 365000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-05-01",
+      "bill_number": "KP-2609",
+      "category": "office",
+      "due_date": "2026-05-31",
+      "id": 41,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-05-29",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 41630,
+      "bill_date": "2026-05-01",
+      "bill_number": "CLH-004416",
+      "category": "software",
+      "due_date": "2026-05-31",
+      "id": 42,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-05-28",
+      "tax_cents": 0,
+      "total_cents": 41630
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-05-03",
+      "bill_number": "NS-10478",
+      "category": "software",
+      "due_date": "2026-06-02",
+      "id": 43,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-05-29",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 98000,
+      "bill_date": "2026-05-08",
+      "bill_number": "WT77125",
+      "category": "travel",
+      "due_date": "2026-06-07",
+      "id": 44,
+      "notes": "Flights, Oakhaven Care",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-06-02",
+      "tax_cents": 8698,
+      "total_cents": 106698
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2026-05-15",
+      "bill_number": "KP-2610",
+      "category": "office",
+      "due_date": "2026-06-14",
+      "id": 45,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-06-08",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 300000,
+      "bill_date": "2026-05-20",
+      "bill_number": "SB-1295",
+      "category": "marketing",
+      "due_date": "2026-06-19",
+      "id": 46,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-06-17",
+      "tax_cents": 0,
+      "total_cents": 300000
+    },
+    {
+      "amount_cents": 484500,
+      "bill_date": "2026-05-28",
+      "bill_number": "FD-0324",
+      "category": "contractors",
+      "due_date": "2026-06-27",
+      "id": 47,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-06-24",
+      "tax_cents": 0,
+      "total_cents": 484500
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-06-01",
+      "bill_number": "KP-2611",
+      "category": "office",
+      "due_date": "2026-07-01",
+      "id": 48,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-06-27",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 42310,
+      "bill_date": "2026-06-01",
+      "bill_number": "CLH-004417",
+      "category": "software",
+      "due_date": "2026-07-01",
+      "id": 49,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-06-26",
+      "tax_cents": 0,
+      "total_cents": 42310
+    },
+    {
+      "amount_cents": 41250,
+      "bill_date": "2026-06-01",
+      "bill_number": "WT77126",
+      "category": "travel",
+      "due_date": "2026-07-01",
+      "id": 50,
+      "notes": "Train, visit to Harbor & Pine",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-06-25",
+      "tax_cents": 0,
+      "total_cents": 41250
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-06-03",
+      "bill_number": "NS-10479",
+      "category": "software",
+      "due_date": "2026-07-03",
+      "id": 51,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-07-01",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 640000,
+      "bill_date": "2026-06-03",
+      "bill_number": "POL-88301",
+      "category": "other",
+      "due_date": "2026-07-03",
+      "id": 52,
+      "notes": "Yearly business insurance",
+      "organization": {
+        "id": 16,
+        "name": "Marlowe Insurance"
+      },
+      "paid_on": "2026-06-30",
+      "tax_cents": 0,
+      "total_cents": 640000
+    },
+    {
+      "amount_cents": 180000,
+      "bill_date": "2026-06-10",
+      "bill_number": "SA-2212",
+      "category": "other",
+      "due_date": "2026-07-10",
+      "id": 53,
+      "notes": "Quarterly accounts",
+      "organization": {
+        "id": 11,
+        "name": "Stonebridge Accounting"
+      },
+      "paid_on": "2026-07-06",
+      "tax_cents": 15975,
+      "total_cents": 195975
+    },
+    {
+      "amount_cents": 265000,
+      "bill_date": "2026-06-20",
+      "bill_number": "SB-1296",
+      "category": "marketing",
+      "due_date": "2026-07-20",
+      "id": 54,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-07-15",
+      "tax_cents": 0,
+      "total_cents": 265000
+    },
+    {
+      "amount_cents": 240000,
+      "bill_date": "2026-06-23",
+      "bill_number": "WT77127",
+      "category": "travel",
+      "due_date": "2026-07-23",
+      "id": 55,
+      "notes": "Flights and four nights, Juniper Health",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 21300,
+      "total_cents": 261300
+    },
+    {
+      "amount_cents": 620000,
+      "bill_date": "2026-06-28",
+      "bill_number": "FD-0325",
+      "category": "contractors",
+      "due_date": "2026-07-28",
+      "id": 56,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-07-26",
+      "tax_cents": 0,
+      "total_cents": 620000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-07-01",
+      "bill_number": "KP-2612",
+      "category": "office",
+      "due_date": "2026-07-31",
+      "id": 57,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-07-28",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 43085,
+      "bill_date": "2026-07-01",
+      "bill_number": "CLH-004418",
+      "category": "software",
+      "due_date": "2026-07-31",
+      "id": 58,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-07-27",
+      "tax_cents": 0,
+      "total_cents": 43085
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-07-03",
+      "bill_number": "NS-10480",
+      "category": "software",
+      "due_date": "2026-08-02",
+      "id": 59,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-07-28",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 790000,
+      "bill_date": "2026-07-13",
+      "bill_number": "IJ-5530",
+      "category": "office",
+      "due_date": "2026-08-12",
+      "id": 60,
+      "notes": "Desks and shelving for the office",
+      "organization": {
+        "id": 19,
+        "name": "Ironwood Joinery"
+      },
+      "paid_on": "2026-08-06",
+      "tax_cents": 70113,
+      "total_cents": 860113
+    },
+    {
+      "amount_cents": 1250000,
+      "bill_date": "2026-07-13",
+      "bill_number": "SB-1297",
+      "category": "marketing",
+      "due_date": "2026-08-12",
+      "id": 61,
+      "notes": "Stand at the trade show",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": null,
+      "tax_cents": 110938,
+      "total_cents": 1360938
+    },
+    {
+      "amount_cents": 157000,
+      "bill_date": "2026-07-19",
+      "bill_number": "WT77128",
+      "category": "travel",
+      "due_date": "2026-08-18",
+      "id": 62,
+      "notes": "Flights and hotel, Summit Trail Outfitters",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 13934,
+      "total_cents": 170934
+    },
+    {
+      "amount_cents": 225000,
+      "bill_date": "2026-07-20",
+      "bill_number": "SB-1298",
+      "category": "marketing",
+      "due_date": "2026-08-19",
+      "id": 63,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-08-15",
+      "tax_cents": 0,
+      "total_cents": 225000
+    },
+    {
+      "amount_cents": 736250,
+      "bill_date": "2026-07-28",
+      "bill_number": "FD-0326",
+      "category": "contractors",
+      "due_date": "2026-08-27",
+      "id": 64,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-08-22",
+      "tax_cents": 0,
+      "total_cents": 736250
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-08-01",
+      "bill_number": "KP-2613",
+      "category": "office",
+      "due_date": "2026-08-31",
+      "id": 65,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-08-25",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 43900,
+      "bill_date": "2026-08-01",
+      "bill_number": "CLH-004419",
+      "category": "software",
+      "due_date": "2026-08-31",
+      "id": 66,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-08-29",
+      "tax_cents": 0,
+      "total_cents": 43900
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-08-03",
+      "bill_number": "NS-10481",
+      "category": "software",
+      "due_date": "2026-09-02",
+      "id": 67,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-08-30",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 89500,
+      "bill_date": "2026-08-09",
+      "bill_number": "WT77129",
+      "category": "travel",
+      "due_date": "2026-09-08",
+      "id": 68,
+      "notes": "Flights, Brightwater Solar",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-09-04",
+      "tax_cents": 7943,
+      "total_cents": 97443
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2026-08-15",
+      "bill_number": "KP-2614",
+      "category": "office",
+      "due_date": "2026-09-14",
+      "id": 69,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-09-09",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 285000,
+      "bill_date": "2026-08-17",
+      "bill_number": "SS-0142",
+      "category": "marketing",
+      "due_date": "2026-09-16",
+      "id": 70,
+      "notes": "Brochure design, second edition",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 285000
+    },
+    {
+      "amount_cents": 790000,
+      "bill_date": "2026-08-28",
+      "bill_number": "FD-0327",
+      "category": "contractors",
+      "due_date": "2026-09-27",
+      "id": 71,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-09-25",
+      "tax_cents": 0,
+      "total_cents": 790000
+    },
+    {
+      "amount_cents": 32000,
+      "bill_date": "2026-08-31",
+      "bill_number": "WT77130",
+      "category": "travel",
+      "due_date": "2026-09-30",
+      "id": 72,
+      "notes": "Train, visit to Northlight Dental",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 32000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-09-01",
+      "bill_number": "KP-2615",
+      "category": "office",
+      "due_date": "2026-10-01",
+      "id": 73,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-09-27",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 44720,
+      "bill_date": "2026-09-01",
+      "bill_number": "CLH-004420",
+      "category": "software",
+      "due_date": "2026-10-01",
+      "id": 74,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": "2026-09-26",
+      "tax_cents": 0,
+      "total_cents": 44720
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-09-03",
+      "bill_number": "NS-10482",
+      "category": "software",
+      "due_date": "2026-10-03",
+      "id": 75,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-09-27",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 180000,
+      "bill_date": "2026-09-10",
+      "bill_number": "SA-2213",
+      "category": "other",
+      "due_date": "2026-10-10",
+      "id": 76,
+      "notes": "Quarterly accounts",
+      "organization": {
+        "id": 11,
+        "name": "Stonebridge Accounting"
+      },
+      "paid_on": "2026-10-08",
+      "tax_cents": 15975,
+      "total_cents": 195975
+    },
+    {
+      "amount_cents": 214000,
+      "bill_date": "2026-09-19",
+      "bill_number": "WT77131",
+      "category": "travel",
+      "due_date": "2026-10-19",
+      "id": 77,
+      "notes": "Flights and three nights, Tallgrass Foods",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 18993,
+      "total_cents": 232993
+    },
+    {
+      "amount_cents": 195000,
+      "bill_date": "2026-09-25",
+      "bill_number": "SB-1299",
+      "category": "marketing",
+      "due_date": "2026-10-25",
+      "id": 78,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 195000
+    },
+    {
+      "amount_cents": 857500,
+      "bill_date": "2026-09-28",
+      "bill_number": "FD-0328",
+      "category": "contractors",
+      "due_date": "2026-10-28",
+      "id": 79,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-10-23",
+      "tax_cents": 0,
+      "total_cents": 857500
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-10-01",
+      "bill_number": "KP-2616",
+      "category": "office",
+      "due_date": "2026-10-31",
+      "id": 80,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 46000,
+      "bill_date": "2026-10-01",
+      "bill_number": "CLH-004421",
+      "category": "software",
+      "due_date": "2026-10-31",
+      "id": 81,
+      "notes": null,
+      "organization": {
+        "id": 26,
+        "name": "Cloudline Hosting"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 46000
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-10-03",
+      "bill_number": "NS-10483",
+      "category": "software",
+      "due_date": "2026-11-02",
+      "id": 82,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": null,
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 126500,
+      "bill_date": "2026-10-13",
+      "bill_number": "WT77132",
+      "category": "travel",
+      "due_date": "2026-11-12",
+      "id": 83,
+      "notes": "Flights and two nights, Kestrel Freight's depot",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 11227,
+      "total_cents": 137727
+    },
+    {
+      "amount_cents": 48000,
+      "bill_date": "2026-10-26",
+      "bill_number": "WT77133",
+      "category": "travel",
+      "due_date": "2026-11-25",
+      "id": 84,
+      "notes": "Train and hotel, visit to Lantern Hotels",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 4260,
+      "total_cents": 52260
+    },
+    {
+      "amount_cents": 903750,
+      "bill_date": "2026-10-28",
+      "bill_number": "FD-0329",
+      "category": "contractors",
+      "due_date": "2026-11-27",
+      "id": 85,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 903750
+    }
+  ],
+  "path": "/api/bills",
+  "query": {},
+  "status": 200
+}

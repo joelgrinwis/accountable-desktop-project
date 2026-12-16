@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-09-23",
+    "created_at": "2026-08-30T13:00:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 18000,
+    "id": 61,
+    "main_contact_id": 8,
+    "main_contact_name": "Ines Moreau",
+    "name": "Service contract",
+    "organization_id": 8,
+    "organization_name": "Bluebird Bakery",
+    "position": -24,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-09-23T09:08:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 18000
+  },
+  "path": "/api/deals/61",
+  "query": {},
+  "status": 200
+}

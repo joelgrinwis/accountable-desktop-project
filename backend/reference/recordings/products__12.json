@@ -1,0 +1,22 @@
+{
+  "body": {
+    "active": false,
+    "created_at": "2026-08-12T16:07:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "description": "Six desk phones and a year of calls.",
+    "id": 12,
+    "name": "Phone system starter pack",
+    "unit_price_cents": 199000,
+    "updated_at": "2026-10-10T13:24:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/products/12",
+  "query": {},
+  "status": 200
+}

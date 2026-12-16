@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 450000,
+    "bill_date": "2026-09-01",
+    "bill_number": "KP-2615",
+    "category": "office",
+    "created_at": "2026-09-02T09:24:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "due_date": "2026-10-01",
+    "id": 73,
+    "notes": "Office rent, Suite 210",
+    "organization": {
+      "id": 25,
+      "name": "Kingsgate Properties"
+    },
+    "paid_on": "2026-09-27",
+    "tax_cents": 0,
+    "total_cents": 450000,
+    "updated_at": "2026-09-27T14:41:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    }
+  },
+  "path": "/api/bills/73",
+  "query": {},
+  "status": 200
+}

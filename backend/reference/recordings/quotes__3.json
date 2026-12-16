@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-08-12T11:34:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deal": {
+      "id": 56,
+      "name": "Onboarding package",
+      "stage": "won"
+    },
+    "decided_on": "2026-08-23",
+    "id": 3,
+    "lines": [
+      {
+        "amount_cents": 816000,
+        "description": "One named user, with every module and updates.",
+        "id": 6,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 17,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 780000,
+        "description": "Phone support around the clock, with a four-hour response.\nA named account manager and a yearly review.",
+        "id": 7,
+        "name": "Premium support plan",
+        "product_id": 5,
+        "quantity": 1,
+        "unit_price_cents": 780000
+      },
+      {
+        "amount_cents": 154000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 8,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 154000
+      }
+    ],
+    "number": "QT-0003",
+    "prepared_for": {
+      "contact": "Hannah Okafor",
+      "email": "hannah.okafor@juniperhealth.example",
+      "organization": "Juniper Health"
+    },
+    "quote_date": "2026-08-12",
+    "sent_on": "2026-08-13",
+    "status": "accepted",
+    "subtotal_cents": 1750000,
+    "tax_cents": 155313,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1905313,
+    "updated_at": "2026-08-23T16:43:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "valid_until": "2026-09-11"
+  },
+  "path": "/api/quotes/3",
+  "query": {},
+  "status": 200
+}

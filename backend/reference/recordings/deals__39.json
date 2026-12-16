@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-01-28",
+    "created_at": "2025-12-23T15:46:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 21000,
+    "id": 39,
+    "main_contact_id": 23,
+    "main_contact_name": "Yuki Tanaka",
+    "name": "Renewal",
+    "organization_id": 23,
+    "organization_name": "Alder & Finch Legal",
+    "position": -2,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-01-28T11:54:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 21000
+  },
+  "path": "/api/deals/39",
+  "query": {},
+  "status": 200
+}

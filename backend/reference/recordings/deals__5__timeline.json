@@ -1,0 +1,64 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 5,
+          "kind": "deal",
+          "name": "Booking system"
+        },
+        "at": "2026-10-28T15:58:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 15,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 5,
+          "kind": "deal",
+          "name": "Booking system"
+        },
+        "at": "2026-10-27T10:41:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 14,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 5,
+          "kind": "deal",
+          "name": "Booking system"
+        },
+        "at": "2026-10-26T13:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 13,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 3
+  },
+  "path": "/api/deals/5/timeline",
+  "query": {},
+  "status": 200
+}

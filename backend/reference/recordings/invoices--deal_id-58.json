@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 58,
+        "name": "Site survey"
+      },
+      "due_date": "2026-10-08",
+      "id": 23,
+      "issue_date": "2026-09-08",
+      "issue_order": 23,
+      "number": "INV-0023",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 457275,
+      "quote_id": 5,
+      "shows_as": "overdue",
+      "total_cents": 653250
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 58
+  },
+  "status": 200
+}

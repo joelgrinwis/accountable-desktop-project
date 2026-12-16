@@ -1,0 +1,118 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 29,
+          "kind": "deal",
+          "name": "Phone system"
+        },
+        "at": "2026-10-30T12:47:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 28,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 29,
+          "kind": "deal",
+          "name": "Phone system"
+        },
+        "at": "2026-10-21T15:30:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 27,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 29,
+          "kind": "deal",
+          "name": "Phone system"
+        },
+        "at": "2026-10-21T15:22:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 87,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 29,
+          "kind": "deal",
+          "name": "Phone system"
+        },
+        "at": "2026-10-12T10:13:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 26,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 29,
+          "kind": "deal",
+          "name": "Phone system"
+        },
+        "at": "2026-10-12T10:05:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 86,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 29,
+          "kind": "deal",
+          "name": "Phone system"
+        },
+        "at": "2026-10-03T13:48:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 85,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 6
+  },
+  "path": "/api/deals/29/timeline",
+  "query": {},
+  "status": 200
+}

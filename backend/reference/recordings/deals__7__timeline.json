@@ -1,0 +1,64 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 7,
+          "kind": "deal",
+          "name": "Taproom tablets"
+        },
+        "at": "2026-10-26T13:40:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Wants a phased rollout",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 21,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 7,
+          "kind": "deal",
+          "name": "Taproom tablets"
+        },
+        "at": "2026-10-25T16:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Sent the onboarding checklist",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 20,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 7,
+          "kind": "deal",
+          "name": "Taproom tablets"
+        },
+        "at": "2026-10-24T11:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Discussed the start date",
+        "follow_up_date": "2026-10-27",
+        "follow_up_done": true,
+        "id": 19,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 3
+  },
+  "path": "/api/deals/7/timeline",
+  "query": {},
+  "status": 200
+}

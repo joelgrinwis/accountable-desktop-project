@@ -1,0 +1,65 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-09-23T11:50:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deal": {
+      "id": 64,
+      "name": "Integration",
+      "stage": "won"
+    },
+    "decided_on": "2026-10-10",
+    "id": 11,
+    "lines": [
+      {
+        "amount_cents": 528000,
+        "description": "One named user, with every module and updates.",
+        "id": 30,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 11,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 172000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 31,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 172000
+      }
+    ],
+    "number": "QT-0011",
+    "prepared_for": {
+      "contact": "Daniel Osei",
+      "email": "daniel.osei@greyfriars.example",
+      "organization": "Greyfriars Property"
+    },
+    "quote_date": "2026-09-23",
+    "sent_on": "2026-09-24",
+    "status": "accepted",
+    "subtotal_cents": 700000,
+    "tax_cents": 62125,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 762125,
+    "updated_at": "2026-10-10T16:59:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "valid_until": "2026-10-23"
+  },
+  "path": "/api/quotes/11",
+  "query": {},
+  "status": 200
+}

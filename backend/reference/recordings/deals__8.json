@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-12-11",
+    "created_at": "2026-10-23T12:59:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 1600,
+    "id": 8,
+    "main_contact_id": 4,
+    "main_contact_name": "Priya Nair",
+    "name": "Patient portal",
+    "organization_id": 4,
+    "organization_name": "Northlight Dental",
+    "position": -7,
+    "probability": 5,
+    "stage": "new",
+    "updated_at": "2026-10-23T12:59:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 32000
+  },
+  "path": "/api/deals/8",
+  "query": {},
+  "status": 200
+}

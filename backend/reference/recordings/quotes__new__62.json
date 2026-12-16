@@ -1,0 +1,25 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "deal": {
+      "id": 62,
+      "name": "Data clean-up",
+      "stage": "won"
+    },
+    "prepared_for": {
+      "contact": "Tomás Reyes",
+      "email": "tomas.reyes@tallgrassfoods.example",
+      "organization": "Tallgrass Foods"
+    },
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875"
+  },
+  "path": "/api/quotes/new/62",
+  "query": {},
+  "status": 200
+}

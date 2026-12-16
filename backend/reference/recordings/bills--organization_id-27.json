@@ -1,0 +1,217 @@
+{
+  "body": [
+    {
+      "amount_cents": 124000,
+      "bill_date": "2025-11-03",
+      "bill_number": "NS-10471",
+      "category": "software",
+      "due_date": "2025-12-03",
+      "id": 3,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2025-11-29",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2025-12-03",
+      "bill_number": "NS-10472",
+      "category": "software",
+      "due_date": "2026-01-02",
+      "id": 9,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2025-12-28",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-01-03",
+      "bill_number": "NS-10473",
+      "category": "software",
+      "due_date": "2026-02-02",
+      "id": 16,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-01-31",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-02-03",
+      "bill_number": "NS-10474",
+      "category": "software",
+      "due_date": "2026-03-05",
+      "id": 22,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-03-02",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-03-03",
+      "bill_number": "NS-10475",
+      "category": "software",
+      "due_date": "2026-04-02",
+      "id": 29,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-03-28",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 960000,
+      "bill_date": "2026-04-02",
+      "bill_number": "NS-10476",
+      "category": "software",
+      "due_date": "2026-05-02",
+      "id": 36,
+      "notes": "Yearly license renewal",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": null,
+      "tax_cents": 85200,
+      "total_cents": 1045200
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-04-03",
+      "bill_number": "NS-10477",
+      "category": "software",
+      "due_date": "2026-05-03",
+      "id": 37,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-04-30",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-05-03",
+      "bill_number": "NS-10478",
+      "category": "software",
+      "due_date": "2026-06-02",
+      "id": 43,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-05-29",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-06-03",
+      "bill_number": "NS-10479",
+      "category": "software",
+      "due_date": "2026-07-03",
+      "id": 51,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-07-01",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-07-03",
+      "bill_number": "NS-10480",
+      "category": "software",
+      "due_date": "2026-08-02",
+      "id": 59,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-07-28",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-08-03",
+      "bill_number": "NS-10481",
+      "category": "software",
+      "due_date": "2026-09-02",
+      "id": 67,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-08-30",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-09-03",
+      "bill_number": "NS-10482",
+      "category": "software",
+      "due_date": "2026-10-03",
+      "id": 75,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": "2026-09-27",
+      "tax_cents": 11005,
+      "total_cents": 135005
+    },
+    {
+      "amount_cents": 124000,
+      "bill_date": "2026-10-03",
+      "bill_number": "NS-10483",
+      "category": "software",
+      "due_date": "2026-11-02",
+      "id": 82,
+      "notes": "Subscription, 25 seats",
+      "organization": {
+        "id": 27,
+        "name": "Northwind Software"
+      },
+      "paid_on": null,
+      "tax_cents": 11005,
+      "total_cents": 135005
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 27
+  },
+  "status": 200
+}

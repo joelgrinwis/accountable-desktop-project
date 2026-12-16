@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-03",
+    "created_at": "2026-10-10T15:30:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 5600,
+    "id": 31,
+    "main_contact_id": 5,
+    "main_contact_name": "Ben Adler",
+    "name": "Label printing",
+    "organization_id": 5,
+    "organization_name": "Quarry Lane Brewing",
+    "position": -2,
+    "probability": 70,
+    "stage": "negotiation",
+    "updated_at": "2026-10-28T14:21:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 8000
+  },
+  "path": "/api/deals/31",
+  "query": {},
+  "status": 200
+}

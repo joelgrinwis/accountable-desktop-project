@@ -1,0 +1,89 @@
+{
+  "body": [
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 67,
+        "name": "Renewal"
+      },
+      "due_date": null,
+      "id": 32,
+      "issue_date": null,
+      "issue_order": null,
+      "number": null,
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 0,
+      "quote_id": 14,
+      "shows_as": "draft",
+      "total_cents": 2068625
+    },
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 58,
+        "name": "Site survey"
+      },
+      "due_date": "2026-10-08",
+      "id": 23,
+      "issue_date": "2026-09-08",
+      "issue_order": 23,
+      "number": "INV-0023",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 457275,
+      "quote_id": 5,
+      "shows_as": "overdue",
+      "total_cents": 653250
+    },
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 50,
+        "name": "Site survey"
+      },
+      "due_date": "2026-08-01",
+      "id": 15,
+      "issue_date": "2026-07-02",
+      "issue_order": 15,
+      "number": "INV-0015",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2286375
+    },
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 50,
+        "name": "Site survey"
+      },
+      "due_date": "2026-07-28",
+      "id": 14,
+      "issue_date": "2026-06-28",
+      "issue_order": 14,
+      "number": "INV-0014",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "void",
+      "total_cents": 2286375
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "organization_id": 9
+  },
+  "status": 200
+}

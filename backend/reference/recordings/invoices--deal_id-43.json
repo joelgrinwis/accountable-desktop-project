@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Ironwood Joinery\nAttn: Ruth Adeyemi\nruth.adeyemi@ironwoodjoinery.example",
+      "deal": {
+        "id": 43,
+        "name": "Pilot program"
+      },
+      "due_date": "2026-04-27",
+      "id": 7,
+      "issue_date": "2026-03-28",
+      "issue_order": 7,
+      "number": "INV-0007",
+      "organization": {
+        "id": 19,
+        "name": "Ironwood Joinery"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2123063
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 43
+  },
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 66,
+        "name": "Pilot program"
+      },
+      "due_date": "2026-11-19",
+      "id": 31,
+      "issue_date": "2026-10-20",
+      "issue_order": 31,
+      "number": "INV-0031",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 1524250,
+      "quote_id": 13,
+      "shows_as": "issued",
+      "total_cents": 1524250
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 66
+  },
+  "status": 200
+}

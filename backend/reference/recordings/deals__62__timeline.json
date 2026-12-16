@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 62,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-09-28T14:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 153,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 62,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-09-21T09:08:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 152,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 62,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-09-18T14:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 186,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 62,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-09-14T12:51:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 151,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 62,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-09-09T09:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent a summary of the meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 185,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 62,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-09-07T15:34:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 150,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 62,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-08-31T12:51:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 184,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/62/timeline",
+  "query": {},
+  "status": 200
+}

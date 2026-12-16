@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 37,
+        "name": "Onboarding package"
+      },
+      "due_date": "2025-12-28",
+      "id": 1,
+      "issue_date": "2025-11-28",
+      "issue_order": 1,
+      "number": "INV-0001",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1959750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 37
+  },
+  "status": 200
+}

@@ -1,0 +1,659 @@
+{
+  "body": {
+    "months": [
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "173005",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "212500",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "0",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "520769",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "150000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1056274",
+        "first": "2025-11-01",
+        "label": "Nov",
+        "last": "2025-11-30",
+        "margin_tenths": 413,
+        "month": "2025-11",
+        "profit_cents": "743726",
+        "revenue_cents": "1800000",
+        "year": 2025
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "173655",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "230000",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "121940",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "450000",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "175000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "195975",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1346570",
+        "first": "2025-12-01",
+        "label": "Dec",
+        "last": "2025-12-31",
+        "margin_tenths": 71,
+        "month": "2025-12",
+        "profit_cents": "103430",
+        "revenue_cents": "1450000",
+        "year": 2025
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "174125",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "245000",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "54000",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "450000",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "210000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1133125",
+        "first": "2026-01-01",
+        "label": "Jan",
+        "last": "2026-01-31",
+        "margin_tenths": 460,
+        "month": "2026-01",
+        "profit_cents": "966875",
+        "revenue_cents": "2100000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "174805",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "298750",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "201419",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "520769",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "185000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1380743",
+        "first": "2026-02-01",
+        "label": "Feb",
+        "last": "2026-02-28",
+        "margin_tenths": 469,
+        "month": "2026-02",
+        "profit_cents": "1219257",
+        "revenue_cents": "2600000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "175245",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "320000",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "73491",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "450000",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "285000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "195975",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1499711",
+        "first": "2026-03-01",
+        "label": "Mar",
+        "last": "2026-03-31",
+        "margin_tenths": 524,
+        "month": "2026-03",
+        "profit_cents": "1650289",
+        "revenue_cents": "3150000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "1221280",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "365000",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "144259",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "450000",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "240000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "2420539",
+        "first": "2026-04-01",
+        "label": "Apr",
+        "last": "2026-04-30",
+        "margin_tenths": 136,
+        "month": "2026-04",
+        "profit_cents": "379461",
+        "revenue_cents": "2800000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "176635",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "484500",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "106698",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "520769",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "300000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1588602",
+        "first": "2026-05-01",
+        "label": "May",
+        "last": "2026-05-31",
+        "margin_tenths": 593,
+        "month": "2026-05",
+        "profit_cents": "2311398",
+        "revenue_cents": "3900000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "177315",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "620000",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "302550",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "450000",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "265000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "835975",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "2650840",
+        "first": "2026-06-01",
+        "label": "Jun",
+        "last": "2026-06-30",
+        "margin_tenths": -128,
+        "month": "2026-06",
+        "profit_cents": "-300840",
+        "revenue_cents": "2350000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "178090",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "736250",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "170934",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "1310113",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "1585938",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "3981325",
+        "first": "2026-07-01",
+        "label": "Jul",
+        "last": "2026-07-31",
+        "margin_tenths": 455,
+        "month": "2026-07",
+        "profit_cents": "3318675",
+        "revenue_cents": "7300000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "178905",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "790000",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "129443",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "520769",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "285000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1904117",
+        "first": "2026-08-01",
+        "label": "Aug",
+        "last": "2026-08-31",
+        "margin_tenths": 700,
+        "month": "2026-08",
+        "profit_cents": "4445883",
+        "revenue_cents": "6350000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "179725",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "857500",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "232993",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "450000",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "195000",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "195975",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "2111193",
+        "first": "2026-09-01",
+        "label": "Sep",
+        "last": "2026-09-30",
+        "margin_tenths": 707,
+        "month": "2026-09",
+        "profit_cents": "5088807",
+        "revenue_cents": "7200000",
+        "year": 2026
+      },
+      {
+        "categories": [
+          {
+            "category": "software",
+            "cents": "181005",
+            "name": "Software"
+          },
+          {
+            "category": "contractors",
+            "cents": "903750",
+            "name": "Contractors"
+          },
+          {
+            "category": "travel",
+            "cents": "189987",
+            "name": "Travel"
+          },
+          {
+            "category": "office",
+            "cents": "450000",
+            "name": "Office"
+          },
+          {
+            "category": "marketing",
+            "cents": "0",
+            "name": "Marketing"
+          },
+          {
+            "category": "other",
+            "cents": "0",
+            "name": "Other"
+          }
+        ],
+        "expenses_cents": "1724742",
+        "first": "2026-10-01",
+        "label": "Oct",
+        "last": "2026-10-31",
+        "margin_tenths": 534,
+        "month": "2026-10",
+        "profit_cents": "1975258",
+        "revenue_cents": "3700000",
+        "year": 2026
+      }
+    ],
+    "period": {
+      "back_on": "2026-07-01",
+      "categories": [
+        {
+          "category": "software",
+          "cents": "181005",
+          "name": "Software"
+        },
+        {
+          "category": "contractors",
+          "cents": "903750",
+          "name": "Contractors"
+        },
+        {
+          "category": "travel",
+          "cents": "189987",
+          "name": "Travel"
+        },
+        {
+          "category": "office",
+          "cents": "450000",
+          "name": "Office"
+        },
+        {
+          "category": "marketing",
+          "cents": "0",
+          "name": "Marketing"
+        },
+        {
+          "category": "other",
+          "cents": "0",
+          "name": "Other"
+        }
+      ],
+      "changes": {
+        "categories": [
+          {
+            "kind": "percent",
+            "value": -66
+          },
+          {
+            "kind": "percent",
+            "value": -62
+          },
+          {
+            "kind": "percent",
+            "value": -64
+          },
+          {
+            "kind": "percent",
+            "value": -80
+          },
+          {
+            "kind": "percent",
+            "value": -100
+          },
+          {
+            "kind": "percent",
+            "value": -100
+          }
+        ],
+        "expenses": {
+          "kind": "percent",
+          "value": -78
+        },
+        "margin": {
+          "kind": "points",
+          "value": -82
+        },
+        "profit": {
+          "kind": "percent",
+          "value": -85
+        },
+        "revenue": {
+          "kind": "percent",
+          "value": -82
+        }
+      },
+      "current": true,
+      "expenses_cents": "1724742",
+      "first": "2026-10-01",
+      "forward_on": null,
+      "kind": "quarter",
+      "label": "Q4 2026",
+      "last": "2026-12-31",
+      "margin_tenths": 534,
+      "profit_cents": "1975258",
+      "revenue_cents": "3700000"
+    },
+    "previous": {
+      "categories": [
+        {
+          "category": "software",
+          "cents": "536720",
+          "name": "Software"
+        },
+        {
+          "category": "contractors",
+          "cents": "2383750",
+          "name": "Contractors"
+        },
+        {
+          "category": "travel",
+          "cents": "533370",
+          "name": "Travel"
+        },
+        {
+          "category": "office",
+          "cents": "2280882",
+          "name": "Office"
+        },
+        {
+          "category": "marketing",
+          "cents": "2065938",
+          "name": "Marketing"
+        },
+        {
+          "category": "other",
+          "cents": "195975",
+          "name": "Other"
+        }
+      ],
+      "expenses_cents": "7996635",
+      "first": "2026-07-01",
+      "kind": "quarter",
+      "label": "Q3 2026",
+      "last": "2026-09-30",
+      "margin_tenths": 616,
+      "profit_cents": "12853365",
+      "revenue_cents": "20850000"
+    },
+    "today": "2026-10-31"
+  },
+  "path": "/api/books/profit-and-loss",
+  "query": {
+    "period": "quarter"
+  },
+  "status": 200
+}

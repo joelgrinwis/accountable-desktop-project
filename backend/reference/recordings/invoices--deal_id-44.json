@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Copperline Electric\nAttn: Carlos Vega\ncarlos.vega@copperline.example",
+      "deal": {
+        "id": 44,
+        "name": "Site survey"
+      },
+      "due_date": "2026-05-23",
+      "id": 8,
+      "issue_date": "2026-04-23",
+      "issue_order": 8,
+      "number": "INV-0008",
+      "organization": {
+        "id": 21,
+        "name": "Copperline Electric"
+      },
+      "owed_cents": 1415375,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 1415375
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 44
+  },
+  "status": 200
+}

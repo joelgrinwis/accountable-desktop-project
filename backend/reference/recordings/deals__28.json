@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-12-01",
+    "created_at": "2026-10-07T16:39:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 33600,
+    "id": 28,
+    "main_contact_id": 21,
+    "main_contact_name": "Carlos Vega",
+    "name": "Network refresh",
+    "organization_id": 21,
+    "organization_name": "Copperline Electric",
+    "position": -7,
+    "probability": 40,
+    "stage": "proposal",
+    "updated_at": "2026-10-23T10:13:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 84000
+  },
+  "path": "/api/deals/28",
+  "query": {},
+  "status": 200
+}

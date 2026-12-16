@@ -1,0 +1,41 @@
+{
+  "body": [
+    {
+      "amount_cents": 285000,
+      "bill_date": "2026-03-05",
+      "bill_number": "SS-0141",
+      "category": "marketing",
+      "due_date": "2026-04-04",
+      "id": 30,
+      "notes": "Brochure design",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "paid_on": "2026-03-29",
+      "tax_cents": 0,
+      "total_cents": 285000
+    },
+    {
+      "amount_cents": 285000,
+      "bill_date": "2026-08-17",
+      "bill_number": "SS-0142",
+      "category": "marketing",
+      "due_date": "2026-09-16",
+      "id": 70,
+      "notes": "Brochure design, second edition",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 285000
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 9
+  },
+  "status": 200
+}

@@ -1,0 +1,25 @@
+{
+  "body": {
+    "contacts": {
+      "count": 0,
+      "results": []
+    },
+    "deals": {
+      "count": 0,
+      "results": []
+    },
+    "organizations": {
+      "count": 0,
+      "results": []
+    },
+    "products": {
+      "count": 0,
+      "results": []
+    }
+  },
+  "path": "/api/search",
+  "query": {
+    "q": "zzz-nothing"
+  },
+  "status": 200
+}

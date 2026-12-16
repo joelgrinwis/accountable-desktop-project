@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-10-09",
+    "created_at": "2026-10-10T11:22:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 9600,
+    "id": 27,
+    "main_contact_id": 1,
+    "main_contact_name": "Sam Carter",
+    "name": "Renewal and upgrade",
+    "organization_id": 1,
+    "organization_name": "Harbor & Pine",
+    "position": -6,
+    "probability": 40,
+    "stage": "proposal",
+    "updated_at": "2026-10-24T13:56:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 24000
+  },
+  "path": "/api/deals/27",
+  "query": {},
+  "status": 200
+}

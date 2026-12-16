@@ -1,0 +1,69 @@
+{
+  "body": [
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 51,
+        "name": "Service contract"
+      },
+      "due_date": "2026-08-17",
+      "id": 16,
+      "issue_date": "2026-07-18",
+      "issue_order": 16,
+      "number": "INV-0016",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 1088750,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 1088750
+    },
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 42,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-04-22",
+      "id": 6,
+      "issue_date": "2026-03-23",
+      "issue_order": 6,
+      "number": "INV-0006",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1306500
+    },
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 37,
+        "name": "Onboarding package"
+      },
+      "due_date": "2025-12-28",
+      "id": 1,
+      "issue_date": "2025-11-28",
+      "issue_order": 1,
+      "number": "INV-0001",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1959750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "organization_id": 1
+  },
+  "status": 200
+}

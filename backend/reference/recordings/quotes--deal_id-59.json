@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 59,
+      "deal_name": "Team training",
+      "deal_stage": "won",
+      "id": 6,
+      "number": "QT-0006",
+      "organization_id": 6,
+      "organization_name": "Kestrel Freight",
+      "quote_date": "2026-08-27",
+      "status": "accepted",
+      "subtotal_cents": 900000,
+      "tax_cents": 79875,
+      "total_cents": 979875,
+      "valid_until": "2026-09-26"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 59
+  },
+  "status": 200
+}

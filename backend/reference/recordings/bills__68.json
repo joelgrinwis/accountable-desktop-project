@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 89500,
+    "bill_date": "2026-08-09",
+    "bill_number": "WT77129",
+    "category": "travel",
+    "created_at": "2026-08-10T16:59:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-09-08",
+    "id": 68,
+    "notes": "Flights, Brightwater Solar",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": "2026-09-04",
+    "tax_cents": 7943,
+    "total_cents": 97443,
+    "updated_at": "2026-09-04T13:16:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/68",
+  "query": {},
+  "status": 200
+}

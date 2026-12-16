@@ -1,0 +1,95 @@
+{
+  "body": {
+    "bill_to": "Greyfriars Property\nAttn: Daniel Osei\ndaniel.osei@greyfriars.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-10T17:59:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 64,
+      "name": "Integration"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-11-09",
+    "id": 29,
+    "issue_date": "2026-10-10",
+    "issue_order": 29,
+    "issued_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "lines": [
+      {
+        "amount_cents": 528000,
+        "description": "One named user, with every module and updates.",
+        "id": 87,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 11,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 172000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 88,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 172000
+      }
+    ],
+    "number": "INV-0029",
+    "organization": {
+      "id": 13,
+      "name": "Greyfriars Property"
+    },
+    "owed_cents": 495382,
+    "paid_cents": 266743,
+    "payments": [
+      {
+        "amount_cents": 266743,
+        "created_at": "2026-10-16T13:56:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "id": 32,
+        "method": "card",
+        "paid_on": "2026-10-16",
+        "reference": null
+      }
+    ],
+    "quote": {
+      "id": 11,
+      "number": "QT-0011",
+      "tax_label": "Sales tax",
+      "tax_rate": "8.875"
+    },
+    "quote_id": 11,
+    "shows_as": "part_paid",
+    "status": "issued",
+    "subtotal_cents": 700000,
+    "tax_cents": 62125,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 762125,
+    "updated_at": "2026-10-10T18:59:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/29",
+  "query": {},
+  "status": 200
+}

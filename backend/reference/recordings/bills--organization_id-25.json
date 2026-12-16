@@ -1,0 +1,265 @@
+{
+  "body": [
+    {
+      "amount_cents": 450000,
+      "bill_date": "2025-11-01",
+      "bill_number": "KP-2601",
+      "category": "office",
+      "due_date": "2025-12-01",
+      "id": 1,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2025-11-29",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2025-11-15",
+      "bill_number": "KP-2602",
+      "category": "office",
+      "due_date": "2025-12-15",
+      "id": 4,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2025-12-10",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2025-12-01",
+      "bill_number": "KP-2603",
+      "category": "office",
+      "due_date": "2025-12-31",
+      "id": 7,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2025-12-28",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-01-01",
+      "bill_number": "KP-2604",
+      "category": "office",
+      "due_date": "2026-01-31",
+      "id": 14,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-01-26",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-02-01",
+      "bill_number": "KP-2605",
+      "category": "office",
+      "due_date": "2026-03-03",
+      "id": 20,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-02-25",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2026-02-15",
+      "bill_number": "KP-2606",
+      "category": "office",
+      "due_date": "2026-03-17",
+      "id": 23,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-03-13",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-03-01",
+      "bill_number": "KP-2607",
+      "category": "office",
+      "due_date": "2026-03-31",
+      "id": 27,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-03-28",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-04-01",
+      "bill_number": "KP-2608",
+      "category": "office",
+      "due_date": "2026-05-01",
+      "id": 34,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-04-26",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-05-01",
+      "bill_number": "KP-2609",
+      "category": "office",
+      "due_date": "2026-05-31",
+      "id": 41,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-05-29",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2026-05-15",
+      "bill_number": "KP-2610",
+      "category": "office",
+      "due_date": "2026-06-14",
+      "id": 45,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-06-08",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-06-01",
+      "bill_number": "KP-2611",
+      "category": "office",
+      "due_date": "2026-07-01",
+      "id": 48,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-06-27",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-07-01",
+      "bill_number": "KP-2612",
+      "category": "office",
+      "due_date": "2026-07-31",
+      "id": 57,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-07-28",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-08-01",
+      "bill_number": "KP-2613",
+      "category": "office",
+      "due_date": "2026-08-31",
+      "id": 65,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-08-25",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 65000,
+      "bill_date": "2026-08-15",
+      "bill_number": "KP-2614",
+      "category": "office",
+      "due_date": "2026-09-14",
+      "id": 69,
+      "notes": "Quarterly deep clean",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-09-09",
+      "tax_cents": 5769,
+      "total_cents": 70769
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-09-01",
+      "bill_number": "KP-2615",
+      "category": "office",
+      "due_date": "2026-10-01",
+      "id": 73,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": "2026-09-27",
+      "tax_cents": 0,
+      "total_cents": 450000
+    },
+    {
+      "amount_cents": 450000,
+      "bill_date": "2026-10-01",
+      "bill_number": "KP-2616",
+      "category": "office",
+      "due_date": "2026-10-31",
+      "id": 80,
+      "notes": "Office rent, Suite 210",
+      "organization": {
+        "id": 25,
+        "name": "Kingsgate Properties"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 450000
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 25
+  },
+  "status": 200
+}

@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 36,
+          "kind": "contact",
+          "name": "Hugo Chen"
+        },
+        "at": "2026-06-27T16:55:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 276,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/36/timeline",
+  "query": {},
+  "status": 200
+}

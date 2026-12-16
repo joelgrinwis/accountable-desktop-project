@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 43,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-03-28T15:02:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 77,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 43,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-03-20T10:45:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 76,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 43,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-03-17T09:16:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 129,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 43,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-03-12T13:28:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 75,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 43,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-03-06T12:59:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 128,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 43,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-03-04T16:11:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 74,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 43,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-02-24T15:42:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": "2026-02-27",
+        "follow_up_done": true,
+        "id": 127,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/43/timeline",
+  "query": {},
+  "status": 200
+}

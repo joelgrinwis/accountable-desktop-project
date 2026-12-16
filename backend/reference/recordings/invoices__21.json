@@ -1,0 +1,104 @@
+{
+  "body": {
+    "bill_to": "Juniper Health\nAttn: Hannah Okafor\nhannah.okafor@juniperhealth.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-08-23T17:43:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 56,
+      "name": "Onboarding package"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-09-22",
+    "id": 21,
+    "issue_date": "2026-08-23",
+    "issue_order": 21,
+    "issued_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "lines": [
+      {
+        "amount_cents": 816000,
+        "description": "One named user, with every module and updates.",
+        "id": 63,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 17,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 780000,
+        "description": "Phone support around the clock, with a four-hour response.\nA named account manager and a yearly review.",
+        "id": 64,
+        "name": "Premium support plan",
+        "product_id": 5,
+        "quantity": 1,
+        "unit_price_cents": 780000
+      },
+      {
+        "amount_cents": 154000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 65,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 154000
+      }
+    ],
+    "number": "INV-0021",
+    "organization": {
+      "id": 14,
+      "name": "Juniper Health"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1905313,
+    "payments": [
+      {
+        "amount_cents": 1905313,
+        "created_at": "2026-09-11T13:40:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "id": 24,
+        "method": "check",
+        "paid_on": "2026-09-11",
+        "reference": "Check 1360"
+      }
+    ],
+    "quote": {
+      "id": 3,
+      "number": "QT-0003",
+      "tax_label": "Sales tax",
+      "tax_rate": "8.875"
+    },
+    "quote_id": 3,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1750000,
+    "tax_cents": 155313,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1905313,
+    "updated_at": "2026-08-23T18:43:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/21",
+  "query": {},
+  "status": 200
+}

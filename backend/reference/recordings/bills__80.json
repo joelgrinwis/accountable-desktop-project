@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 450000,
+    "bill_date": "2026-10-01",
+    "bill_number": "KP-2616",
+    "category": "office",
+    "created_at": "2026-10-02T12:23:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-10-31",
+    "id": 80,
+    "notes": "Office rent, Suite 210",
+    "organization": {
+      "id": 25,
+      "name": "Kingsgate Properties"
+    },
+    "paid_on": null,
+    "tax_cents": 0,
+    "total_cents": 450000,
+    "updated_at": "2026-10-15T12:23:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/80",
+  "query": {},
+  "status": 200
+}

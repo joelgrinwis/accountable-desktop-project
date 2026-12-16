@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 65,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-11-14",
+      "id": 30,
+      "issue_date": "2026-10-15",
+      "issue_order": 30,
+      "number": "INV-0030",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 1197625,
+      "quote_id": 12,
+      "shows_as": "issued",
+      "total_cents": 1197625
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "quote_id": 12
+  },
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-03-23",
+    "created_at": "2026-02-23T14:37:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 12000,
+    "id": 42,
+    "main_contact_id": 1,
+    "main_contact_name": "Sam Carter",
+    "name": "Upgrade",
+    "organization_id": 1,
+    "organization_name": "Harbor & Pine",
+    "position": -5,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-03-23T10:45:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 12000
+  },
+  "path": "/api/deals/42",
+  "query": {},
+  "status": 200
+}

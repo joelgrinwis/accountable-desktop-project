@@ -1,0 +1,304 @@
+{
+  "body": {
+    "coming_in": {
+      "items": [
+        {
+          "cents": "1415375",
+          "days_paid_late": 0,
+          "due_on": "2026-05-23",
+          "expected_on": "2026-11-01",
+          "id": 8,
+          "name": "INV-0008",
+          "organization": "Copperline Electric"
+        },
+        {
+          "cents": "1959750",
+          "days_paid_late": 1,
+          "due_on": "2026-06-27",
+          "expected_on": "2026-11-01",
+          "id": 11,
+          "name": "INV-0011",
+          "organization": "Bluebird Bakery"
+        },
+        {
+          "cents": "1088750",
+          "days_paid_late": 0,
+          "due_on": "2026-08-17",
+          "expected_on": "2026-11-01",
+          "id": 16,
+          "name": "INV-0016",
+          "organization": "Harbor & Pine"
+        },
+        {
+          "cents": "871000",
+          "days_paid_late": 0,
+          "due_on": "2026-08-22",
+          "expected_on": "2026-11-01",
+          "id": 17,
+          "name": "INV-0017",
+          "organization": "Ironwood Joinery"
+        },
+        {
+          "cents": "762125",
+          "days_paid_late": 0,
+          "due_on": "2026-09-12",
+          "expected_on": "2026-11-01",
+          "id": 19,
+          "name": "INV-0019",
+          "organization": "Tallgrass Foods"
+        },
+        {
+          "cents": "718575",
+          "days_paid_late": 0,
+          "due_on": "2026-09-17",
+          "expected_on": "2026-11-01",
+          "id": 20,
+          "name": "INV-0020",
+          "organization": "Copperline Electric"
+        },
+        {
+          "cents": "457275",
+          "days_paid_late": 0,
+          "due_on": "2026-10-08",
+          "expected_on": "2026-11-01",
+          "id": 23,
+          "name": "INV-0023",
+          "organization": "Saltmarsh Studio"
+        },
+        {
+          "cents": "1959750",
+          "days_paid_late": 1,
+          "due_on": "2026-10-23",
+          "expected_on": "2026-11-01",
+          "id": 26,
+          "name": "INV-0026",
+          "organization": "Bluebird Bakery"
+        },
+        {
+          "cents": "381063",
+          "days_paid_late": 0,
+          "due_on": "2026-11-04",
+          "expected_on": "2026-11-04",
+          "id": 28,
+          "name": "INV-0028",
+          "organization": "Ironwood Joinery"
+        },
+        {
+          "cents": "495382",
+          "days_paid_late": 0,
+          "due_on": "2026-11-09",
+          "expected_on": "2026-11-09",
+          "id": 29,
+          "name": "INV-0029",
+          "organization": "Greyfriars Property"
+        },
+        {
+          "cents": "1197625",
+          "days_paid_late": 1,
+          "due_on": "2026-11-14",
+          "expected_on": "2026-11-15",
+          "id": 30,
+          "name": "INV-0030",
+          "organization": "Brightwater Solar"
+        },
+        {
+          "cents": "1524250",
+          "days_paid_late": 0,
+          "due_on": "2026-11-19",
+          "expected_on": "2026-11-19",
+          "id": 31,
+          "name": "INV-0031",
+          "organization": "Foxglove Interiors"
+        }
+      ],
+      "total_cents": "12830920"
+    },
+    "going_out": {
+      "items": [
+        {
+          "cents": "1045200",
+          "days_paid_late": null,
+          "due_on": "2026-05-02",
+          "expected_on": "2026-11-01",
+          "id": 36,
+          "name": "NS-10476",
+          "organization": "Northwind Software"
+        },
+        {
+          "cents": "261300",
+          "days_paid_late": null,
+          "due_on": "2026-07-23",
+          "expected_on": "2026-11-01",
+          "id": 55,
+          "name": "WT77127",
+          "organization": "Wayfarer Travel"
+        },
+        {
+          "cents": "1360938",
+          "days_paid_late": null,
+          "due_on": "2026-08-12",
+          "expected_on": "2026-11-01",
+          "id": 61,
+          "name": "SB-1297",
+          "organization": "Signalbox Marketing"
+        },
+        {
+          "cents": "170934",
+          "days_paid_late": null,
+          "due_on": "2026-08-18",
+          "expected_on": "2026-11-01",
+          "id": 62,
+          "name": "WT77128",
+          "organization": "Wayfarer Travel"
+        },
+        {
+          "cents": "285000",
+          "days_paid_late": null,
+          "due_on": "2026-09-16",
+          "expected_on": "2026-11-01",
+          "id": 70,
+          "name": "SS-0142",
+          "organization": "Saltmarsh Studio"
+        },
+        {
+          "cents": "32000",
+          "days_paid_late": null,
+          "due_on": "2026-09-30",
+          "expected_on": "2026-11-01",
+          "id": 72,
+          "name": "WT77130",
+          "organization": "Wayfarer Travel"
+        },
+        {
+          "cents": "232993",
+          "days_paid_late": null,
+          "due_on": "2026-10-19",
+          "expected_on": "2026-11-01",
+          "id": 77,
+          "name": "WT77131",
+          "organization": "Wayfarer Travel"
+        },
+        {
+          "cents": "195000",
+          "days_paid_late": null,
+          "due_on": "2026-10-25",
+          "expected_on": "2026-11-01",
+          "id": 78,
+          "name": "SB-1299",
+          "organization": "Signalbox Marketing"
+        },
+        {
+          "cents": "450000",
+          "days_paid_late": null,
+          "due_on": "2026-10-31",
+          "expected_on": "2026-11-01",
+          "id": 80,
+          "name": "KP-2616",
+          "organization": "Kingsgate Properties"
+        },
+        {
+          "cents": "46000",
+          "days_paid_late": null,
+          "due_on": "2026-10-31",
+          "expected_on": "2026-11-01",
+          "id": 81,
+          "name": "CLH-004421",
+          "organization": "Cloudline Hosting"
+        },
+        {
+          "cents": "135005",
+          "days_paid_late": null,
+          "due_on": "2026-11-02",
+          "expected_on": "2026-11-02",
+          "id": 82,
+          "name": "NS-10483",
+          "organization": "Northwind Software"
+        },
+        {
+          "cents": "137727",
+          "days_paid_late": null,
+          "due_on": "2026-11-12",
+          "expected_on": "2026-11-12",
+          "id": 83,
+          "name": "WT77132",
+          "organization": "Wayfarer Travel"
+        },
+        {
+          "cents": "52260",
+          "days_paid_late": null,
+          "due_on": "2026-11-25",
+          "expected_on": "2026-11-25",
+          "id": 84,
+          "name": "WT77133",
+          "organization": "Wayfarer Travel"
+        },
+        {
+          "cents": "903750",
+          "days_paid_late": null,
+          "due_on": "2026-11-27",
+          "expected_on": "2026-11-27",
+          "id": 85,
+          "name": "FD-0329",
+          "organization": "Fieldstone Development"
+        }
+      ],
+      "total_cents": "5308107"
+    },
+    "likely_deals": {
+      "items": [
+        {
+          "cents": "960000",
+          "days_paid_late": null,
+          "due_on": "2026-10-09",
+          "expected_on": "2026-11-08",
+          "id": 27,
+          "name": "Renewal and upgrade",
+          "organization": "Harbor & Pine"
+        },
+        {
+          "cents": "720000",
+          "days_paid_late": null,
+          "due_on": "2026-10-12",
+          "expected_on": "2026-11-11",
+          "id": 19,
+          "name": "Portfolio reporting",
+          "organization": "Greyfriars Property"
+        },
+        {
+          "cents": "3360000",
+          "days_paid_late": null,
+          "due_on": "2026-10-16",
+          "expected_on": "2026-11-15",
+          "id": 35,
+          "name": "Payroll integration",
+          "organization": "Oakhaven Care"
+        },
+        {
+          "cents": "1840000",
+          "days_paid_late": null,
+          "due_on": "2026-10-22",
+          "expected_on": "2026-11-21",
+          "id": 24,
+          "name": "Press line monitoring",
+          "organization": "Redwood Print"
+        },
+        {
+          "cents": "1260000",
+          "days_paid_late": null,
+          "due_on": "2026-10-28",
+          "expected_on": "2026-11-27",
+          "id": 32,
+          "name": "Data migration",
+          "organization": "Stonebridge Accounting"
+        }
+      ],
+      "total_cents": "8140000"
+    },
+    "month": "2026-11"
+  },
+  "path": "/api/cash-flow/expected",
+  "query": {
+    "month": "2026-11"
+  },
+  "status": 200
+}

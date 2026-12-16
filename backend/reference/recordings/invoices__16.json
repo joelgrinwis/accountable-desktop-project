@@ -1,0 +1,95 @@
+{
+  "body": {
+    "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-07-18T16:18:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "days_late": 75,
+    "deal": {
+      "id": 51,
+      "name": "Service contract"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-08-17",
+    "id": 16,
+    "issue_date": "2026-07-18",
+    "issue_order": 16,
+    "issued_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "lines": [
+      {
+        "amount_cents": 192000,
+        "description": "One named user, with every module and updates.",
+        "id": 48,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 4,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 170000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 49,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 2,
+        "unit_price_cents": 85000
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 50,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 398000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 51,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 398000
+      }
+    ],
+    "number": "INV-0016",
+    "organization": {
+      "id": 1,
+      "name": "Harbor & Pine"
+    },
+    "owed_cents": 1088750,
+    "paid_cents": 0,
+    "payments": [],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "overdue",
+    "status": "issued",
+    "subtotal_cents": 1000000,
+    "tax_cents": 88750,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1088750,
+    "updated_at": "2026-07-18T17:18:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/16",
+  "query": {},
+  "status": 200
+}

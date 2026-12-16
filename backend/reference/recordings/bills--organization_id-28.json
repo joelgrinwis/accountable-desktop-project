@@ -1,0 +1,201 @@
+{
+  "body": [
+    {
+      "amount_cents": 212500,
+      "bill_date": "2025-11-28",
+      "bill_number": "FD-0318",
+      "category": "contractors",
+      "due_date": "2025-12-28",
+      "id": 6,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2025-12-26",
+      "tax_cents": 0,
+      "total_cents": 212500
+    },
+    {
+      "amount_cents": 230000,
+      "bill_date": "2025-12-28",
+      "bill_number": "FD-0319",
+      "category": "contractors",
+      "due_date": "2026-01-27",
+      "id": 13,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-01-23",
+      "tax_cents": 0,
+      "total_cents": 230000
+    },
+    {
+      "amount_cents": 245000,
+      "bill_date": "2026-01-28",
+      "bill_number": "FD-0320",
+      "category": "contractors",
+      "due_date": "2026-02-27",
+      "id": 19,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-02-22",
+      "tax_cents": 0,
+      "total_cents": 245000
+    },
+    {
+      "amount_cents": 298750,
+      "bill_date": "2026-02-28",
+      "bill_number": "FD-0321",
+      "category": "contractors",
+      "due_date": "2026-03-30",
+      "id": 26,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-03-28",
+      "tax_cents": 0,
+      "total_cents": 298750
+    },
+    {
+      "amount_cents": 320000,
+      "bill_date": "2026-03-28",
+      "bill_number": "FD-0322",
+      "category": "contractors",
+      "due_date": "2026-04-27",
+      "id": 33,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-04-23",
+      "tax_cents": 0,
+      "total_cents": 320000
+    },
+    {
+      "amount_cents": 365000,
+      "bill_date": "2026-04-28",
+      "bill_number": "FD-0323",
+      "category": "contractors",
+      "due_date": "2026-05-28",
+      "id": 40,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-05-22",
+      "tax_cents": 0,
+      "total_cents": 365000
+    },
+    {
+      "amount_cents": 484500,
+      "bill_date": "2026-05-28",
+      "bill_number": "FD-0324",
+      "category": "contractors",
+      "due_date": "2026-06-27",
+      "id": 47,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-06-24",
+      "tax_cents": 0,
+      "total_cents": 484500
+    },
+    {
+      "amount_cents": 620000,
+      "bill_date": "2026-06-28",
+      "bill_number": "FD-0325",
+      "category": "contractors",
+      "due_date": "2026-07-28",
+      "id": 56,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-07-26",
+      "tax_cents": 0,
+      "total_cents": 620000
+    },
+    {
+      "amount_cents": 736250,
+      "bill_date": "2026-07-28",
+      "bill_number": "FD-0326",
+      "category": "contractors",
+      "due_date": "2026-08-27",
+      "id": 64,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-08-22",
+      "tax_cents": 0,
+      "total_cents": 736250
+    },
+    {
+      "amount_cents": 790000,
+      "bill_date": "2026-08-28",
+      "bill_number": "FD-0327",
+      "category": "contractors",
+      "due_date": "2026-09-27",
+      "id": 71,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-09-25",
+      "tax_cents": 0,
+      "total_cents": 790000
+    },
+    {
+      "amount_cents": 857500,
+      "bill_date": "2026-09-28",
+      "bill_number": "FD-0328",
+      "category": "contractors",
+      "due_date": "2026-10-28",
+      "id": 79,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": "2026-10-23",
+      "tax_cents": 0,
+      "total_cents": 857500
+    },
+    {
+      "amount_cents": 903750,
+      "bill_date": "2026-10-28",
+      "bill_number": "FD-0329",
+      "category": "contractors",
+      "due_date": "2026-11-27",
+      "id": 85,
+      "notes": "Development work, billed by the hour",
+      "organization": {
+        "id": 28,
+        "name": "Fieldstone Development"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 903750
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 28
+  },
+  "status": 200
+}

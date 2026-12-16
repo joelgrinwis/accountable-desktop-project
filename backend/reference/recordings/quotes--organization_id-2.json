@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 23,
+      "deal_name": "Front desk kiosks",
+      "deal_stage": "proposal",
+      "id": 38,
+      "number": "QT-0038",
+      "organization_id": 2,
+      "organization_name": "Lantern Hotels",
+      "quote_date": "2026-10-30",
+      "status": "draft",
+      "subtotal_cents": 1586000,
+      "tax_cents": 140758,
+      "total_cents": 1726758,
+      "valid_until": "2026-11-29"
+    },
+    {
+      "deal_id": 23,
+      "deal_name": "Front desk kiosks",
+      "deal_stage": "proposal",
+      "id": 37,
+      "number": "QT-0037",
+      "organization_id": 2,
+      "organization_name": "Lantern Hotels",
+      "quote_date": "2026-10-29",
+      "status": "sent",
+      "subtotal_cents": 1570000,
+      "tax_cents": 139338,
+      "total_cents": 1709338,
+      "valid_until": "2026-11-28"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 2
+  },
+  "status": 200
+}

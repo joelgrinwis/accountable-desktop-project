@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 67,
+        "name": "Renewal"
+      },
+      "due_date": null,
+      "id": 32,
+      "issue_date": null,
+      "issue_order": null,
+      "number": null,
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 0,
+      "quote_id": 14,
+      "shows_as": "draft",
+      "total_cents": 2068625
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 67
+  },
+  "status": 200
+}

@@ -1,0 +1,22 @@
+{
+  "body": {
+    "active": true,
+    "created_at": "2026-05-04T15:42:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "description": "Up to 12 people, over video, in two half days.",
+    "id": 7,
+    "name": "Training day, remote",
+    "unit_price_cents": 85000,
+    "updated_at": "2026-05-04T15:42:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/products/7",
+  "query": {},
+  "status": 200
+}

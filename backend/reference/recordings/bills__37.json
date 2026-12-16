@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 124000,
+    "bill_date": "2026-04-03",
+    "bill_number": "NS-10477",
+    "category": "software",
+    "created_at": "2026-04-04T13:12:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "due_date": "2026-05-03",
+    "id": 37,
+    "notes": "Subscription, 25 seats",
+    "organization": {
+      "id": 27,
+      "name": "Northwind Software"
+    },
+    "paid_on": "2026-04-30",
+    "tax_cents": 11005,
+    "total_cents": 135005,
+    "updated_at": "2026-04-30T10:29:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    }
+  },
+  "path": "/api/bills/37",
+  "query": {},
+  "status": 200
+}

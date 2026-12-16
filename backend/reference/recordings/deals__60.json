@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-09-18",
+    "created_at": "2026-08-09T16:43:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 13000,
+    "id": 60,
+    "main_contact_id": 23,
+    "main_contact_name": "Yuki Tanaka",
+    "name": "Reporting add-on",
+    "organization_id": 23,
+    "organization_name": "Alder & Finch Legal",
+    "position": -23,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-09-18T12:51:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 13000
+  },
+  "path": "/api/deals/60",
+  "query": {},
+  "status": 200
+}

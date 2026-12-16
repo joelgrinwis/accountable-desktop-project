@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 21,
+      "deal_name": "Delivery routing",
+      "deal_stage": "proposal",
+      "id": 40,
+      "number": "QT-0040",
+      "organization_id": 12,
+      "organization_name": "Tallgrass Foods",
+      "quote_date": "2026-10-31",
+      "status": "sent",
+      "subtotal_cents": 1029200,
+      "tax_cents": 91342,
+      "total_cents": 1120542,
+      "valid_until": "2026-11-30"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 21
+  },
+  "status": 200
+}

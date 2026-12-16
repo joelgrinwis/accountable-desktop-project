@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 58,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-08T10:17:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 137,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 58,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-08-31T13:00:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 136,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 58,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-08-28T10:01:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 174,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 58,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-08-23T16:43:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 135,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 58,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-08-17T13:44:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 173,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 58,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-08-15T11:26:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 134,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 58,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-08-07T16:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": "2026-08-10",
+        "follow_up_done": true,
+        "id": 172,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/58/timeline",
+  "query": {},
+  "status": 200
+}

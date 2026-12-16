@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 37,
+          "kind": "contact",
+          "name": "Iris Jensen"
+        },
+        "at": "2026-06-20T13:12:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 277,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/37/timeline",
+  "query": {},
+  "status": 200
+}

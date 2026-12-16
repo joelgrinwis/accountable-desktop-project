@@ -1,0 +1,30 @@
+{
+  "body": {
+    "accent_color": "#0E6B6B",
+    "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+    "company_name": "Plainsong Systems",
+    "email": "accounts@plainsong.example",
+    "invoice_design": "banner",
+    "invoice_prefix": "INV-",
+    "logo": {
+      "height": 200,
+      "media_type": "image/png",
+      "width": 600
+    },
+    "opening_balance_cents": 4000000,
+    "opening_balance_on": "2025-11-01",
+    "payment_terms_days": 30,
+    "phone": "(718) 555-0142",
+    "quote_prefix": "QT-",
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "updated_at": "2026-10-31T15:00:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    }
+  },
+  "path": "/api/settings",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 960000,
+    "bill_date": "2026-04-02",
+    "bill_number": "NS-10476",
+    "category": "software",
+    "created_at": "2026-04-03T16:55:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-05-02",
+    "id": 36,
+    "notes": "Yearly license renewal",
+    "organization": {
+      "id": 27,
+      "name": "Northwind Software"
+    },
+    "paid_on": null,
+    "tax_cents": 85200,
+    "total_cents": 1045200,
+    "updated_at": "2026-04-03T16:55:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/bills/36",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-04-23",
+    "created_at": "2026-03-18T16:11:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 13000,
+    "id": 44,
+    "main_contact_id": 21,
+    "main_contact_name": "Carlos Vega",
+    "name": "Site survey",
+    "organization_id": 21,
+    "organization_name": "Copperline Electric",
+    "position": -7,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-04-23T12:19:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 13000
+  },
+  "path": "/api/deals/44",
+  "query": {},
+  "status": 200
+}

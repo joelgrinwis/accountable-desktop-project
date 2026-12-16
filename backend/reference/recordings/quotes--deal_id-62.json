@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 62,
+      "deal_name": "Data clean-up",
+      "deal_stage": "won",
+      "id": 9,
+      "number": "QT-0009",
+      "organization_id": 12,
+      "organization_name": "Tallgrass Foods",
+      "quote_date": "2026-09-15",
+      "status": "accepted",
+      "subtotal_cents": 2600000,
+      "tax_cents": 230750,
+      "total_cents": 2830750,
+      "valid_until": "2026-10-15"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 62
+  },
+  "status": 200
+}

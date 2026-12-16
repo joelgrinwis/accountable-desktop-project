@@ -1,0 +1,244 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 36,
+          "kind": "deal",
+          "name": "Security review"
+        },
+        "at": "2026-10-28T15:18:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Call about the security review",
+        "follow_up_date": "2026-11-05",
+        "follow_up_done": false,
+        "id": 295,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 16,
+          "kind": "deal",
+          "name": "Claims workflow"
+        },
+        "at": "2026-10-26T09:32:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 5,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 16,
+          "kind": "deal",
+          "name": "Claims workflow"
+        },
+        "at": "2026-10-24T12:19:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Renewal date is in their contract",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 48,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 36,
+          "kind": "deal",
+          "name": "Security review"
+        },
+        "at": "2026-10-23T15:46:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 49,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 16,
+          "kind": "deal",
+          "name": "Claims workflow"
+        },
+        "at": "2026-10-22T15:02:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Confirmed the meeting time",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 47,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 16,
+          "kind": "deal",
+          "name": "Claims workflow"
+        },
+        "at": "2026-10-20T10:45:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Went over the scope on a call",
+        "follow_up_date": "2026-10-23",
+        "follow_up_done": true,
+        "id": 46,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 36,
+          "kind": "deal",
+          "name": "Security review"
+        },
+        "at": "2026-10-17T16:19:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 108,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 36,
+          "kind": "deal",
+          "name": "Security review"
+        },
+        "at": "2026-10-17T10:29:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 48,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 36,
+          "kind": "deal",
+          "name": "Security review"
+        },
+        "at": "2026-10-11T13:12:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 47,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 36,
+          "kind": "deal",
+          "name": "Security review"
+        },
+        "at": "2026-10-11T11:02:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 107,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 36,
+          "kind": "deal",
+          "name": "Security review"
+        },
+        "at": "2026-10-05T14:45:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 106,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 40,
+          "kind": "contact",
+          "name": "Kofi Farrow"
+        },
+        "at": "2026-05-30T12:03:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 280,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 16,
+          "kind": "contact",
+          "name": "Li Wei"
+        },
+        "at": "2026-05-18T12:15:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 256,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 13
+  },
+  "path": "/api/organizations/16/timeline",
+  "query": {},
+  "status": 200
+}

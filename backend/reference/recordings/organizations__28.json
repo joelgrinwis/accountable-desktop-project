@@ -1,0 +1,24 @@
+{
+  "body": {
+    "contacts": [],
+    "created_at": "2025-10-16T11:34:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deals": [],
+    "id": 28,
+    "industry": "Professional services",
+    "name": "Fieldstone Development",
+    "notes": "Contract developers, billed monthly by the hour.",
+    "updated_at": "2025-10-16T11:34:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "website": "https://www.fieldstone.example"
+  },
+  "path": "/api/organizations/28",
+  "query": {},
+  "status": 200
+}

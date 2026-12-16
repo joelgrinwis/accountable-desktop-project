@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 56,
+      "deal_name": "Onboarding package",
+      "deal_stage": "won",
+      "id": 3,
+      "number": "QT-0003",
+      "organization_id": 14,
+      "organization_name": "Juniper Health",
+      "quote_date": "2026-08-12",
+      "status": "accepted",
+      "subtotal_cents": 1750000,
+      "tax_cents": 155313,
+      "total_cents": 1905313,
+      "valid_until": "2026-09-11"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 56
+  },
+  "status": 200
+}

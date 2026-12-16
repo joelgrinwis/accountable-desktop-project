@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 34,
+          "kind": "deal",
+          "name": "Three-year service contract"
+        },
+        "at": "2026-10-28T16:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Send contract draft",
+        "follow_up_date": "2026-11-02",
+        "follow_up_done": false,
+        "id": 292,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 34,
+          "kind": "deal",
+          "name": "Three-year service contract"
+        },
+        "at": "2026-10-25T13:12:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 43,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 34,
+          "kind": "deal",
+          "name": "Three-year service contract"
+        },
+        "at": "2026-10-16T16:55:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 42,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 34,
+          "kind": "deal",
+          "name": "Three-year service contract"
+        },
+        "at": "2026-10-16T10:37:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 102,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 34,
+          "kind": "deal",
+          "name": "Three-year service contract"
+        },
+        "at": "2026-10-07T13:20:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 101,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 34,
+          "kind": "deal",
+          "name": "Three-year service contract"
+        },
+        "at": "2026-10-07T11:38:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 41,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 34,
+          "kind": "deal",
+          "name": "Three-year service contract"
+        },
+        "at": "2026-09-28T16:03:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": "2026-10-01",
+        "follow_up_done": true,
+        "id": 100,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/34/timeline",
+  "query": {},
+  "status": 200
+}

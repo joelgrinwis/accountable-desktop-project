@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 60,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-09-18T12:51:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 145,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 60,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-09-08T15:34:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 144,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 60,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-09-04T16:43:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 180,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 60,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-08-29T10:17:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 143,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 60,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-08-22T11:26:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 179,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 60,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-08-19T13:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 142,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 60,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-08-09T14:09:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 178,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/60/timeline",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-08-18",
+    "created_at": "2026-07-09T15:18:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 11000,
+    "id": 55,
+    "main_contact_id": 21,
+    "main_contact_name": "Carlos Vega",
+    "name": "Renewal",
+    "organization_id": 21,
+    "organization_name": "Copperline Electric",
+    "position": -18,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-08-18T11:26:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 11000
+  },
+  "path": "/api/deals/55",
+  "query": {},
+  "status": 200
+}

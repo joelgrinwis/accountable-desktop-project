@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 640000,
+    "bill_date": "2026-06-03",
+    "bill_number": "POL-88301",
+    "category": "other",
+    "created_at": "2026-06-04T16:27:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-07-03",
+    "id": 52,
+    "notes": "Yearly business insurance",
+    "organization": {
+      "id": 16,
+      "name": "Marlowe Insurance"
+    },
+    "paid_on": "2026-06-30",
+    "tax_cents": 0,
+    "total_cents": 640000,
+    "updated_at": "2026-06-30T13:44:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/52",
+  "query": {},
+  "status": 200
+}

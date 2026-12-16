@@ -1,0 +1,104 @@
+{
+  "body": {
+    "coming_in": {
+      "items": [],
+      "total_cents": "0"
+    },
+    "going_out": {
+      "items": [],
+      "total_cents": "0"
+    },
+    "likely_deals": {
+      "items": [
+        {
+          "cents": "150000",
+          "days_paid_late": null,
+          "due_on": "2026-12-02",
+          "expected_on": "2027-01-01",
+          "id": 4,
+          "name": "Online ordering",
+          "organization": "Bluebird Bakery"
+        },
+        {
+          "cents": "960000",
+          "days_paid_late": null,
+          "due_on": "2026-12-03",
+          "expected_on": "2027-01-02",
+          "id": 16,
+          "name": "Claims workflow",
+          "organization": "Marlowe Insurance"
+        },
+        {
+          "cents": "140000",
+          "days_paid_late": null,
+          "due_on": "2026-12-04",
+          "expected_on": "2027-01-03",
+          "id": 9,
+          "name": "Site safety audit",
+          "organization": "Cobalt Ridge Roofing"
+        },
+        {
+          "cents": "1440000",
+          "days_paid_late": null,
+          "due_on": "2026-12-09",
+          "expected_on": "2027-01-08",
+          "id": 20,
+          "name": "Warehouse management",
+          "organization": "Tallgrass Foods"
+        },
+        {
+          "cents": "160000",
+          "days_paid_late": null,
+          "due_on": "2026-12-11",
+          "expected_on": "2027-01-10",
+          "id": 8,
+          "name": "Patient portal",
+          "organization": "Northlight Dental"
+        },
+        {
+          "cents": "100000",
+          "days_paid_late": null,
+          "due_on": "2026-12-15",
+          "expected_on": "2027-01-14",
+          "id": 1,
+          "name": "Document archive",
+          "organization": "Stonebridge Accounting"
+        },
+        {
+          "cents": "560000",
+          "days_paid_late": null,
+          "due_on": "2026-12-17",
+          "expected_on": "2027-01-16",
+          "id": 12,
+          "name": "Showroom displays",
+          "organization": "Foxglove Interiors"
+        },
+        {
+          "cents": "180000",
+          "days_paid_late": null,
+          "due_on": "2026-12-18",
+          "expected_on": "2027-01-17",
+          "id": 11,
+          "name": "Annual support plan",
+          "organization": "Harbor & Pine"
+        },
+        {
+          "cents": "120000",
+          "days_paid_late": null,
+          "due_on": "2026-12-22",
+          "expected_on": "2027-01-21",
+          "id": 5,
+          "name": "Booking system",
+          "organization": "Fernhill Veterinary"
+        }
+      ],
+      "total_cents": "3810000"
+    },
+    "month": "2027-01"
+  },
+  "path": "/api/cash-flow/expected",
+  "query": {
+    "month": "2027-01"
+  },
+  "status": 200
+}

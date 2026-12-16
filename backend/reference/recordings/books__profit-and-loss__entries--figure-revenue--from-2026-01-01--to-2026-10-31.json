@@ -1,0 +1,1096 @@
+{
+  "body": {
+    "count": 30,
+    "entries": [
+      {
+        "amount": "1400000",
+        "created_at": "2026-10-20T16:30:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0031 issued",
+        "document": "INV-0031",
+        "entry_date": "2026-10-20",
+        "event": "invoice_issued",
+        "id": 221,
+        "kind": "invoice",
+        "label": "INV-0031",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1524250
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1400000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 124250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/31",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 31
+      },
+      {
+        "amount": "1100000",
+        "created_at": "2026-10-15T15:16:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0030 issued",
+        "document": "INV-0030",
+        "entry_date": "2026-10-15",
+        "event": "invoice_issued",
+        "id": 220,
+        "kind": "invoice",
+        "label": "INV-0030",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1197625
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 97625,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/30",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 30
+      },
+      {
+        "amount": "700000",
+        "created_at": "2026-10-10T18:59:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0029 issued",
+        "document": "INV-0029",
+        "entry_date": "2026-10-10",
+        "event": "invoice_issued",
+        "id": 218,
+        "kind": "invoice",
+        "label": "INV-0029",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 762125
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 700000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 62125,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/29",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 29
+      },
+      {
+        "amount": "500000",
+        "created_at": "2026-10-05T17:39:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0028 issued",
+        "document": "INV-0028",
+        "entry_date": "2026-10-05",
+        "event": "invoice_issued",
+        "id": 216,
+        "kind": "invoice",
+        "label": "INV-0028",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 544375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 500000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 44375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/28",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 28
+      },
+      {
+        "amount": "2600000",
+        "created_at": "2026-09-28T16:25:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0027 issued",
+        "document": "INV-0027",
+        "entry_date": "2026-09-28",
+        "event": "invoice_issued",
+        "id": 214,
+        "kind": "invoice",
+        "label": "INV-0027",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2830750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 230750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/27",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 27
+      },
+      {
+        "amount": "1800000",
+        "created_at": "2026-09-23T15:05:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0026 issued",
+        "document": "INV-0026",
+        "entry_date": "2026-09-23",
+        "event": "invoice_issued",
+        "id": 213,
+        "kind": "invoice",
+        "label": "INV-0026",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1959750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1800000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 159750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/26",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 26
+      },
+      {
+        "amount": "1300000",
+        "created_at": "2026-09-18T14:51:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0025 issued",
+        "document": "INV-0025",
+        "entry_date": "2026-09-18",
+        "event": "invoice_issued",
+        "id": 211,
+        "kind": "invoice",
+        "label": "INV-0025",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1415375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1300000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 115375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/25",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 25
+      },
+      {
+        "amount": "900000",
+        "created_at": "2026-09-13T17:34:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0024 issued",
+        "document": "INV-0024",
+        "entry_date": "2026-09-13",
+        "event": "invoice_issued",
+        "id": 209,
+        "kind": "invoice",
+        "label": "INV-0024",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 979875
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 900000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 79875,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/24",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 24
+      },
+      {
+        "amount": "600000",
+        "created_at": "2026-09-08T16:14:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0023 issued",
+        "document": "INV-0023",
+        "entry_date": "2026-09-08",
+        "event": "invoice_issued",
+        "id": 207,
+        "kind": "invoice",
+        "label": "INV-0023",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 653250
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 53250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/23",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 23
+      },
+      {
+        "amount": "2800000",
+        "created_at": "2026-08-28T15:00:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0022 issued",
+        "document": "INV-0022",
+        "entry_date": "2026-08-28",
+        "event": "invoice_issued",
+        "id": 204,
+        "kind": "invoice",
+        "label": "INV-0022",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 3048500
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2800000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 248500,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/22",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 22
+      },
+      {
+        "amount": "1750000",
+        "created_at": "2026-08-23T18:43:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0021 issued",
+        "document": "INV-0021",
+        "entry_date": "2026-08-23",
+        "event": "invoice_issued",
+        "id": 202,
+        "kind": "invoice",
+        "label": "INV-0021",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1905313
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1750000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 155313,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/21",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 21
+      },
+      {
+        "amount": "1100000",
+        "created_at": "2026-08-18T17:23:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0020 issued",
+        "document": "INV-0020",
+        "entry_date": "2026-08-18",
+        "event": "invoice_issued",
+        "id": 200,
+        "kind": "invoice",
+        "label": "INV-0020",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1197625
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 97625,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/20",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 20
+      },
+      {
+        "amount": "700000",
+        "created_at": "2026-08-13T16:09:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0019 issued",
+        "document": "INV-0019",
+        "entry_date": "2026-08-13",
+        "event": "invoice_issued",
+        "id": 199,
+        "kind": "invoice",
+        "label": "INV-0019",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 762125
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 700000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 62125,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/19",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 19
+      },
+      {
+        "amount": "2600000",
+        "created_at": "2026-07-28T15:49:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0018 issued",
+        "document": "INV-0018",
+        "entry_date": "2026-07-28",
+        "event": "invoice_issued",
+        "id": 196,
+        "kind": "invoice",
+        "label": "INV-0018",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2830750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 230750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/18",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 18
+      },
+      {
+        "amount": "1600000",
+        "created_at": "2026-07-23T14:35:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0017 issued",
+        "document": "INV-0017",
+        "entry_date": "2026-07-23",
+        "event": "invoice_issued",
+        "id": 194,
+        "kind": "invoice",
+        "label": "INV-0017",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1742000
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 142000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/17",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 17
+      },
+      {
+        "amount": "1000000",
+        "created_at": "2026-07-18T17:18:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0016 issued",
+        "document": "INV-0016",
+        "entry_date": "2026-07-18",
+        "event": "invoice_issued",
+        "id": 193,
+        "kind": "invoice",
+        "label": "INV-0016",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1088750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1000000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 88750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/16",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 16
+      },
+      {
+        "amount": "2100000",
+        "created_at": "2026-07-02T16:58:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0015 issued",
+        "document": "INV-0015",
+        "entry_date": "2026-07-02",
+        "event": "invoice_issued",
+        "id": 191,
+        "kind": "invoice",
+        "label": "INV-0015",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2286375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 186375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/15",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 15
+      },
+      {
+        "amount": "2100000",
+        "created_at": "2026-06-28T12:01:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0014 issued",
+        "document": "INV-0014",
+        "entry_date": "2026-06-28",
+        "event": "invoice_issued",
+        "id": 189,
+        "kind": "invoice",
+        "label": "INV-0014",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2286375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 186375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/14",
+        "reversed_by_id": 190,
+        "reverses_id": null,
+        "source_id": 14
+      },
+      {
+        "amount": "-2100000",
+        "created_at": "2026-07-01T10:41:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0014 voided",
+        "document": "INV-0014",
+        "entry_date": "2026-06-28",
+        "event": "invoice_voided",
+        "id": 190,
+        "kind": "invoice",
+        "label": "INV-0014",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 2286375,
+            "debit_cents": 0
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 0,
+            "debit_cents": 2100000
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 0,
+            "debit_cents": 186375
+          }
+        ],
+        "link": "/invoices/14",
+        "reversed_by_id": null,
+        "reverses_id": 189,
+        "source_id": 14
+      },
+      {
+        "amount": "1450000",
+        "created_at": "2026-06-23T15:44:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0013 issued",
+        "document": "INV-0013",
+        "entry_date": "2026-06-23",
+        "event": "invoice_issued",
+        "id": 187,
+        "kind": "invoice",
+        "label": "INV-0013",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1578688
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1450000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 128688,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/13",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 13
+      },
+      {
+        "amount": "900000",
+        "created_at": "2026-06-18T18:27:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0012 issued",
+        "document": "INV-0012",
+        "entry_date": "2026-06-18",
+        "event": "invoice_issued",
+        "id": 184,
+        "kind": "invoice",
+        "label": "INV-0012",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 979875
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 900000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 79875,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/12",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 12
+      },
+      {
+        "amount": "2400000",
+        "created_at": "2026-05-28T13:10:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0011 issued",
+        "document": "INV-0011",
+        "entry_date": "2026-05-28",
+        "event": "invoice_issued",
+        "id": 182,
+        "kind": "invoice",
+        "label": "INV-0011",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2613000
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2400000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 213000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/11",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 11
+      },
+      {
+        "amount": "1500000",
+        "created_at": "2026-05-23T16:53:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0010 issued",
+        "document": "INV-0010",
+        "entry_date": "2026-05-23",
+        "event": "invoice_issued",
+        "id": 180,
+        "kind": "invoice",
+        "label": "INV-0010",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1633125
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1500000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 133125,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/10",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 10
+      },
+      {
+        "amount": "1500000",
+        "created_at": "2026-04-28T11:36:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0009 issued",
+        "document": "INV-0009",
+        "entry_date": "2026-04-28",
+        "event": "invoice_issued",
+        "id": 177,
+        "kind": "invoice",
+        "label": "INV-0009",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1633125
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1500000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 133125,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/9",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 9
+      },
+      {
+        "amount": "1300000",
+        "created_at": "2026-04-23T14:19:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0008 issued",
+        "document": "INV-0008",
+        "entry_date": "2026-04-23",
+        "event": "invoice_issued",
+        "id": 176,
+        "kind": "invoice",
+        "label": "INV-0008",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1415375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1300000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 115375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/8",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 8
+      },
+      {
+        "amount": "1950000",
+        "created_at": "2026-03-28T17:02:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0007 issued",
+        "document": "INV-0007",
+        "entry_date": "2026-03-28",
+        "event": "invoice_issued",
+        "id": 174,
+        "kind": "invoice",
+        "label": "INV-0007",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2123063
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1950000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 173063,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/7",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 7
+      },
+      {
+        "amount": "1200000",
+        "created_at": "2026-03-23T12:45:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0006 issued",
+        "document": "INV-0006",
+        "entry_date": "2026-03-23",
+        "event": "invoice_issued",
+        "id": 171,
+        "kind": "invoice",
+        "label": "INV-0006",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1306500
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1200000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 106500,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/6",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 6
+      },
+      {
+        "amount": "1600000",
+        "created_at": "2026-02-28T15:28:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0005 issued",
+        "document": "INV-0005",
+        "entry_date": "2026-02-28",
+        "event": "invoice_issued",
+        "id": 169,
+        "kind": "invoice",
+        "label": "INV-0005",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1742000
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 142000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/5",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 5
+      },
+      {
+        "amount": "1000000",
+        "created_at": "2026-02-23T18:11:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0004 issued",
+        "document": "INV-0004",
+        "entry_date": "2026-02-23",
+        "event": "invoice_issued",
+        "id": 166,
+        "kind": "invoice",
+        "label": "INV-0004",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1088750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1000000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 88750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/4",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 4
+      },
+      {
+        "amount": "2100000",
+        "created_at": "2026-01-28T13:54:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0003 issued",
+        "document": "INV-0003",
+        "entry_date": "2026-01-28",
+        "event": "invoice_issued",
+        "id": 164,
+        "kind": "invoice",
+        "label": "INV-0003",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2286375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 186375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/3",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 3
+      }
+    ],
+    "figure": "revenue",
+    "total": "41450000"
+  },
+  "path": "/api/books/profit-and-loss/entries",
+  "query": {
+    "figure": "revenue",
+    "from": "2026-01-01",
+    "to": "2026-10-31"
+  },
+  "status": 200
+}

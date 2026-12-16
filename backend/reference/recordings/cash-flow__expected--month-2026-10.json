@@ -1,0 +1,22 @@
+{
+  "body": {
+    "coming_in": {
+      "items": [],
+      "total_cents": "0"
+    },
+    "going_out": {
+      "items": [],
+      "total_cents": "0"
+    },
+    "likely_deals": {
+      "items": [],
+      "total_cents": "0"
+    },
+    "month": "2026-10"
+  },
+  "path": "/api/cash-flow/expected",
+  "query": {
+    "month": "2026-10"
+  },
+  "status": 200
+}

@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 48000,
+    "bill_date": "2026-10-26",
+    "bill_number": "WT77133",
+    "category": "travel",
+    "created_at": "2026-10-27T16:31:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-11-25",
+    "id": 84,
+    "notes": "Train and hotel, visit to Lantern Hotels",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": null,
+    "tax_cents": 4260,
+    "total_cents": 52260,
+    "updated_at": "2026-10-27T16:31:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/bills/84",
+  "query": {},
+  "status": 200
+}

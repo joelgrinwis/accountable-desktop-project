@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-06-11",
+    "created_at": "2026-05-06T14:41:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 0,
+    "id": 74,
+    "main_contact_id": 12,
+    "main_contact_name": "Tomás Reyes",
+    "name": "Integration",
+    "organization_id": 12,
+    "organization_name": "Tallgrass Foods",
+    "position": -5,
+    "probability": 0,
+    "stage": "lost",
+    "updated_at": "2026-06-11T10:49:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "value": 12000
+  },
+  "path": "/api/deals/74",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 41630,
+    "bill_date": "2026-05-01",
+    "bill_number": "CLH-004416",
+    "category": "software",
+    "created_at": "2026-05-02T14:37:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "due_date": "2026-05-31",
+    "id": 42,
+    "notes": null,
+    "organization": {
+      "id": 26,
+      "name": "Cloudline Hosting"
+    },
+    "paid_on": "2026-05-28",
+    "tax_cents": 0,
+    "total_cents": 41630,
+    "updated_at": "2026-05-28T11:54:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/bills/42",
+  "query": {},
+  "status": 200
+}

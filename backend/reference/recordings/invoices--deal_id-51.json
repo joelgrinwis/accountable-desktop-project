@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 51,
+        "name": "Service contract"
+      },
+      "due_date": "2026-08-17",
+      "id": 16,
+      "issue_date": "2026-07-18",
+      "issue_order": 16,
+      "number": "INV-0016",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 1088750,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 1088750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 51
+  },
+  "status": 200
+}

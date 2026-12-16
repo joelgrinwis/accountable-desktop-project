@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-10-30",
+    "created_at": "2026-09-28T16:59:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 28500,
+    "id": 68,
+    "main_contact_id": 6,
+    "main_contact_name": "Jonas Weber",
+    "name": "Onboarding package",
+    "organization_id": 6,
+    "organization_name": "Kestrel Freight",
+    "position": -31,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-10-30T12:07:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 28500
+  },
+  "path": "/api/deals/68",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2027-01-08",
+    "created_at": "2026-10-29T14:17:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 1300,
+    "id": 2,
+    "main_contact_id": 10,
+    "main_contact_name": "Grace Lindqvist",
+    "name": "Staff training program",
+    "organization_id": 10,
+    "organization_name": "Oakhaven Care",
+    "position": -1,
+    "probability": 5,
+    "stage": "new",
+    "updated_at": "2026-10-29T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "value": 26000
+  },
+  "path": "/api/deals/2",
+  "query": {},
+  "status": 200
+}

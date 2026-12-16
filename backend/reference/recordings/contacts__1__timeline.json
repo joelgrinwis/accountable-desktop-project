@@ -1,0 +1,676 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-24T13:56:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 23,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 11,
+          "kind": "deal",
+          "name": "Annual support plan"
+        },
+        "at": "2026-10-22T09:04:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 33,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 11,
+          "kind": "deal",
+          "name": "Annual support plan"
+        },
+        "at": "2026-10-21T12:47:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 32,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 11,
+          "kind": "deal",
+          "name": "Annual support plan"
+        },
+        "at": "2026-10-20T15:30:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 31,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-19T09:40:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 81,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-17T16:39:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 22,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-14T12:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 80,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-10T15:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 79,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-06T13:28:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Send revised quote",
+        "follow_up_date": "2026-10-12",
+        "follow_up_done": false,
+        "id": 285,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 1,
+          "kind": "contact",
+          "name": "Sam Carter"
+        },
+        "at": "2026-08-31T09:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Called about contract terms",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 241,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-28T15:06:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 197,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-22T16:19:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 228,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-22T10:49:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 196,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-18T15:18:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 109,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-16T13:32:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 195,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-16T11:02:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 227,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-12T10:01:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 108,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-10T14:45:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": "2026-07-13",
+        "follow_up_done": true,
+        "id": 226,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-10T09:04:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 153,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-06T13:44:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 107,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-02T12:47:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 152,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-06-30T16:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 106,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-06-24T15:30:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 151,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-03-23T10:45:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 73,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-03-16T13:28:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 72,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-03-13T10:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 126,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-03-09T16:11:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 71,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-03-04T13:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 125,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-03-02T11:54:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 70,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-02-23T16:51:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 124,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-28T09:20:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 53,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-21T12:03:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 52,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-18T15:10:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 111,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-14T15:46:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 51,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-09T10:53:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 110,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-07T10:29:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 50,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-10-31T13:36:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": "2025-11-03",
+        "follow_up_done": true,
+        "id": 109,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 37
+  },
+  "path": "/api/contacts/1/timeline",
+  "query": {},
+  "status": 200
+}

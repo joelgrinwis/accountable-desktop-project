@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 31,
+          "kind": "contact",
+          "name": "Dina Rossi"
+        },
+        "at": "2026-08-01T15:30:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 271,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/31/timeline",
+  "query": {},
+  "status": 200
+}

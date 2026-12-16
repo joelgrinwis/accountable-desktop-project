@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 29,
+      "deal_name": "Phone system",
+      "deal_stage": "negotiation",
+      "id": 32,
+      "number": "QT-0032",
+      "organization_id": 7,
+      "organization_name": "Fernhill Veterinary",
+      "quote_date": "2026-10-26",
+      "status": "sent",
+      "subtotal_cents": 515266,
+      "tax_cents": 45730,
+      "total_cents": 560996,
+      "valid_until": "2026-11-25"
+    },
+    {
+      "deal_id": 29,
+      "deal_name": "Phone system",
+      "deal_stage": "negotiation",
+      "id": 22,
+      "number": "QT-0022",
+      "organization_id": 7,
+      "organization_name": "Fernhill Veterinary",
+      "quote_date": "2026-10-22",
+      "status": "declined",
+      "subtotal_cents": 535850,
+      "tax_cents": 47557,
+      "total_cents": 583407,
+      "valid_until": "2026-11-21"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 29
+  },
+  "status": 200
+}

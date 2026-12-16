@@ -1,0 +1,26 @@
+{
+  "body": {
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "deals": [],
+    "email": "iris.quigley@brightwatersolar.example",
+    "id": 63,
+    "job_title": "Sales Manager",
+    "name": "Iris Quigley",
+    "organization_id": 15,
+    "organization_name": "Brightwater Solar",
+    "phone": "(212) 555-0162",
+    "status": "customer",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/contacts/63",
+  "query": {},
+  "status": 200
+}

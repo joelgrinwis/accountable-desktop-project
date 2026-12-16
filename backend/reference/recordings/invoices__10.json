@@ -1,0 +1,108 @@
+{
+  "body": {
+    "bill_to": "Alder & Finch Legal\nAttn: Yuki Tanaka\nyuki.tanaka@alderfinch.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-05-23T15:53:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 46,
+      "name": "Integration"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-06-22",
+    "id": 10,
+    "issue_date": "2026-05-23",
+    "issue_order": 10,
+    "issued_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "lines": [
+      {
+        "amount_cents": 720000,
+        "description": "One named user, with every module and updates.",
+        "id": 29,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 15,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 170000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 30,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 2,
+        "unit_price_cents": 85000
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 31,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 370000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 32,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 370000
+      }
+    ],
+    "number": "INV-0010",
+    "organization": {
+      "id": 23,
+      "name": "Alder & Finch Legal"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1633125,
+    "payments": [
+      {
+        "amount_cents": 1633125,
+        "created_at": "2026-06-04T14:33:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "id": 14,
+        "method": "bank_transfer",
+        "paid_on": "2026-06-04",
+        "reference": null
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1500000,
+    "tax_cents": 133125,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1633125,
+    "updated_at": "2026-05-23T16:53:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/10",
+  "query": {},
+  "status": 200
+}

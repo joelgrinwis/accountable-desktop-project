@@ -1,0 +1,58 @@
+{
+  "body": {
+    "contacts": [
+      {
+        "id": 64,
+        "job_title": "Administrator",
+        "name": "Ivan Yates",
+        "status": "lead"
+      },
+      {
+        "id": 40,
+        "job_title": "Account Manager",
+        "name": "Kofi Farrow",
+        "status": "lead"
+      },
+      {
+        "id": 16,
+        "job_title": "IT Director",
+        "name": "Li Wei",
+        "status": "qualified"
+      }
+    ],
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deals": [
+      {
+        "close_date": "2026-12-03",
+        "id": 16,
+        "name": "Claims workflow",
+        "stage": "qualified",
+        "value": 48000
+      },
+      {
+        "close_date": "2026-11-10",
+        "id": 36,
+        "name": "Security review",
+        "stage": "negotiation",
+        "value": 32000
+      }
+    ],
+    "id": 16,
+    "industry": "Financial services",
+    "name": "Marlowe Insurance",
+    "notes": "Specialist insurance broker.",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "website": "https://www.marlowe.example"
+  },
+  "path": "/api/organizations/16",
+  "query": {},
+  "status": 200
+}

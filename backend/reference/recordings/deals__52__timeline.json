@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 52,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-07-23T12:35:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 113,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 52,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-07-16T15:18:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 112,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 52,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-07-13T16:55:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 156,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 52,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-07-09T10:01:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 111,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 52,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-07-04T11:38:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 155,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 52,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-07-02T13:44:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 110,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 52,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-06-25T14:21:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": "2026-06-28",
+        "follow_up_done": true,
+        "id": 154,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/52/timeline",
+  "query": {},
+  "status": 200
+}

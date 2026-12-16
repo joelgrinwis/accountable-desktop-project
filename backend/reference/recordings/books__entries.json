@@ -1,0 +1,3115 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-10-31T09:48:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Payment received on INV-0025",
+        "document": "INV-0025",
+        "entry_date": "2026-10-31",
+        "event": "payment_recorded",
+        "id": 212,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1415375
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1415375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/25",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 29
+      },
+      {
+        "created_at": "2026-10-29T13:48:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill FD-0329 from Fieldstone Development",
+        "document": "FD-0329",
+        "entry_date": "2026-10-28",
+        "event": "bill_added",
+        "id": 156,
+        "kind": "bill",
+        "label": "FD-0329 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "expense_contractors",
+            "credit_cents": 0,
+            "debit_cents": 903750
+          },
+          {
+            "account": "payable",
+            "credit_cents": 903750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/85",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 85
+      },
+      {
+        "created_at": "2026-10-27T16:31:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill WT77133 from Wayfarer Travel",
+        "document": "WT77133",
+        "entry_date": "2026-10-26",
+        "event": "bill_added",
+        "id": 155,
+        "kind": "bill",
+        "label": "WT77133 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "expense_travel",
+            "credit_cents": 0,
+            "debit_cents": 52260
+          },
+          {
+            "account": "payable",
+            "credit_cents": 52260,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/84",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 84
+      },
+      {
+        "created_at": "2026-10-23T12:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill FD-0328 paid",
+        "document": "FD-0328",
+        "entry_date": "2026-10-23",
+        "event": "bill_paid",
+        "id": 150,
+        "kind": "bill_payment",
+        "label": "FD-0328 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 857500
+          },
+          {
+            "account": "cash",
+            "credit_cents": 857500,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/79",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 79
+      },
+      {
+        "created_at": "2026-10-20T16:30:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0031 issued",
+        "document": "INV-0031",
+        "entry_date": "2026-10-20",
+        "event": "invoice_issued",
+        "id": 221,
+        "kind": "invoice",
+        "label": "INV-0031",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1524250
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1400000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 124250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/31",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 31
+      },
+      {
+        "created_at": "2026-10-16T13:56:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Payment received on INV-0029",
+        "document": "INV-0029",
+        "entry_date": "2026-10-16",
+        "event": "payment_recorded",
+        "id": 219,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 266743
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 266743,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/29",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 32
+      },
+      {
+        "created_at": "2026-10-15T15:16:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0030 issued",
+        "document": "INV-0030",
+        "entry_date": "2026-10-15",
+        "event": "invoice_issued",
+        "id": 220,
+        "kind": "invoice",
+        "label": "INV-0030",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1197625
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 97625,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/30",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 30
+      },
+      {
+        "created_at": "2026-10-14T11:14:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill WT77132 from Wayfarer Travel",
+        "document": "WT77132",
+        "entry_date": "2026-10-13",
+        "event": "bill_added",
+        "id": 154,
+        "kind": "bill",
+        "label": "WT77132 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "expense_travel",
+            "credit_cents": 0,
+            "debit_cents": 137727
+          },
+          {
+            "account": "payable",
+            "credit_cents": 137727,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/83",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 83
+      },
+      {
+        "created_at": "2026-10-10T18:59:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0029 issued",
+        "document": "INV-0029",
+        "entry_date": "2026-10-10",
+        "event": "invoice_issued",
+        "id": 218,
+        "kind": "invoice",
+        "label": "INV-0029",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 762125
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 700000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 62125,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/29",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 29
+      },
+      {
+        "created_at": "2026-10-10T16:39:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Payment received on INV-0028",
+        "document": "INV-0028",
+        "entry_date": "2026-10-10",
+        "event": "payment_recorded",
+        "id": 217,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 163312
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 163312,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/28",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 31
+      },
+      {
+        "created_at": "2026-10-08T13:32:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill SA-2213 paid",
+        "document": "SA-2213",
+        "entry_date": "2026-10-08",
+        "event": "bill_paid",
+        "id": 146,
+        "kind": "bill_payment",
+        "label": "SA-2213 from Stonebridge Accounting",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 195975
+          },
+          {
+            "account": "cash",
+            "credit_cents": 195975,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/76",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 76
+      },
+      {
+        "created_at": "2026-10-05T17:39:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0028 issued",
+        "document": "INV-0028",
+        "entry_date": "2026-10-05",
+        "event": "invoice_issued",
+        "id": 216,
+        "kind": "invoice",
+        "label": "INV-0028",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 544375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 500000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 44375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/28",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 28
+      },
+      {
+        "created_at": "2026-10-03T11:22:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Payment received on INV-0027",
+        "document": "INV-0027",
+        "entry_date": "2026-10-03",
+        "event": "payment_recorded",
+        "id": 215,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 2830750
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 2830750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/27",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 30
+      },
+      {
+        "created_at": "2026-10-04T14:57:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill NS-10483 from Northwind Software",
+        "document": "NS-10483",
+        "entry_date": "2026-10-03",
+        "event": "bill_added",
+        "id": 153,
+        "kind": "bill",
+        "label": "NS-10483 from Northwind Software",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "payable",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/82",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 82
+      },
+      {
+        "created_at": "2026-10-02T09:40:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill CLH-004421 from Cloudline Hosting",
+        "document": "CLH-004421",
+        "entry_date": "2026-10-01",
+        "event": "bill_added",
+        "id": 152,
+        "kind": "bill",
+        "label": "CLH-004421 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 46000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 46000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/81",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 81
+      },
+      {
+        "created_at": "2026-10-02T12:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill KP-2616 from Kingsgate Properties",
+        "document": "KP-2616",
+        "entry_date": "2026-10-01",
+        "event": "bill_added",
+        "id": 151,
+        "kind": "bill",
+        "label": "KP-2616 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "expense_office",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/80",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 80
+      },
+      {
+        "created_at": "2026-09-28T16:25:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0027 issued",
+        "document": "INV-0027",
+        "entry_date": "2026-09-28",
+        "event": "invoice_issued",
+        "id": 214,
+        "kind": "invoice",
+        "label": "INV-0027",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2830750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 230750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/27",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 27
+      },
+      {
+        "created_at": "2026-09-29T15:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill FD-0328 from Fieldstone Development",
+        "document": "FD-0328",
+        "entry_date": "2026-09-28",
+        "event": "bill_added",
+        "id": 149,
+        "kind": "bill",
+        "label": "FD-0328 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "expense_contractors",
+            "credit_cents": 0,
+            "debit_cents": 857500
+          },
+          {
+            "account": "payable",
+            "credit_cents": 857500,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/79",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 79
+      },
+      {
+        "created_at": "2026-09-27T16:15:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill NS-10482 paid",
+        "document": "NS-10482",
+        "entry_date": "2026-09-27",
+        "event": "bill_paid",
+        "id": 144,
+        "kind": "bill_payment",
+        "label": "NS-10482 from Northwind Software",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "cash",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/75",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 75
+      },
+      {
+        "created_at": "2026-09-27T14:41:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill KP-2615 paid",
+        "document": "KP-2615",
+        "entry_date": "2026-09-27",
+        "event": "bill_paid",
+        "id": 140,
+        "kind": "bill_payment",
+        "label": "KP-2615 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/73",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 73
+      },
+      {
+        "created_at": "2026-09-26T11:58:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill CLH-004420 paid",
+        "document": "CLH-004420",
+        "entry_date": "2026-09-26",
+        "event": "bill_paid",
+        "id": 142,
+        "kind": "bill_payment",
+        "label": "CLH-004420 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 44720
+          },
+          {
+            "account": "cash",
+            "credit_cents": 44720,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/74",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 74
+      },
+      {
+        "created_at": "2026-09-25T12:31:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Payment received on INV-0024",
+        "document": "INV-0024",
+        "entry_date": "2026-09-25",
+        "event": "payment_recorded",
+        "id": 210,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 979875
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 979875,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/24",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 28
+      },
+      {
+        "created_at": "2026-09-26T10:49:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill SB-1299 from Signalbox Marketing",
+        "document": "SB-1299",
+        "entry_date": "2026-09-25",
+        "event": "bill_added",
+        "id": 148,
+        "kind": "bill",
+        "label": "SB-1299 from Signalbox Marketing",
+        "lines": [
+          {
+            "account": "expense_marketing",
+            "credit_cents": 0,
+            "debit_cents": 195000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 195000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/78",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 78
+      },
+      {
+        "created_at": "2026-09-25T12:07:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill FD-0327 paid",
+        "document": "FD-0327",
+        "entry_date": "2026-09-25",
+        "event": "bill_paid",
+        "id": 137,
+        "kind": "bill_payment",
+        "label": "FD-0327 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 790000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 790000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/71",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 71
+      },
+      {
+        "created_at": "2026-09-23T15:05:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0026 issued",
+        "document": "INV-0026",
+        "entry_date": "2026-09-23",
+        "event": "invoice_issued",
+        "id": 213,
+        "kind": "invoice",
+        "label": "INV-0026",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1959750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1800000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 159750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/26",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 26
+      },
+      {
+        "created_at": "2026-09-20T13:32:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill WT77131 from Wayfarer Travel",
+        "document": "WT77131",
+        "entry_date": "2026-09-19",
+        "event": "bill_added",
+        "id": 147,
+        "kind": "bill",
+        "label": "WT77131 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "expense_travel",
+            "credit_cents": 0,
+            "debit_cents": 232993
+          },
+          {
+            "account": "payable",
+            "credit_cents": 232993,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/77",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 77
+      },
+      {
+        "created_at": "2026-09-18T14:51:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0025 issued",
+        "document": "INV-0025",
+        "entry_date": "2026-09-18",
+        "event": "invoice_issued",
+        "id": 211,
+        "kind": "invoice",
+        "label": "INV-0025",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1415375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1300000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 115375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/25",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 25
+      },
+      {
+        "created_at": "2026-09-14T15:14:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Payment received on INV-0023",
+        "document": "INV-0023",
+        "entry_date": "2026-09-14",
+        "event": "payment_recorded",
+        "id": 208,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 195975
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 195975,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/23",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 27
+      },
+      {
+        "created_at": "2026-09-13T17:34:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0024 issued",
+        "document": "INV-0024",
+        "entry_date": "2026-09-13",
+        "event": "invoice_issued",
+        "id": 209,
+        "kind": "invoice",
+        "label": "INV-0024",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 979875
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 900000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 79875,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/24",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 24
+      },
+      {
+        "created_at": "2026-09-11T13:40:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Payment received on INV-0021",
+        "document": "INV-0021",
+        "entry_date": "2026-09-11",
+        "event": "payment_recorded",
+        "id": 203,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1905313
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1905313,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/21",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 24
+      },
+      {
+        "created_at": "2026-09-11T16:15:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill SA-2213 from Stonebridge Accounting",
+        "document": "SA-2213",
+        "entry_date": "2026-09-10",
+        "event": "bill_added",
+        "id": 145,
+        "kind": "bill",
+        "label": "SA-2213 from Stonebridge Accounting",
+        "lines": [
+          {
+            "account": "expense_other",
+            "credit_cents": 0,
+            "debit_cents": 195975
+          },
+          {
+            "account": "payable",
+            "credit_cents": 195975,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/76",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 76
+      },
+      {
+        "created_at": "2026-09-09T10:33:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill KP-2614 paid",
+        "document": "KP-2614",
+        "entry_date": "2026-09-09",
+        "event": "bill_paid",
+        "id": 134,
+        "kind": "bill_payment",
+        "label": "KP-2614 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 70769
+          },
+          {
+            "account": "cash",
+            "credit_cents": 70769,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/69",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 69
+      },
+      {
+        "created_at": "2026-09-08T16:14:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0023 issued",
+        "document": "INV-0023",
+        "entry_date": "2026-09-08",
+        "event": "invoice_issued",
+        "id": 207,
+        "kind": "invoice",
+        "label": "INV-0023",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 653250
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 53250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/23",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 23
+      },
+      {
+        "created_at": "2026-09-08T15:14:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Payment received on INV-0022",
+        "document": "INV-0022",
+        "entry_date": "2026-09-08",
+        "event": "payment_recorded",
+        "id": 206,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1219400
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1219400,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/22",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 26
+      },
+      {
+        "created_at": "2026-09-04T13:16:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill WT77129 paid",
+        "document": "WT77129",
+        "entry_date": "2026-09-04",
+        "event": "bill_paid",
+        "id": 132,
+        "kind": "bill_payment",
+        "label": "WT77129 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 97443
+          },
+          {
+            "account": "cash",
+            "credit_cents": 97443,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/68",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 68
+      },
+      {
+        "created_at": "2026-09-04T11:58:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill NS-10482 from Northwind Software",
+        "document": "NS-10482",
+        "entry_date": "2026-09-03",
+        "event": "bill_added",
+        "id": 143,
+        "kind": "bill",
+        "label": "NS-10482 from Northwind Software",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "payable",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/75",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 75
+      },
+      {
+        "created_at": "2026-09-02T10:57:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Payment received on INV-0022",
+        "document": "INV-0022",
+        "entry_date": "2026-09-02",
+        "event": "payment_recorded",
+        "id": 205,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1829100
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1829100,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/22",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 25
+      },
+      {
+        "created_at": "2026-09-02T14:41:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill CLH-004420 from Cloudline Hosting",
+        "document": "CLH-004420",
+        "entry_date": "2026-09-01",
+        "event": "bill_added",
+        "id": 141,
+        "kind": "bill",
+        "label": "CLH-004420 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 44720
+          },
+          {
+            "account": "payable",
+            "credit_cents": 44720,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/74",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 74
+      },
+      {
+        "created_at": "2026-09-02T09:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill KP-2615 from Kingsgate Properties",
+        "document": "KP-2615",
+        "entry_date": "2026-09-01",
+        "event": "bill_added",
+        "id": 139,
+        "kind": "bill",
+        "label": "KP-2615 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "expense_office",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/73",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 73
+      },
+      {
+        "created_at": "2026-09-01T12:07:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill WT77130 from Wayfarer Travel",
+        "document": "WT77130",
+        "entry_date": "2026-08-31",
+        "event": "bill_added",
+        "id": 138,
+        "kind": "bill",
+        "label": "WT77130 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "expense_travel",
+            "credit_cents": 0,
+            "debit_cents": 32000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 32000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/72",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 72
+      },
+      {
+        "created_at": "2026-08-30T16:59:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill NS-10481 paid",
+        "document": "NS-10481",
+        "entry_date": "2026-08-30",
+        "event": "bill_paid",
+        "id": 130,
+        "kind": "bill_payment",
+        "label": "NS-10481 from Northwind Software",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "cash",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/67",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 67
+      },
+      {
+        "created_at": "2026-08-29T11:42:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill CLH-004419 paid",
+        "document": "CLH-004419",
+        "entry_date": "2026-08-29",
+        "event": "bill_paid",
+        "id": 128,
+        "kind": "bill_payment",
+        "label": "CLH-004419 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 43900
+          },
+          {
+            "account": "cash",
+            "credit_cents": 43900,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/66",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 66
+      },
+      {
+        "created_at": "2026-08-28T15:00:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0022 issued",
+        "document": "INV-0022",
+        "entry_date": "2026-08-28",
+        "event": "invoice_issued",
+        "id": 204,
+        "kind": "invoice",
+        "label": "INV-0022",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 3048500
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2800000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 248500,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/22",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 22
+      },
+      {
+        "created_at": "2026-08-29T15:50:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill FD-0327 from Fieldstone Development",
+        "document": "FD-0327",
+        "entry_date": "2026-08-28",
+        "event": "bill_added",
+        "id": 136,
+        "kind": "bill",
+        "label": "FD-0327 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "expense_contractors",
+            "credit_cents": 0,
+            "debit_cents": 790000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 790000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/71",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 71
+      },
+      {
+        "created_at": "2026-08-25T14:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill KP-2613 paid",
+        "document": "KP-2613",
+        "entry_date": "2026-08-25",
+        "event": "bill_paid",
+        "id": 126,
+        "kind": "bill_payment",
+        "label": "KP-2613 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/65",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 65
+      },
+      {
+        "created_at": "2026-08-24T16:23:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Payment received on INV-0020",
+        "document": "INV-0020",
+        "entry_date": "2026-08-24",
+        "event": "payment_recorded",
+        "id": 201,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 479050
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 479050,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/20",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 23
+      },
+      {
+        "created_at": "2026-08-24T11:06:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Payment received on INV-0018",
+        "document": "INV-0018",
+        "entry_date": "2026-08-24",
+        "event": "payment_recorded",
+        "id": 198,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1132300
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1132300,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/18",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 22
+      },
+      {
+        "created_at": "2026-08-23T18:43:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0021 issued",
+        "document": "INV-0021",
+        "entry_date": "2026-08-23",
+        "event": "invoice_issued",
+        "id": 202,
+        "kind": "invoice",
+        "label": "INV-0021",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1905313
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1750000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 155313,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/21",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 21
+      },
+      {
+        "created_at": "2026-08-22T09:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill FD-0326 paid",
+        "document": "FD-0326",
+        "entry_date": "2026-08-22",
+        "event": "bill_paid",
+        "id": 124,
+        "kind": "bill_payment",
+        "label": "FD-0326 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 736250
+          },
+          {
+            "account": "cash",
+            "credit_cents": 736250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/64",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 64
+      },
+      {
+        "created_at": "2026-08-18T17:23:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0020 issued",
+        "document": "INV-0020",
+        "entry_date": "2026-08-18",
+        "event": "invoice_issued",
+        "id": 200,
+        "kind": "invoice",
+        "label": "INV-0020",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1197625
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 97625,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/20",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 20
+      },
+      {
+        "created_at": "2026-08-18T10:33:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill SS-0142 from Saltmarsh Studio",
+        "document": "SS-0142",
+        "entry_date": "2026-08-17",
+        "event": "bill_added",
+        "id": 135,
+        "kind": "bill",
+        "label": "SS-0142 from Saltmarsh Studio",
+        "lines": [
+          {
+            "account": "expense_marketing",
+            "credit_cents": 0,
+            "debit_cents": 285000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 285000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/70",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 70
+      },
+      {
+        "created_at": "2026-08-16T13:16:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill KP-2614 from Kingsgate Properties",
+        "document": "KP-2614",
+        "entry_date": "2026-08-15",
+        "event": "bill_added",
+        "id": 133,
+        "kind": "bill",
+        "label": "KP-2614 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "expense_office",
+            "credit_cents": 0,
+            "debit_cents": 70769
+          },
+          {
+            "account": "payable",
+            "credit_cents": 70769,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/69",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 69
+      },
+      {
+        "created_at": "2026-08-15T12:51:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill SB-1298 paid",
+        "document": "SB-1298",
+        "entry_date": "2026-08-15",
+        "event": "bill_paid",
+        "id": 122,
+        "kind": "bill_payment",
+        "label": "SB-1298 from Signalbox Marketing",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 225000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 225000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/63",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 63
+      },
+      {
+        "created_at": "2026-08-13T16:09:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0019 issued",
+        "document": "INV-0019",
+        "entry_date": "2026-08-13",
+        "event": "invoice_issued",
+        "id": 199,
+        "kind": "invoice",
+        "label": "INV-0019",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 762125
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 700000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 62125,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/19",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 19
+      },
+      {
+        "created_at": "2026-08-09T14:49:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Payment received on INV-0018",
+        "document": "INV-0018",
+        "entry_date": "2026-08-09",
+        "event": "payment_recorded",
+        "id": 197,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1698450
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1698450,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/18",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 21
+      },
+      {
+        "created_at": "2026-08-10T16:59:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill WT77129 from Wayfarer Travel",
+        "document": "WT77129",
+        "entry_date": "2026-08-09",
+        "event": "bill_added",
+        "id": 131,
+        "kind": "bill",
+        "label": "WT77129 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "expense_travel",
+            "credit_cents": 0,
+            "debit_cents": 97443
+          },
+          {
+            "account": "payable",
+            "credit_cents": 97443,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/68",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 68
+      },
+      {
+        "created_at": "2026-08-06T13:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill IJ-5530 paid",
+        "document": "IJ-5530",
+        "entry_date": "2026-08-06",
+        "event": "bill_paid",
+        "id": 118,
+        "kind": "bill_payment",
+        "label": "IJ-5530 from Ironwood Joinery",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 860113
+          },
+          {
+            "account": "cash",
+            "credit_cents": 860113,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/60",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 60
+      },
+      {
+        "created_at": "2026-08-04T11:42:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill NS-10481 from Northwind Software",
+        "document": "NS-10481",
+        "entry_date": "2026-08-03",
+        "event": "bill_added",
+        "id": 129,
+        "kind": "bill",
+        "label": "NS-10481 from Northwind Software",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "payable",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/67",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 67
+      },
+      {
+        "created_at": "2026-08-02T14:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill CLH-004419 from Cloudline Hosting",
+        "document": "CLH-004419",
+        "entry_date": "2026-08-01",
+        "event": "bill_added",
+        "id": 127,
+        "kind": "bill",
+        "label": "CLH-004419 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 43900
+          },
+          {
+            "account": "payable",
+            "credit_cents": 43900,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/66",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 66
+      },
+      {
+        "created_at": "2026-08-02T09:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill KP-2613 from Kingsgate Properties",
+        "document": "KP-2613",
+        "entry_date": "2026-08-01",
+        "event": "bill_added",
+        "id": 125,
+        "kind": "bill",
+        "label": "KP-2613 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "expense_office",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/65",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 65
+      },
+      {
+        "created_at": "2026-07-29T09:32:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Payment received on INV-0017",
+        "document": "INV-0017",
+        "entry_date": "2026-07-29",
+        "event": "payment_recorded",
+        "id": 195,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 871000
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 871000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/17",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 20
+      },
+      {
+        "created_at": "2026-07-28T15:49:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0018 issued",
+        "document": "INV-0018",
+        "entry_date": "2026-07-28",
+        "event": "invoice_issued",
+        "id": 196,
+        "kind": "invoice",
+        "label": "INV-0018",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2830750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 230750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/18",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 18
+      },
+      {
+        "created_at": "2026-07-29T12:51:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill FD-0326 from Fieldstone Development",
+        "document": "FD-0326",
+        "entry_date": "2026-07-28",
+        "event": "bill_added",
+        "id": 123,
+        "kind": "bill",
+        "label": "FD-0326 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "expense_contractors",
+            "credit_cents": 0,
+            "debit_cents": 736250
+          },
+          {
+            "account": "payable",
+            "credit_cents": 736250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/64",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 64
+      },
+      {
+        "created_at": "2026-07-28T16:43:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill NS-10480 paid",
+        "document": "NS-10480",
+        "entry_date": "2026-07-28",
+        "event": "bill_paid",
+        "id": 116,
+        "kind": "bill_payment",
+        "label": "NS-10480 from Northwind Software",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "cash",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/59",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 59
+      },
+      {
+        "created_at": "2026-07-28T14:09:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill KP-2612 paid",
+        "document": "KP-2612",
+        "entry_date": "2026-07-28",
+        "event": "bill_paid",
+        "id": 112,
+        "kind": "bill_payment",
+        "label": "KP-2612 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/57",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 57
+      },
+      {
+        "created_at": "2026-07-27T11:26:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill CLH-004418 paid",
+        "document": "CLH-004418",
+        "entry_date": "2026-07-27",
+        "event": "bill_paid",
+        "id": 114,
+        "kind": "bill_payment",
+        "label": "CLH-004418 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 43085
+          },
+          {
+            "account": "cash",
+            "credit_cents": 43085,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/58",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 58
+      },
+      {
+        "created_at": "2026-07-26T09:52:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill FD-0325 paid",
+        "document": "FD-0325",
+        "entry_date": "2026-07-26",
+        "event": "bill_paid",
+        "id": 110,
+        "kind": "bill_payment",
+        "label": "FD-0325 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 620000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 620000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/56",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 56
+      },
+      {
+        "created_at": "2026-07-23T14:35:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0017 issued",
+        "document": "INV-0017",
+        "entry_date": "2026-07-23",
+        "event": "invoice_issued",
+        "id": 194,
+        "kind": "invoice",
+        "label": "INV-0017",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1742000
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1600000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 142000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/17",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 17
+      },
+      {
+        "created_at": "2026-07-20T13:24:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Payment received on INV-0012",
+        "document": "INV-0012",
+        "entry_date": "2026-07-20",
+        "event": "payment_recorded",
+        "id": 186,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 391950
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 391950,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/12",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 17
+      },
+      {
+        "created_at": "2026-07-21T15:34:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill SB-1298 from Signalbox Marketing",
+        "document": "SB-1298",
+        "entry_date": "2026-07-20",
+        "event": "bill_added",
+        "id": 121,
+        "kind": "bill",
+        "label": "SB-1298 from Signalbox Marketing",
+        "lines": [
+          {
+            "account": "expense_marketing",
+            "credit_cents": 0,
+            "debit_cents": 225000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 225000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/63",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 63
+      },
+      {
+        "created_at": "2026-07-20T10:17:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill WT77128 from Wayfarer Travel",
+        "document": "WT77128",
+        "entry_date": "2026-07-19",
+        "event": "bill_added",
+        "id": 120,
+        "kind": "bill",
+        "label": "WT77128 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "expense_travel",
+            "credit_cents": 0,
+            "debit_cents": 170934
+          },
+          {
+            "account": "payable",
+            "credit_cents": 170934,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/62",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 62
+      },
+      {
+        "created_at": "2026-07-18T17:18:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0016 issued",
+        "document": "INV-0016",
+        "entry_date": "2026-07-18",
+        "event": "invoice_issued",
+        "id": 193,
+        "kind": "invoice",
+        "label": "INV-0016",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1088750
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1000000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 88750,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/16",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 16
+      },
+      {
+        "created_at": "2026-07-15T15:18:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill SB-1296 paid",
+        "document": "SB-1296",
+        "entry_date": "2026-07-15",
+        "event": "bill_paid",
+        "id": 107,
+        "kind": "bill_payment",
+        "label": "SB-1296 from Signalbox Marketing",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 265000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 265000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/54",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 54
+      },
+      {
+        "created_at": "2026-07-14T15:58:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Payment received on INV-0015",
+        "document": "INV-0015",
+        "entry_date": "2026-07-14",
+        "event": "payment_recorded",
+        "id": 192,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 2286375
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 2286375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/15",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 19
+      },
+      {
+        "created_at": "2026-07-14T13:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill SB-1297 from Signalbox Marketing",
+        "document": "SB-1297",
+        "entry_date": "2026-07-13",
+        "event": "bill_added",
+        "id": 119,
+        "kind": "bill",
+        "label": "SB-1297 from Signalbox Marketing",
+        "lines": [
+          {
+            "account": "expense_marketing",
+            "credit_cents": 0,
+            "debit_cents": 1360938
+          },
+          {
+            "account": "payable",
+            "credit_cents": 1360938,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/61",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 61
+      },
+      {
+        "created_at": "2026-07-14T16:43:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill IJ-5530 from Ironwood Joinery",
+        "document": "IJ-5530",
+        "entry_date": "2026-07-13",
+        "event": "bill_added",
+        "id": 117,
+        "kind": "bill",
+        "label": "IJ-5530 from Ironwood Joinery",
+        "lines": [
+          {
+            "account": "expense_office",
+            "credit_cents": 0,
+            "debit_cents": 860113
+          },
+          {
+            "account": "payable",
+            "credit_cents": 860113,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/60",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 60
+      },
+      {
+        "created_at": "2026-07-07T16:07:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Payment received on INV-0012",
+        "document": "INV-0012",
+        "entry_date": "2026-07-07",
+        "event": "payment_recorded",
+        "id": 185,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 587925
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 587925,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/12",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 16
+      },
+      {
+        "created_at": "2026-07-06T10:01:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill SA-2212 paid",
+        "document": "SA-2212",
+        "entry_date": "2026-07-06",
+        "event": "bill_paid",
+        "id": 105,
+        "kind": "bill_payment",
+        "label": "SA-2212 from Stonebridge Accounting",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 195975
+          },
+          {
+            "account": "cash",
+            "credit_cents": 195975,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/53",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 53
+      },
+      {
+        "created_at": "2026-07-04T11:26:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill NS-10480 from Northwind Software",
+        "document": "NS-10480",
+        "entry_date": "2026-07-03",
+        "event": "bill_added",
+        "id": 115,
+        "kind": "bill",
+        "label": "NS-10480 from Northwind Software",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "payable",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/59",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 59
+      },
+      {
+        "created_at": "2026-07-02T16:58:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0015 issued",
+        "document": "INV-0015",
+        "entry_date": "2026-07-02",
+        "event": "invoice_issued",
+        "id": 191,
+        "kind": "invoice",
+        "label": "INV-0015",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2286375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 186375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/15",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 15
+      },
+      {
+        "created_at": "2026-07-02T14:09:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill CLH-004418 from Cloudline Hosting",
+        "document": "CLH-004418",
+        "entry_date": "2026-07-01",
+        "event": "bill_added",
+        "id": 113,
+        "kind": "bill",
+        "label": "CLH-004418 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "expense_software",
+            "credit_cents": 0,
+            "debit_cents": 43085
+          },
+          {
+            "account": "payable",
+            "credit_cents": 43085,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/58",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 58
+      },
+      {
+        "created_at": "2026-07-02T09:52:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill KP-2612 from Kingsgate Properties",
+        "document": "KP-2612",
+        "entry_date": "2026-07-01",
+        "event": "bill_added",
+        "id": 111,
+        "kind": "bill",
+        "label": "KP-2612 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "expense_office",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/57",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 57
+      },
+      {
+        "created_at": "2026-07-01T16:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill NS-10479 paid",
+        "document": "NS-10479",
+        "entry_date": "2026-07-01",
+        "event": "bill_paid",
+        "id": 101,
+        "kind": "bill_payment",
+        "label": "NS-10479 from Northwind Software",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "cash",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/51",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 51
+      },
+      {
+        "created_at": "2026-06-30T13:44:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill POL-88301 paid",
+        "document": "POL-88301",
+        "entry_date": "2026-06-30",
+        "event": "bill_paid",
+        "id": 103,
+        "kind": "bill_payment",
+        "label": "POL-88301 from Marlowe Insurance",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 640000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 640000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/52",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 52
+      },
+      {
+        "created_at": "2026-07-01T10:41:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0014 voided",
+        "document": "INV-0014",
+        "entry_date": "2026-06-28",
+        "event": "invoice_voided",
+        "id": 190,
+        "kind": "invoice",
+        "label": "INV-0014",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 2286375,
+            "debit_cents": 0
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 0,
+            "debit_cents": 2100000
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 0,
+            "debit_cents": 186375
+          }
+        ],
+        "link": "/invoices/14",
+        "reversed_by_id": null,
+        "reverses_id": 189,
+        "source_id": 14
+      },
+      {
+        "created_at": "2026-06-28T12:01:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Invoice INV-0014 issued",
+        "document": "INV-0014",
+        "entry_date": "2026-06-28",
+        "event": "invoice_issued",
+        "id": 189,
+        "kind": "invoice",
+        "label": "INV-0014",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 2286375
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 2100000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 186375,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/14",
+        "reversed_by_id": 190,
+        "reverses_id": null,
+        "source_id": 14
+      },
+      {
+        "created_at": "2026-06-28T13:24:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Payment received on INV-0013",
+        "document": "INV-0013",
+        "entry_date": "2026-06-28",
+        "event": "payment_recorded",
+        "id": 188,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1578688
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1578688,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/13",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 18
+      },
+      {
+        "created_at": "2026-06-29T12:35:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill FD-0325 from Fieldstone Development",
+        "document": "FD-0325",
+        "entry_date": "2026-06-28",
+        "event": "bill_added",
+        "id": 109,
+        "kind": "bill",
+        "label": "FD-0325 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "expense_contractors",
+            "credit_cents": 0,
+            "debit_cents": 620000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 620000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/56",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 56
+      },
+      {
+        "created_at": "2026-06-27T09:36:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill KP-2611 paid",
+        "document": "KP-2611",
+        "entry_date": "2026-06-27",
+        "event": "bill_paid",
+        "id": 95,
+        "kind": "bill_payment",
+        "label": "KP-2611 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 450000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 450000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/48",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 48
+      },
+      {
+        "created_at": "2026-06-26T14:53:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill CLH-004417 paid",
+        "document": "CLH-004417",
+        "entry_date": "2026-06-26",
+        "event": "bill_paid",
+        "id": 97,
+        "kind": "bill_payment",
+        "label": "CLH-004417 from Cloudline Hosting",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 42310
+          },
+          {
+            "account": "cash",
+            "credit_cents": 42310,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/49",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 49
+      },
+      {
+        "created_at": "2026-06-25T11:10:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill WT77126 paid",
+        "document": "WT77126",
+        "entry_date": "2026-06-25",
+        "event": "bill_paid",
+        "id": 99,
+        "kind": "bill_payment",
+        "label": "WT77126 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 41250
+          },
+          {
+            "account": "cash",
+            "credit_cents": 41250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/50",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 50
+      },
+      {
+        "created_at": "2026-06-24T12:19:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill FD-0324 paid",
+        "document": "FD-0324",
+        "entry_date": "2026-06-24",
+        "event": "bill_paid",
+        "id": 93,
+        "kind": "bill_payment",
+        "label": "FD-0324 from Fieldstone Development",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 484500
+          },
+          {
+            "account": "cash",
+            "credit_cents": 484500,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/47",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 47
+      },
+      {
+        "created_at": "2026-06-23T15:44:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Invoice INV-0013 issued",
+        "document": "INV-0013",
+        "entry_date": "2026-06-23",
+        "event": "invoice_issued",
+        "id": 187,
+        "kind": "invoice",
+        "label": "INV-0013",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1578688
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1450000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 128688,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/13",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 13
+      },
+      {
+        "created_at": "2026-06-24T15:18:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill WT77127 from Wayfarer Travel",
+        "document": "WT77127",
+        "entry_date": "2026-06-23",
+        "event": "bill_added",
+        "id": 108,
+        "kind": "bill",
+        "label": "WT77127 from Wayfarer Travel",
+        "lines": [
+          {
+            "account": "expense_travel",
+            "credit_cents": 0,
+            "debit_cents": 261300
+          },
+          {
+            "account": "payable",
+            "credit_cents": 261300,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/55",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 55
+      },
+      {
+        "created_at": "2026-06-21T10:01:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill SB-1296 from Signalbox Marketing",
+        "document": "SB-1296",
+        "entry_date": "2026-06-20",
+        "event": "bill_added",
+        "id": 106,
+        "kind": "bill",
+        "label": "SB-1296 from Signalbox Marketing",
+        "lines": [
+          {
+            "account": "expense_marketing",
+            "credit_cents": 0,
+            "debit_cents": 265000
+          },
+          {
+            "account": "payable",
+            "credit_cents": 265000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/54",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 54
+      },
+      {
+        "created_at": "2026-06-18T18:27:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Invoice INV-0012 issued",
+        "document": "INV-0012",
+        "entry_date": "2026-06-18",
+        "event": "invoice_issued",
+        "id": 184,
+        "kind": "invoice",
+        "label": "INV-0012",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 979875
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 900000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 79875,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/12",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 12
+      },
+      {
+        "created_at": "2026-06-17T15:02:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Bill SB-1295 paid",
+        "document": "SB-1295",
+        "entry_date": "2026-06-17",
+        "event": "bill_paid",
+        "id": 91,
+        "kind": "bill_payment",
+        "label": "SB-1295 from Signalbox Marketing",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 300000
+          },
+          {
+            "account": "cash",
+            "credit_cents": 300000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/46",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 46
+      },
+      {
+        "created_at": "2026-06-11T13:44:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill SA-2212 from Stonebridge Accounting",
+        "document": "SA-2212",
+        "entry_date": "2026-06-10",
+        "event": "bill_added",
+        "id": 104,
+        "kind": "bill",
+        "label": "SA-2212 from Stonebridge Accounting",
+        "lines": [
+          {
+            "account": "expense_other",
+            "credit_cents": 0,
+            "debit_cents": 195975
+          },
+          {
+            "account": "payable",
+            "credit_cents": 195975,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/53",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 53
+      },
+      {
+        "created_at": "2026-06-08T10:45:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Bill KP-2610 paid",
+        "document": "KP-2610",
+        "entry_date": "2026-06-08",
+        "event": "bill_paid",
+        "id": 89,
+        "kind": "bill_payment",
+        "label": "KP-2610 from Kingsgate Properties",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 70769
+          },
+          {
+            "account": "cash",
+            "credit_cents": 70769,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/45",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 45
+      },
+      {
+        "created_at": "2026-06-04T14:33:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Payment received on INV-0010",
+        "document": "INV-0010",
+        "entry_date": "2026-06-04",
+        "event": "payment_recorded",
+        "id": 181,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1633125
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1633125,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/10",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 14
+      }
+    ],
+    "total": 221
+  },
+  "path": "/api/books/entries",
+  "query": {},
+  "status": 200
+}

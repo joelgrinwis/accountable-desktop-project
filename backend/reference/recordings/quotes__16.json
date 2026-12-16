@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-15T15:58:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deal": {
+      "id": 68,
+      "name": "Onboarding package",
+      "stage": "won"
+    },
+    "decided_on": "2026-10-30",
+    "id": 16,
+    "lines": [
+      {
+        "amount_cents": 2414979,
+        "description": "A touch screen kiosk for check-ins, with a stand.",
+        "id": 43,
+        "name": "Front desk kiosk",
+        "product_id": 10,
+        "quantity": 21,
+        "unit_price_cents": 114999
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 44,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 195021,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 45,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 1,
+        "unit_price_cents": 195021
+      }
+    ],
+    "number": "QT-0016",
+    "prepared_for": {
+      "contact": "Jonas Weber",
+      "email": "jonas.weber@kestrelfreight.example",
+      "organization": "Kestrel Freight"
+    },
+    "quote_date": "2026-10-15",
+    "sent_on": "2026-10-16",
+    "status": "accepted",
+    "subtotal_cents": 2850000,
+    "tax_cents": 252938,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 3102938,
+    "updated_at": "2026-10-30T12:07:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "valid_until": "2026-11-14"
+  },
+  "path": "/api/quotes/16",
+  "query": {},
+  "status": 200
+}

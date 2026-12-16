@@ -1,0 +1,550 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-30T13:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 1,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-27T16:55:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 36,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-25T11:38:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 35,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-23T14:21:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 34,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 66,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-10-20T10:33:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 169,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 20,
+          "kind": "contact",
+          "name": "Maya Lund"
+        },
+        "at": "2026-10-17T16:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Sent the onboarding checklist",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 260,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 66,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-10-14T13:16:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 168,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 66,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-10-12T10:49:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 198,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 66,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-10-08T16:59:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 167,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 66,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-10-04T13:32:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 197,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 66,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-10-02T11:42:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 166,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 66,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-09-26T16:15:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 196,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-15T15:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 202,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-12T14:01:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 234,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-09T09:44:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent a summary of the meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 233,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-07T12:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 232,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 49,
+          "kind": "deal",
+          "name": "Support plan"
+        },
+        "at": "2026-06-23T13:44:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 101,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 49,
+          "kind": "deal",
+          "name": "Support plan"
+        },
+        "at": "2026-06-14T16:27:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 100,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 49,
+          "kind": "deal",
+          "name": "Support plan"
+        },
+        "at": "2026-06-11T11:22:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Budget confirmed for next quarter",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 147,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 49,
+          "kind": "deal",
+          "name": "Support plan"
+        },
+        "at": "2026-06-05T11:10:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 99,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 49,
+          "kind": "deal",
+          "name": "Support plan"
+        },
+        "at": "2026-05-30T14:05:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Sent updated pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 146,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 49,
+          "kind": "deal",
+          "name": "Support plan"
+        },
+        "at": "2026-05-27T14:53:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 98,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 49,
+          "kind": "deal",
+          "name": "Support plan"
+        },
+        "at": "2026-05-18T09:48:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Called about contract terms",
+        "follow_up_date": "2026-05-21",
+        "follow_up_done": true,
+        "id": 145,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 41,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-02-28T13:28:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 69,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 41,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-02-22T16:11:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 68,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 41,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-02-20T11:34:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Budget confirmed for next quarter",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 123,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 41,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-02-16T11:54:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 67,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 41,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-02-12T14:17:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Sent updated pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 122,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 41,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-02-10T14:37:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 66,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 41,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-02-04T09:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Called about contract terms",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 121,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 30
+  },
+  "path": "/api/contacts/20/timeline",
+  "query": {},
+  "status": 200
+}

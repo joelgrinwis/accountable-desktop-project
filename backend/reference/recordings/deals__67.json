@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-10-25",
+    "created_at": "2026-09-27T11:42:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 19000,
+    "id": 67,
+    "main_contact_id": 9,
+    "main_contact_name": "Noah Kim",
+    "name": "Renewal",
+    "organization_id": 9,
+    "organization_name": "Saltmarsh Studio",
+    "position": -30,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-10-25T15:50:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 19000
+  },
+  "path": "/api/deals/67",
+  "query": {},
+  "status": 200
+}

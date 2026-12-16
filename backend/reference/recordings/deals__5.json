@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-12-22",
+    "created_at": "2026-10-26T13:08:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 1200,
+    "id": 5,
+    "main_contact_id": 7,
+    "main_contact_name": "Marcus Bell",
+    "name": "Booking system",
+    "organization_id": 7,
+    "organization_name": "Fernhill Veterinary",
+    "position": -4,
+    "probability": 5,
+    "stage": "new",
+    "updated_at": "2026-10-26T13:08:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 24000
+  },
+  "path": "/api/deals/5",
+  "query": {},
+  "status": 200
+}

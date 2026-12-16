@@ -1,0 +1,82 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 13,
+          "kind": "deal",
+          "name": "Job costing"
+        },
+        "at": "2026-10-29T10:41:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 2,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 13,
+          "kind": "deal",
+          "name": "Job costing"
+        },
+        "at": "2026-10-26T15:46:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 39,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 13,
+          "kind": "deal",
+          "name": "Job costing"
+        },
+        "at": "2026-10-23T10:29:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 38,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 13,
+          "kind": "deal",
+          "name": "Job costing"
+        },
+        "at": "2026-10-21T13:12:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": "2026-10-24",
+        "follow_up_done": true,
+        "id": 37,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 4
+  },
+  "path": "/api/deals/13/timeline",
+  "query": {},
+  "status": 200
+}

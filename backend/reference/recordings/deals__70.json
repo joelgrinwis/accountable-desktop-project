@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-01-27",
+    "created_at": "2026-01-17T10:33:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 0,
+    "id": 70,
+    "main_contact_id": 19,
+    "main_contact_name": "Ruth Adeyemi",
+    "name": "Support plan",
+    "organization_id": 19,
+    "organization_name": "Ironwood Joinery",
+    "position": -1,
+    "probability": 0,
+    "stage": "lost",
+    "updated_at": "2026-01-27T15:50:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "value": 5000
+  },
+  "path": "/api/deals/70",
+  "query": {},
+  "status": 200
+}

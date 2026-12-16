@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 49,
+        "name": "Support plan"
+      },
+      "due_date": "2026-07-23",
+      "id": 13,
+      "issue_date": "2026-06-23",
+      "issue_order": 13,
+      "number": "INV-0013",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1578688
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 49
+  },
+  "status": 200
+}

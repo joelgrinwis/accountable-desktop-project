@@ -1,0 +1,118 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 26,
+          "kind": "deal",
+          "name": "Retail stock sync"
+        },
+        "at": "2026-10-29T09:52:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Review pricing options",
+        "follow_up_date": "2026-11-09",
+        "follow_up_done": false,
+        "id": 297,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 26,
+          "kind": "deal",
+          "name": "Retail stock sync"
+        },
+        "at": "2026-10-25T16:39:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 21,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 26,
+          "kind": "deal",
+          "name": "Retail stock sync"
+        },
+        "at": "2026-10-21T10:49:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 78,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 26,
+          "kind": "deal",
+          "name": "Retail stock sync"
+        },
+        "at": "2026-10-19T11:22:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 20,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 26,
+          "kind": "deal",
+          "name": "Retail stock sync"
+        },
+        "at": "2026-10-17T13:32:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 77,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 26,
+          "kind": "deal",
+          "name": "Retail stock sync"
+        },
+        "at": "2026-10-13T16:15:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 76,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 6
+  },
+  "path": "/api/deals/26/timeline",
+  "query": {},
+  "status": 200
+}

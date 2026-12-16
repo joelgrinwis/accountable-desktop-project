@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-09-15",
+    "created_at": "2026-09-07T10:49:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 0,
+    "id": 78,
+    "main_contact_id": 20,
+    "main_contact_name": "Maya Lund",
+    "name": "Site survey",
+    "organization_id": 20,
+    "organization_name": "Foxglove Interiors",
+    "position": -9,
+    "probability": 0,
+    "stage": "lost",
+    "updated_at": "2026-09-15T15:06:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 24000
+  },
+  "path": "/api/deals/78",
+  "query": {},
+  "status": 200
+}

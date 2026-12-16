@@ -1,0 +1,100 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 25,
+          "kind": "deal",
+          "name": "Case management"
+        },
+        "at": "2026-10-26T11:22:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 19,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 25,
+          "kind": "deal",
+          "name": "Case management"
+        },
+        "at": "2026-10-19T11:58:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Budget confirmed for next quarter",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 75,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 25,
+          "kind": "deal",
+          "name": "Case management"
+        },
+        "at": "2026-10-16T14:05:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 18,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 25,
+          "kind": "deal",
+          "name": "Case management"
+        },
+        "at": "2026-10-12T14:41:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Sent updated pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 74,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 25,
+          "kind": "deal",
+          "name": "Case management"
+        },
+        "at": "2026-10-06T09:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Called about contract terms",
+        "follow_up_date": "2026-10-09",
+        "follow_up_done": true,
+        "id": 73,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 5
+  },
+  "path": "/api/deals/25/timeline",
+  "query": {},
+  "status": 200
+}

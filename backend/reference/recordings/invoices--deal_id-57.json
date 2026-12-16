@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Redwood Print\nAttn: Peter Novak\npeter.novak@redwoodprint.example",
+      "deal": {
+        "id": 57,
+        "name": "Support plan"
+      },
+      "due_date": "2026-09-27",
+      "id": 22,
+      "issue_date": "2026-08-28",
+      "issue_order": 22,
+      "number": "INV-0022",
+      "organization": {
+        "id": 24,
+        "name": "Redwood Print"
+      },
+      "owed_cents": 0,
+      "quote_id": 4,
+      "shows_as": "paid",
+      "total_cents": 3048500
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 57
+  },
+  "status": 200
+}

@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 33,
+      "deal_name": "Online store",
+      "deal_stage": "negotiation",
+      "id": 28,
+      "number": "QT-0028",
+      "organization_id": 22,
+      "organization_name": "Summit Trail Outfitters",
+      "quote_date": "2026-10-25",
+      "status": "draft",
+      "subtotal_cents": 2306000,
+      "tax_cents": 204658,
+      "total_cents": 2510658,
+      "valid_until": "2026-11-24"
+    },
+    {
+      "deal_id": 33,
+      "deal_name": "Online store",
+      "deal_stage": "negotiation",
+      "id": 19,
+      "number": "QT-0019",
+      "organization_id": 22,
+      "organization_name": "Summit Trail Outfitters",
+      "quote_date": "2026-10-19",
+      "status": "sent",
+      "subtotal_cents": 1474000,
+      "tax_cents": 130818,
+      "total_cents": 1604818,
+      "valid_until": "2026-11-18"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 33
+  },
+  "status": 200
+}

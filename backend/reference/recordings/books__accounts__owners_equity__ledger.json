@@ -1,0 +1,30 @@
+{
+  "body": {
+    "balance_cents": "4000000",
+    "key": "owners_equity",
+    "last_entry_date": "2025-11-01",
+    "lines": [
+      {
+        "balance_cents": "4000000",
+        "credit_cents": 4000000,
+        "debit_cents": 0,
+        "description": "Opening balance set",
+        "document": null,
+        "entry_date": "2025-11-01",
+        "entry_id": 157,
+        "event": "opening_balance_set",
+        "id": 314,
+        "is_reversal": false,
+        "is_reversed": false,
+        "kind": "opening_balance",
+        "link": "/settings"
+      }
+    ],
+    "name": "Owner's equity",
+    "total": 1,
+    "type": "equity"
+  },
+  "path": "/api/books/accounts/owners_equity/ledger",
+  "query": {},
+  "status": 200
+}

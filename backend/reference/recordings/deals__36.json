@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-10",
+    "created_at": "2026-10-05T16:55:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 22400,
+    "id": 36,
+    "main_contact_id": 16,
+    "main_contact_name": "Li Wei",
+    "name": "Security review",
+    "organization_id": 16,
+    "organization_name": "Marlowe Insurance",
+    "position": -7,
+    "probability": 70,
+    "stage": "negotiation",
+    "updated_at": "2026-10-23T15:46:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 32000
+  },
+  "path": "/api/deals/36",
+  "query": {},
+  "status": 200
+}

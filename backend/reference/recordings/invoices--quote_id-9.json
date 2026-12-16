@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Tallgrass Foods\nAttn: Tomás Reyes\ntomas.reyes@tallgrassfoods.example",
+      "deal": {
+        "id": 62,
+        "name": "Data clean-up"
+      },
+      "due_date": "2026-10-28",
+      "id": 27,
+      "issue_date": "2026-09-28",
+      "issue_order": 27,
+      "number": "INV-0027",
+      "organization": {
+        "id": 12,
+        "name": "Tallgrass Foods"
+      },
+      "owed_cents": 0,
+      "quote_id": 9,
+      "shows_as": "paid",
+      "total_cents": 2830750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "quote_id": 9
+  },
+  "status": 200
+}

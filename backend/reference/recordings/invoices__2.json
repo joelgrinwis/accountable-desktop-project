@@ -1,0 +1,102 @@
+{
+  "body": {
+    "bill_to": "Copperline Electric\nAttn: Carlos Vega\ncarlos.vega@copperline.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2025-12-28T15:37:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 38,
+      "name": "Service contract"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-01-27",
+    "id": 2,
+    "issue_date": "2025-12-28",
+    "issue_order": 2,
+    "issued_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "lines": [
+      {
+        "amount_cents": 960000,
+        "description": "Unlimited users at one site.",
+        "id": 4,
+        "name": "Group-wide license, per site per year",
+        "product_id": 2,
+        "quantity": 1,
+        "unit_price_cents": 960000
+      },
+      {
+        "amount_cents": 490000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 5,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 490000
+      }
+    ],
+    "number": "INV-0002",
+    "organization": {
+      "id": 21,
+      "name": "Copperline Electric"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1578688,
+    "payments": [
+      {
+        "amount_cents": 947212,
+        "created_at": "2026-01-02T14:17:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "id": 3,
+        "method": "card",
+        "paid_on": "2026-01-02",
+        "reference": null
+      },
+      {
+        "amount_cents": 631476,
+        "created_at": "2026-01-07T11:34:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "id": 4,
+        "method": "check",
+        "paid_on": "2026-01-07",
+        "reference": "Check 1113"
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1450000,
+    "tax_cents": 128688,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1578688,
+    "updated_at": "2025-12-28T16:37:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/2",
+  "query": {},
+  "status": 200
+}

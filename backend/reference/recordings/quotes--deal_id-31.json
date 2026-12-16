@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 31,
+      "deal_name": "Label printing",
+      "deal_stage": "negotiation",
+      "id": 34,
+      "number": "QT-0034",
+      "organization_id": 5,
+      "organization_name": "Quarry Lane Brewing",
+      "quote_date": "2026-10-27",
+      "status": "sent",
+      "subtotal_cents": 704195,
+      "tax_cents": 62497,
+      "total_cents": 766692,
+      "valid_until": "2026-11-26"
+    },
+    {
+      "deal_id": 31,
+      "deal_name": "Label printing",
+      "deal_stage": "negotiation",
+      "id": 23,
+      "number": "QT-0023",
+      "organization_id": 5,
+      "organization_name": "Quarry Lane Brewing",
+      "quote_date": "2026-10-23",
+      "status": "sent",
+      "subtotal_cents": 674000,
+      "tax_cents": 59818,
+      "total_cents": 733818,
+      "valid_until": "2026-11-22"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 31
+  },
+  "status": 200
+}

@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 180000,
+    "bill_date": "2026-03-10",
+    "bill_number": "SA-2211",
+    "category": "other",
+    "created_at": "2026-03-11T15:30:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "due_date": "2026-04-09",
+    "id": 31,
+    "notes": "Quarterly accounts",
+    "organization": {
+      "id": 11,
+      "name": "Stonebridge Accounting"
+    },
+    "paid_on": "2026-04-07",
+    "tax_cents": 15975,
+    "total_cents": 195975,
+    "updated_at": "2026-04-07T12:47:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/bills/31",
+  "query": {},
+  "status": 200
+}

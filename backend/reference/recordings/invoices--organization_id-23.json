@@ -1,0 +1,69 @@
+{
+  "body": [
+    {
+      "bill_to": "Alder & Finch Legal\nAttn: Yuki Tanaka\nyuki.tanaka@alderfinch.example",
+      "deal": {
+        "id": 60,
+        "name": "Reporting add-on"
+      },
+      "due_date": "2026-10-18",
+      "id": 25,
+      "issue_date": "2026-09-18",
+      "issue_order": 25,
+      "number": "INV-0025",
+      "organization": {
+        "id": 23,
+        "name": "Alder & Finch Legal"
+      },
+      "owed_cents": 0,
+      "quote_id": 7,
+      "shows_as": "paid",
+      "total_cents": 1415375
+    },
+    {
+      "bill_to": "Alder & Finch Legal\nAttn: Yuki Tanaka\nyuki.tanaka@alderfinch.example",
+      "deal": {
+        "id": 46,
+        "name": "Integration"
+      },
+      "due_date": "2026-06-22",
+      "id": 10,
+      "issue_date": "2026-05-23",
+      "issue_order": 10,
+      "number": "INV-0010",
+      "organization": {
+        "id": 23,
+        "name": "Alder & Finch Legal"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1633125
+    },
+    {
+      "bill_to": "Alder & Finch Legal\nAttn: Yuki Tanaka\nyuki.tanaka@alderfinch.example",
+      "deal": {
+        "id": 39,
+        "name": "Renewal"
+      },
+      "due_date": "2026-02-27",
+      "id": 3,
+      "issue_date": "2026-01-28",
+      "issue_order": 3,
+      "number": "INV-0003",
+      "organization": {
+        "id": 23,
+        "name": "Alder & Finch Legal"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2286375
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "organization_id": 23
+  },
+  "status": 200
+}

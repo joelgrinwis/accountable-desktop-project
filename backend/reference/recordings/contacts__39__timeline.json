@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 39,
+          "kind": "contact",
+          "name": "Jade Yates"
+        },
+        "at": "2026-06-06T15:46:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 279,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/39/timeline",
+  "query": {},
+  "status": 200
+}

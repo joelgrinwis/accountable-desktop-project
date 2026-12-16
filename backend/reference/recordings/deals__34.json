@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-14",
+    "created_at": "2026-09-28T14:21:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 47600,
+    "id": 34,
+    "main_contact_id": 6,
+    "main_contact_name": "Jonas Weber",
+    "name": "Three-year service contract",
+    "organization_id": 6,
+    "organization_name": "Kestrel Freight",
+    "position": -5,
+    "probability": 70,
+    "stage": "negotiation",
+    "updated_at": "2026-10-25T13:12:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 68000
+  },
+  "path": "/api/deals/34",
+  "query": {},
+  "status": 200
+}

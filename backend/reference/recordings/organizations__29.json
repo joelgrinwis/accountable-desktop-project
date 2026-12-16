@@ -1,0 +1,24 @@
+{
+  "body": {
+    "contacts": [],
+    "created_at": "2025-10-16T11:34:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "deals": [],
+    "id": 29,
+    "industry": "Travel",
+    "name": "Wayfarer Travel",
+    "notes": "Our travel agent, for trips to customers.",
+    "updated_at": "2026-09-30T13:08:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "website": "https://www.wayfarer.example"
+  },
+  "path": "/api/organizations/29",
+  "query": {},
+  "status": 200
+}

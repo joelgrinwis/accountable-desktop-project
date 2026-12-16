@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 22,
+      "deal_name": "Team training",
+      "deal_stage": "proposal",
+      "id": 39,
+      "number": "QT-0039",
+      "organization_id": 4,
+      "organization_name": "Northlight Dental",
+      "quote_date": "2026-10-30",
+      "status": "draft",
+      "subtotal_cents": 893000,
+      "tax_cents": 79254,
+      "total_cents": 972254,
+      "valid_until": "2026-11-29"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 4
+  },
+  "status": 200
+}

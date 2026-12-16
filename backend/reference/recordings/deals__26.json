@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-26",
+    "created_at": "2026-10-13T14:05:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 24800,
+    "id": 26,
+    "main_contact_id": 22,
+    "main_contact_name": "Nora Hale",
+    "name": "Retail stock sync",
+    "organization_id": 22,
+    "organization_name": "Summit Trail Outfitters",
+    "position": -5,
+    "probability": 40,
+    "stage": "proposal",
+    "updated_at": "2026-10-25T16:39:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 62000
+  },
+  "path": "/api/deals/26",
+  "query": {},
+  "status": 200
+}

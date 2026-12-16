@@ -1,0 +1,69 @@
+{
+  "body": [
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 66,
+        "name": "Pilot program"
+      },
+      "due_date": "2026-11-19",
+      "id": 31,
+      "issue_date": "2026-10-20",
+      "issue_order": 31,
+      "number": "INV-0031",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 1524250,
+      "quote_id": 13,
+      "shows_as": "issued",
+      "total_cents": 1524250
+    },
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 49,
+        "name": "Support plan"
+      },
+      "due_date": "2026-07-23",
+      "id": 13,
+      "issue_date": "2026-06-23",
+      "issue_order": 13,
+      "number": "INV-0013",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1578688
+    },
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 41,
+        "name": "Reporting add-on"
+      },
+      "due_date": "2026-03-30",
+      "id": 5,
+      "issue_date": "2026-02-28",
+      "issue_order": 5,
+      "number": "INV-0005",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1742000
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "organization_id": 20
+  },
+  "status": 200
+}

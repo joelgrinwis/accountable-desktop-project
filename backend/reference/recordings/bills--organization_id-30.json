@@ -1,0 +1,169 @@
+{
+  "body": [
+    {
+      "amount_cents": 150000,
+      "bill_date": "2025-11-20",
+      "bill_number": "SB-1290",
+      "category": "marketing",
+      "due_date": "2025-12-20",
+      "id": 5,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2025-12-14",
+      "tax_cents": 0,
+      "total_cents": 150000
+    },
+    {
+      "amount_cents": 175000,
+      "bill_date": "2025-12-20",
+      "bill_number": "SB-1291",
+      "category": "marketing",
+      "due_date": "2026-01-19",
+      "id": 12,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-01-16",
+      "tax_cents": 0,
+      "total_cents": 175000
+    },
+    {
+      "amount_cents": 210000,
+      "bill_date": "2026-01-20",
+      "bill_number": "SB-1292",
+      "category": "marketing",
+      "due_date": "2026-02-19",
+      "id": 18,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-02-15",
+      "tax_cents": 0,
+      "total_cents": 210000
+    },
+    {
+      "amount_cents": 185000,
+      "bill_date": "2026-02-20",
+      "bill_number": "SB-1293",
+      "category": "marketing",
+      "due_date": "2026-03-22",
+      "id": 24,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-03-17",
+      "tax_cents": 0,
+      "total_cents": 185000
+    },
+    {
+      "amount_cents": 240000,
+      "bill_date": "2026-04-20",
+      "bill_number": "SB-1294",
+      "category": "marketing",
+      "due_date": "2026-05-20",
+      "id": 39,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-05-15",
+      "tax_cents": 0,
+      "total_cents": 240000
+    },
+    {
+      "amount_cents": 300000,
+      "bill_date": "2026-05-20",
+      "bill_number": "SB-1295",
+      "category": "marketing",
+      "due_date": "2026-06-19",
+      "id": 46,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-06-17",
+      "tax_cents": 0,
+      "total_cents": 300000
+    },
+    {
+      "amount_cents": 265000,
+      "bill_date": "2026-06-20",
+      "bill_number": "SB-1296",
+      "category": "marketing",
+      "due_date": "2026-07-20",
+      "id": 54,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-07-15",
+      "tax_cents": 0,
+      "total_cents": 265000
+    },
+    {
+      "amount_cents": 1250000,
+      "bill_date": "2026-07-13",
+      "bill_number": "SB-1297",
+      "category": "marketing",
+      "due_date": "2026-08-12",
+      "id": 61,
+      "notes": "Stand at the trade show",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": null,
+      "tax_cents": 110938,
+      "total_cents": 1360938
+    },
+    {
+      "amount_cents": 225000,
+      "bill_date": "2026-07-20",
+      "bill_number": "SB-1298",
+      "category": "marketing",
+      "due_date": "2026-08-19",
+      "id": 63,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": "2026-08-15",
+      "tax_cents": 0,
+      "total_cents": 225000
+    },
+    {
+      "amount_cents": 195000,
+      "bill_date": "2026-09-25",
+      "bill_number": "SB-1299",
+      "category": "marketing",
+      "due_date": "2026-10-25",
+      "id": 78,
+      "notes": "Online ads",
+      "organization": {
+        "id": 30,
+        "name": "Signalbox Marketing"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 195000
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 30
+  },
+  "status": 200
+}

@@ -1,0 +1,15 @@
+{
+  "body": {
+    "contacts": 3,
+    "deals": 5,
+    "held_by": [
+      {
+        "count": 2,
+        "noun": "invoice"
+      }
+    ]
+  },
+  "path": "/api/organizations/12/delete-impact",
+  "query": {},
+  "status": 200
+}

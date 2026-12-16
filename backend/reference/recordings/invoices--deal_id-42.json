@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 42,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-04-22",
+      "id": 6,
+      "issue_date": "2026-03-23",
+      "issue_order": 6,
+      "number": "INV-0006",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1306500
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 42
+  },
+  "status": 200
+}

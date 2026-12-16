@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 857500,
+    "bill_date": "2026-09-28",
+    "bill_number": "FD-0328",
+    "category": "contractors",
+    "created_at": "2026-09-29T15:06:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "due_date": "2026-10-28",
+    "id": 79,
+    "notes": "Development work, billed by the hour",
+    "organization": {
+      "id": 28,
+      "name": "Fieldstone Development"
+    },
+    "paid_on": "2026-10-23",
+    "tax_cents": 0,
+    "total_cents": 857500,
+    "updated_at": "2026-10-23T12:23:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/bills/79",
+  "query": {},
+  "status": 200
+}

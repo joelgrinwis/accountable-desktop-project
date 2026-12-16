@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-28T15:42:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deal": {
+      "id": 24,
+      "name": "Press line monitoring",
+      "stage": "proposal"
+    },
+    "decided_on": null,
+    "id": 35,
+    "lines": [
+      {
+        "amount_cents": 3207600,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 102,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 720,
+        "unit_price_cents": 4455
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 103,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 104,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125000
+      }
+    ],
+    "number": "QT-0035",
+    "prepared_for": {
+      "contact": "Peter Novak",
+      "email": "peter.novak@redwoodprint.example",
+      "organization": "Redwood Print"
+    },
+    "quote_date": "2026-10-28",
+    "sent_on": "2026-10-28",
+    "status": "sent",
+    "subtotal_cents": 3782600,
+    "tax_cents": 335706,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 4118306,
+    "updated_at": "2026-10-28T17:42:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "valid_until": "2026-11-27"
+  },
+  "path": "/api/quotes/35",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-19",
+    "created_at": "2026-10-17T15:58:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 4400,
+    "id": 15,
+    "main_contact_id": 17,
+    "main_contact_name": "Leo Marsh",
+    "name": "Member app",
+    "organization_id": 17,
+    "organization_name": "Pennant Sports Club",
+    "position": -3,
+    "probability": 20,
+    "stage": "qualified",
+    "updated_at": "2026-10-27T12:15:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 22000
+  },
+  "path": "/api/deals/15",
+  "query": {},
+  "status": 200
+}

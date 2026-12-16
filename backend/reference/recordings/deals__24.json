@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-10-22",
+    "created_at": "2026-10-09T12:31:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 18400,
+    "id": 24,
+    "main_contact_id": 24,
+    "main_contact_name": "Peter Novak",
+    "name": "Press line monitoring",
+    "organization_id": 24,
+    "organization_name": "Redwood Print",
+    "position": -3,
+    "probability": 40,
+    "stage": "proposal",
+    "updated_at": "2026-10-27T14:05:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 46000
+  },
+  "path": "/api/deals/24",
+  "query": {},
+  "status": 200
+}

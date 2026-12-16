@@ -1,0 +1,134 @@
+{
+  "body": {
+    "contacts": {
+      "count": 63,
+      "results": [
+        {
+          "id": 11,
+          "name": "Aisha Rahman",
+          "organization_name": "Stonebridge Accounting"
+        },
+        {
+          "id": 25,
+          "name": "Alice Abbott",
+          "organization_name": "Harbor & Pine"
+        },
+        {
+          "id": 51,
+          "name": "Alice Hayes",
+          "organization_name": "Cobalt Ridge Roofing"
+        },
+        {
+          "id": 15,
+          "name": "Ana Costa",
+          "organization_name": "Brightwater Solar"
+        },
+        {
+          "id": 26,
+          "name": "Andre Hayes",
+          "organization_name": "Lantern Hotels"
+        }
+      ]
+    },
+    "deals": {
+      "count": 63,
+      "results": [
+        {
+          "id": 11,
+          "name": "Annual support plan",
+          "organization_name": "Harbor & Pine",
+          "stage": "new"
+        },
+        {
+          "id": 3,
+          "name": "Brand refresh",
+          "organization_name": "Saltmarsh Studio",
+          "stage": "new"
+        },
+        {
+          "id": 14,
+          "name": "Campus network upgrade",
+          "organization_name": "Willow Creek Schools",
+          "stage": "qualified"
+        },
+        {
+          "id": 25,
+          "name": "Case management",
+          "organization_name": "Alder & Finch Legal",
+          "stage": "proposal"
+        },
+        {
+          "id": 16,
+          "name": "Claims workflow",
+          "organization_name": "Marlowe Insurance",
+          "stage": "qualified"
+        }
+      ]
+    },
+    "organizations": {
+      "count": 22,
+      "results": [
+        {
+          "id": 23,
+          "industry": "Professional services",
+          "name": "Alder & Finch Legal"
+        },
+        {
+          "id": 8,
+          "industry": "Food and drink",
+          "name": "Bluebird Bakery"
+        },
+        {
+          "id": 15,
+          "industry": "Energy",
+          "name": "Brightwater Solar"
+        },
+        {
+          "id": 3,
+          "industry": "Construction",
+          "name": "Cobalt Ridge Roofing"
+        },
+        {
+          "id": 7,
+          "industry": "Healthcare",
+          "name": "Fernhill Veterinary"
+        }
+      ]
+    },
+    "products": {
+      "count": 9,
+      "results": [
+        {
+          "id": 4,
+          "name": "Annual support plan",
+          "unit_price_cents": 360000
+        },
+        {
+          "id": 8,
+          "name": "Data migration, per system",
+          "unit_price_cents": 450000
+        },
+        {
+          "id": 3,
+          "name": "Extra user seat, per month",
+          "unit_price_cents": 4950
+        },
+        {
+          "id": 2,
+          "name": "Group-wide license, per site per year",
+          "unit_price_cents": 960000
+        },
+        {
+          "id": 5,
+          "name": "Premium support plan",
+          "unit_price_cents": 780000
+        }
+      ]
+    }
+  },
+  "path": "/api/search",
+  "query": {
+    "q": "a"
+  },
+  "status": 200
+}

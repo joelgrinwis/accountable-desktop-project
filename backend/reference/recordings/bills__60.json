@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 790000,
+    "bill_date": "2026-07-13",
+    "bill_number": "IJ-5530",
+    "category": "office",
+    "created_at": "2026-07-14T16:43:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-08-12",
+    "id": 60,
+    "notes": "Desks and shelving for the office",
+    "organization": {
+      "id": 19,
+      "name": "Ironwood Joinery"
+    },
+    "paid_on": "2026-08-06",
+    "tax_cents": 70113,
+    "total_cents": 860113,
+    "updated_at": "2026-08-06T13:00:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/60",
+  "query": {},
+  "status": 200
+}

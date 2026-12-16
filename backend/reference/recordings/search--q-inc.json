@@ -1,0 +1,31 @@
+{
+  "body": {
+    "contacts": {
+      "count": 0,
+      "results": []
+    },
+    "deals": {
+      "count": 0,
+      "results": []
+    },
+    "organizations": {
+      "count": 1,
+      "results": [
+        {
+          "id": 23,
+          "industry": "Professional services",
+          "name": "Alder & Finch Legal"
+        }
+      ]
+    },
+    "products": {
+      "count": 0,
+      "results": []
+    }
+  },
+  "path": "/api/search",
+  "query": {
+    "q": "inc"
+  },
+  "status": 200
+}

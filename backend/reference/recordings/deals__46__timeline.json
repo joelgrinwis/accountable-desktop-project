@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 46,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-23T14:53:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 89,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 46,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-17T09:36:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 88,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 46,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-15T14:49:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 138,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 46,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-11T12:19:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 87,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 46,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-07T09:32:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent a summary of the meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 137,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 46,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-05T15:02:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 86,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 46,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-04-29T12:15:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": "2026-05-02",
+        "follow_up_done": true,
+        "id": 136,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/46/timeline",
+  "query": {},
+  "status": 200
+}

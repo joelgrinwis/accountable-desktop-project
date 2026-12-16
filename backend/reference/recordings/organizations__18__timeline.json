@@ -1,0 +1,118 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 14,
+          "kind": "deal",
+          "name": "Campus network upgrade"
+        },
+        "at": "2026-10-28T15:58:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 3,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 14,
+          "kind": "deal",
+          "name": "Campus network upgrade"
+        },
+        "at": "2026-10-25T14:37:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 42,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 14,
+          "kind": "deal",
+          "name": "Campus network upgrade"
+        },
+        "at": "2026-10-22T09:20:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent a summary of the meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 41,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 14,
+          "kind": "deal",
+          "name": "Campus network upgrade"
+        },
+        "at": "2026-10-19T12:03:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 40,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 42,
+          "kind": "contact",
+          "name": "Liam Thorne"
+        },
+        "at": "2026-05-16T14:37:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 282,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 18,
+          "kind": "contact",
+          "name": "Fatima Haddad"
+        },
+        "at": "2026-05-04T14:49:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 258,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "total": 6
+  },
+  "path": "/api/organizations/18/timeline",
+  "query": {},
+  "status": 200
+}

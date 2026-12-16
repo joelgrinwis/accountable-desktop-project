@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-10-28",
+    "created_at": "2026-10-06T12:47:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 12600,
+    "id": 32,
+    "main_contact_id": 11,
+    "main_contact_name": "Aisha Rahman",
+    "name": "Data migration",
+    "organization_id": 11,
+    "organization_name": "Stonebridge Accounting",
+    "position": -3,
+    "probability": 70,
+    "stage": "negotiation",
+    "updated_at": "2026-10-27T11:38:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 18000
+  },
+  "path": "/api/deals/32",
+  "query": {},
+  "status": 200
+}

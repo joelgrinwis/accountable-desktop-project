@@ -1,0 +1,72 @@
+{
+  "body": {
+    "contacts": [
+      {
+        "id": 21,
+        "job_title": "Operations Manager",
+        "name": "Carlos Vega",
+        "status": "customer"
+      },
+      {
+        "id": 69,
+        "job_title": "Operations Lead",
+        "name": "Mina Ito",
+        "status": "qualified"
+      },
+      {
+        "id": 45,
+        "job_title": "Office Manager",
+        "name": "Nadia Park",
+        "status": "qualified"
+      }
+    ],
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "deals": [
+      {
+        "close_date": "2026-12-01",
+        "id": 28,
+        "name": "Network refresh",
+        "stage": "proposal",
+        "value": 84000
+      },
+      {
+        "close_date": "2026-08-18",
+        "id": 55,
+        "name": "Renewal",
+        "stage": "won",
+        "value": 11000
+      },
+      {
+        "close_date": "2026-04-23",
+        "id": 44,
+        "name": "Site survey",
+        "stage": "won",
+        "value": 13000
+      },
+      {
+        "close_date": "2025-12-28",
+        "id": 38,
+        "name": "Service contract",
+        "stage": "won",
+        "value": 14500
+      }
+    ],
+    "id": 21,
+    "industry": "Construction",
+    "name": "Copperline Electric",
+    "notes": "Electrical contractor.",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "website": "https://www.copperline.example"
+  },
+  "path": "/api/organizations/21",
+  "query": {},
+  "status": 200
+}

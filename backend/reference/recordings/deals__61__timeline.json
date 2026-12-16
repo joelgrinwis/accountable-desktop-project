@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 61,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-09-23T09:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 149,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 61,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-09-17T12:51:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 148,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 61,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-09-15T15:34:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 183,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 61,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-09-11T15:34:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 147,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 61,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-09-07T10:17:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 182,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 61,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-09-05T10:17:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 146,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 61,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-08-30T13:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": "2026-09-02",
+        "follow_up_done": true,
+        "id": 181,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/61/timeline",
+  "query": {},
+  "status": 200
+}

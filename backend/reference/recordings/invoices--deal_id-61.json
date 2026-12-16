@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Bluebird Bakery\nAttn: Ines Moreau\nines.moreau@bluebirdbakery.example",
+      "deal": {
+        "id": 61,
+        "name": "Service contract"
+      },
+      "due_date": "2026-10-23",
+      "id": 26,
+      "issue_date": "2026-09-23",
+      "issue_order": 26,
+      "number": "INV-0026",
+      "organization": {
+        "id": 8,
+        "name": "Bluebird Bakery"
+      },
+      "owed_cents": 1959750,
+      "quote_id": 8,
+      "shows_as": "overdue",
+      "total_cents": 1959750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 61
+  },
+  "status": 200
+}

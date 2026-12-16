@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-08-28",
+    "created_at": "2026-07-31T13:32:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 0,
+    "id": 77,
+    "main_contact_id": 13,
+    "main_contact_name": "Daniel Osei",
+    "name": "Data clean-up",
+    "organization_id": 13,
+    "organization_name": "Greyfriars Property",
+    "position": -8,
+    "probability": 0,
+    "stage": "lost",
+    "updated_at": "2026-08-28T09:40:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 22000
+  },
+  "path": "/api/deals/77",
+  "query": {},
+  "status": 200
+}
