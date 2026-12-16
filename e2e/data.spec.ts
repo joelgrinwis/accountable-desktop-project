@@ -5,7 +5,10 @@ import { answerDialogsWith, chooseFromMenu, shownDialogs } from "./desktop";
 import { expect, restartApp, test } from "./fixtures";
 import {
   SIGNED_IN,
+  addLinkedDeal,
   addOrganization,
+  isoDay,
+  startInvoice,
   card,
   cardOrder,
   chooseInPicker,
@@ -306,3 +309,33 @@ async function addFirstProduct(page: Page, button: string) {
   await page.getByPlaceholder("Search products").fill("First product");
   await page.getByRole("option", { name: /^First product/ }).click();
 }
+
+test("a page with changes not saved asks before it is left, and Stay keeps it", async ({ app, page, request }) => {
+  await app.electron.evaluate(({ dialog }) => {
+    const asked: { message: string; buttons: string[] }[] = [];
+    (globalThis as unknown as { __asked: typeof asked }).__asked = asked;
+    dialog.showMessageBoxSync = ((...given: unknown[]) => {
+      asked.push(given.find((each) => typeof each === "object" && each !== null && "message" in each) as never);
+      return 1;
+    }) as typeof dialog.showMessageBoxSync;
+  });
+  const { deal } = await addLinkedDeal(request, "Unsaved", { stage: "won", close_date: isoDay() });
+  const draft = await startInvoice(request, deal.id);
+  await page.goto(`/invoices/${draft.id}`);
+  await page.getByRole("textbox", { name: "Bill to" }).fill("Not saved yet");
+
+  void page.reload().catch(() => undefined);
+  await expect
+    .poll(() => app.electron.evaluate(() => (globalThis as unknown as { __asked: unknown[] }).__asked.length))
+    .toBe(1);
+  const [question] = await app.electron.evaluate(
+    () => (globalThis as unknown as { __asked: { message: string; buttons: string[] }[] }).__asked,
+  );
+  expect(question).toMatchObject({ message: "Leave this page?", buttons: ["Leave", "Stay"] });
+  await expect(page.getByRole("textbox", { name: "Bill to" })).toHaveValue("Not saved yet");
+
+  // Left as it is, the page would stay open when the test ends.
+  await app.electron.evaluate(({ dialog }) => {
+    dialog.showMessageBoxSync = (() => 0) as typeof dialog.showMessageBoxSync;
+  });
+});
