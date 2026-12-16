@@ -15,9 +15,9 @@ export type CashItem = {
 };
 
 export function moved(database: Database, since: string): Day[] {
-  return rows<{ paid_on: string; cents: number; count: number }>(
+  return rows<{ paid_on: string; cents: string; count: number }>(
     database,
-    "SELECT paid_on, SUM(amount_cents) AS cents, COUNT(*) AS count FROM payments WHERE paid_on >= ? GROUP BY paid_on",
+    "SELECT paid_on, CAST(SUM(amount_cents) AS TEXT) AS cents, COUNT(*) AS count FROM payments WHERE paid_on >= ? GROUP BY paid_on",
     since,
   ).map((row) => ({ on: row.paid_on, cents: BigInt(row.cents), count: row.count }));
 }

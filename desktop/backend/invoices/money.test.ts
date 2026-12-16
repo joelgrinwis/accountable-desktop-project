@@ -143,3 +143,12 @@ describe("money", () => {
     expect((await t.get(MONEY)).status).toBe(200);
   });
 });
+
+describe("cash moved", () => {
+  it("test_a_days_payments_past_what_a_number_holds_are_summed_exactly", async () => {
+    const { moved } = await import("./cash.js");
+    const { t, deal } = setup();
+    for (let n = 0; n < 46; n++) t.make.payment(issued(t, deal, MAX_TOTAL_CENTS, late(10)), MAX_TOTAL_CENTS, TODAY);
+    expect(moved(t.database, TODAY)).toEqual([{ on: TODAY, cents: BigInt(MAX_TOTAL_CENTS) * 46n, count: 46 }]);
+  });
+});
