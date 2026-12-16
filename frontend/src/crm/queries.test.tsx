@@ -1,17 +1,13 @@
-import { QueryClient, QueryClientProvider, useQueryClient, type InfiniteData } from "@tanstack/react-query";
-import { act, render, renderHook, screen, waitFor } from "@testing-library/react";
+import { QueryClient, QueryClientProvider, type InfiniteData } from "@tanstack/react-query";
+import { act, renderHook, waitFor } from "@testing-library/react";
 import type { ReactNode } from "react";
 import { toast } from "sonner";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { SignedIn } from "../components/SignIn";
 import { queryDefaults } from "../lib/queryDefaults";
-import { signOut } from "../lib/session";
-import { META, mockApi, startSignedIn, user, type Call } from "../test-utils";
+import { META, mockApi, type Call } from "../test-utils";
 import {
   useDashboard,
-  useDeals,
-  useMeta,
   useMoveDeal,
   useTickFollowUp,
   type Dashboard,
@@ -19,13 +15,6 @@ import {
   type Stage,
   type Timeline,
 } from "./queries";
-
-const supabase = await vi.hoisted(async () => (await import("../test-supabase")).fakeSupabase());
-
-vi.mock("@supabase/supabase-js", async (original) => ({
-  ...(await original<typeof import("@supabase/supabase-js")>()),
-  createClient: () => supabase.client,
-}));
 
 function deal(id: number, stage: Stage = "new"): Deal {
   return {
@@ -243,117 +232,6 @@ describe("a move still finishing after the board has gone", () => {
   });
 });
 
-describe("a move still on its way when its session ends", () => {
-  type Reply = { status: number; body: unknown };
-
-  function answer({ status, body }: Reply) {
-    return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
-  }
-
-  /** The local copy, showing everyone whatever deals the test sets, and holding each move's reply until it's sent. */
-  function standInBackend() {
-    const backend = { deals: [] as Deal[], replyToMove: new Map<number, (reply: Reply) => void>() };
-    vi.stubGlobal("fetch", async (url: string, init: RequestInit = {}) => {
-      const path = url.replace(/^\/api/, "");
-      const move = /^\/deals\/(\d+)\/move$/.exec(path);
-      if (move && init.method === "POST") {
-        return new Promise<Response>((resolve) =>
-          backend.replyToMove.set(Number(move[1]), (reply) => resolve(answer(reply))),
-        );
-      }
-      const replies: Record<string, unknown> = { "/meta": META, "/deals": backend.deals, "/local/teammates": [] };
-      return answer(path in replies ? { status: 200, body: replies[path] } : { status: 404, body: {} });
-    });
-    return backend;
-  }
-
-  /** Each session's own cache, in the order the sessions began. */
-  const caches = new Set<QueryClient>();
-
-  function Board() {
-    caches.add(useQueryClient());
-    useMeta();
-    const deals = useDeals();
-    const move = useMoveDeal();
-    if (!deals.data) return <p>Loading the deals</p>;
-    return (
-      <>
-        <p data-testid="deals">{deals.data.map((item) => `${item.name}: ${item.stage}`).join(", ")}</p>
-        {deals.data.map((item) => (
-          <button key={item.id} onClick={() => move.mutate({ dealId: item.id, stage: "won", beforeDealId: null })}>
-            Win {item.name}
-          </button>
-        ))}
-      </>
-    );
-  }
-
-  function shown() {
-    return screen.getByTestId("deals").textContent;
-  }
-
-  /** Alex wins a deal and signs out before the reply comes, and Dana signs in and sees her own deals. */
-  async function changeHandsDuringAMove() {
-    caches.clear();
-    const backend = standInBackend();
-    backend.deals = [deal(1), deal(2)];
-    startSignedIn("alex-token");
-    render(
-      <SignedIn>
-        <Board />
-      </SignedIn>,
-    );
-    await user().click(await screen.findByRole("button", { name: "Win Deal 1" }));
-    expect(shown()).toContain("Deal 1: won");
-
-    await act(() => signOut());
-    backend.deals = [deal(3)];
-    act(() => startSignedIn("dana-token"));
-    await waitFor(() => expect(shown()).toBe("Deal 3: new"));
-    return backend;
-  }
-
-  /**
-   * Waits for the move's handlers to finish in Alex's cache, which marks the move done
-   * only after they've run, and then for anything they changed to show.
-   */
-  async function settle() {
-    const [alexs] = caches;
-    await waitFor(() => expect(alexs.isMutating()).toBe(0));
-    await act(() => new Promise((resolve) => setTimeout(resolve, 0)));
-  }
-
-  it("leaves the next person's deals alone when it goes through, and says nothing to them", async () => {
-    const success = vi.spyOn(toast, "success");
-    const backend = await changeHandsDuringAMove();
-
-    act(() => backend.replyToMove.get(1)!({ status: 200, body: moved(1, "won") }));
-    await settle();
-
-    expect(shown()).toBe("Deal 3: new");
-    expect(success).not.toHaveBeenCalled();
-  });
-
-  it("leaves the next person's deals alone when it fails, and says nothing to them", async () => {
-    const failure = vi.spyOn(toast, "error");
-    const backend = await changeHandsDuringAMove();
-
-    act(() => backend.replyToMove.get(1)!({ status: 500, body: { detail: "Something went wrong." } }));
-    await settle();
-
-    expect(shown()).toBe("Deal 3: new");
-    expect(failure).not.toHaveBeenCalled();
-  });
-
-  it("leaves the next person's own moves alone", async () => {
-    await changeHandsDuringAMove();
-
-    await user().click(screen.getByRole("button", { name: "Win Deal 3" }));
-
-    expect(shown()).toBe("Deal 3: won");
-  });
-});
-
 describe("ticks", () => {
   function pages(done = false): InfiniteData<Timeline> {
     const entry = (id: number) => ({
@@ -506,16 +384,8 @@ describe("what a failed tick says", () => {
     return failure.mock.calls[0][0];
   }
 
-  it("says to check Accountable is running in the local copy", async () => {
+  it("says to check Accountable is running", async () => {
     expect(await failedTick(useTickFollowUp)).toBe("Couldn't save that. Check that Accountable is still running.");
-  });
-
-  it("says to check the internet in the shared app", async () => {
-    vi.resetModules();
-    vi.stubEnv("VITE_SUPABASE_URL", "https://team.supabase.co");
-    vi.stubEnv("VITE_SUPABASE_PUBLISHABLE_KEY", "sb_publishable_test");
-    const shared = await import("./queries");
-    expect(await failedTick(shared.useTickFollowUp)).toBe("Couldn't save that. Check your internet connection.");
   });
 });
 

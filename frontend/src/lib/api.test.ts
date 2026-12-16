@@ -1,18 +1,8 @@
 import { QueryClient, onlineManager } from "@tanstack/react-query";
-import { act, renderHook } from "@testing-library/react";
 import { afterEach, describe, expect, it, vi } from "vitest";
 
-import { startSignedIn } from "../test-utils";
 import { ApiError, CONNECTION_MESSAGE, api, download, fetchFile, isConnectionLost, onReconnect } from "./api";
 import { queryDefaults } from "./queryDefaults";
-import { SESSION_KEY, signInWithToken, signOut, useSession } from "./session";
-
-const supabase = await vi.hoisted(async () => (await import("../test-supabase")).fakeSupabase());
-
-vi.mock("@supabase/supabase-js", async (original) => ({
-  ...(await original<typeof import("@supabase/supabase-js")>()),
-  createClient: () => supabase.client,
-}));
 
 function reply(status: number, body?: unknown, contentType = "application/json") {
   return new Response(body === undefined ? null : JSON.stringify(body), {
@@ -119,76 +109,6 @@ describe("api", () => {
   });
 });
 
-describe("signing in", () => {
-  it("sends the token with every request", async () => {
-    startSignedIn("abc");
-    const fetchMock = stubFetch();
-    await api("/deals");
-    await api("/organizations", { method: "POST", body: { name: "Acme" } });
-    expect(fetchMock.mock.calls.map(([, init]) => init.headers)).toEqual([
-      { Authorization: "Bearer abc" },
-      { Authorization: "Bearer abc", "Content-Type": "application/json" },
-    ]);
-  });
-
-  it("reads the token as each request goes, so another tab's sign-out shows on the next", async () => {
-    startSignedIn("abc");
-    const fetchMock = stubFetch();
-    await api("/deals");
-    localStorage.removeItem(SESSION_KEY);
-    await api("/deals");
-    expect(fetchMock.mock.calls[1][1].headers).toEqual({});
-  });
-
-  it("sends the token even when storage couldn't keep it", async () => {
-    vi.spyOn(Storage.prototype, "setItem").mockImplementation(() => {
-      throw new DOMException("The quota has been exceeded.", "QuotaExceededError");
-    });
-    const { result } = renderHook(useSession);
-    act(() => signInWithToken("unsaved"));
-    const fetchMock = stubFetch();
-
-    await api("/deals");
-
-    expect(result.current.status).toBe("signed-in");
-    expect(fetchMock.mock.calls[0][1].headers).toEqual({ Authorization: "Bearer unsaved" });
-  });
-
-  it("ends the session when the backend refuses the token", async () => {
-    startSignedIn("expired");
-    const { result } = renderHook(useSession);
-    stubFetch(401, { detail: "Sign in to use Accountable." });
-
-    const error = await act(() => failure("/deals"));
-
-    expect(error.kind).toBe("signed-out");
-    expect(result.current).toEqual({ status: "signed-out", message: "Your session has ended. Sign in again." });
-    expect(localStorage.getItem(SESSION_KEY)).toBeNull();
-  });
-
-  it("leaves a newer session alone when a refusal from before it arrives late", async () => {
-    startSignedIn("old-token");
-    const { result } = renderHook(useSession);
-    let refuse = () => {};
-    vi.stubGlobal(
-      "fetch",
-      () => new Promise<Response>((resolve) => (refuse = () => resolve(reply(401, { detail: "Expired" })))),
-    );
-    const late = failure("/deals");
-
-    await act(() => signOut());
-    act(() => signInWithToken("new-token"));
-    await act(async () => {
-      refuse();
-      await late;
-    });
-
-    expect((await late).kind).toBe("signed-out");
-    expect(result.current.status).toBe("signed-in");
-    expect(localStorage.getItem(SESSION_KEY)).toBe("new-token");
-  });
-});
-
 describe("downloading a file", () => {
   function stubFileUrls() {
     const made = vi.fn<(file: Blob) => string>(() => "blob:the-file");
@@ -197,8 +117,7 @@ describe("downloading a file", () => {
     return { made, released };
   }
 
-  it("saves the reply under the name given, with the token sent as for any request", async () => {
-    startSignedIn("abc");
+  it("saves the reply under the name given", async () => {
     const fetchMock = vi.fn<(url: string, init: RequestInit) => Promise<Response>>(
       async () => new Response("%PDF-1.7", { status: 200, headers: { "content-type": "application/pdf" } }),
     );
@@ -213,7 +132,7 @@ describe("downloading a file", () => {
     try {
       await download("/quotes/3/pdf", "QT-0003.pdf");
       expect(fetchMock.mock.calls).toEqual([["/api/quotes/3/pdf", expect.objectContaining({ method: "GET" })]]);
-      expect(fetchMock.mock.calls[0][1].headers).toEqual({ Authorization: "Bearer abc" });
+      expect(fetchMock.mock.calls[0][1].headers).toEqual({});
       expect(await made.mock.calls[0][0].text()).toBe("%PDF-1.7");
       expect(clicked).toEqual([{ href: "blob:the-file", download: "QT-0003.pdf" }]);
       expect(released).not.toHaveBeenCalled();
@@ -240,15 +159,14 @@ describe("downloading a file", () => {
 });
 
 describe("fetching a file", () => {
-  it("sends the token and gives the file's bytes and type", async () => {
-    startSignedIn("abc");
+  it("gives the file's bytes and type", async () => {
     const fetchMock = vi.fn<(url: string, init: RequestInit) => Promise<Response>>(
       async () => new Response("PNG bytes", { status: 200, headers: { "content-type": "image/png" } }),
     );
     vi.stubGlobal("fetch", fetchMock);
     const file = await fetchFile("/settings/logo");
     expect(fetchMock.mock.calls[0][0]).toBe("/api/settings/logo");
-    expect(fetchMock.mock.calls[0][1].headers).toEqual({ Authorization: "Bearer abc" });
+    expect(fetchMock.mock.calls[0][1].headers).toEqual({});
     expect(await file.text()).toBe("PNG bytes");
     expect(file.type).toBe("image/png");
   });
@@ -265,16 +183,8 @@ describe("fetching a file", () => {
 });
 
 describe("the connection message", () => {
-  it("says to check Accountable is running in the local copy", () => {
+  it("says to check Accountable is running", () => {
     expect(CONNECTION_MESSAGE).toBe("Can't reach Accountable. Check that it's still running.");
-  });
-
-  it("says to check the internet in the shared app", async () => {
-    vi.resetModules();
-    vi.stubEnv("VITE_SUPABASE_URL", "https://team.supabase.co");
-    vi.stubEnv("VITE_SUPABASE_PUBLISHABLE_KEY", "sb_publishable_test");
-    const shared = await import("./api");
-    expect(shared.CONNECTION_MESSAGE).toBe("Can't reach Accountable. Check your internet connection.");
   });
 });
 

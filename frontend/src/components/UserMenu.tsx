@@ -5,7 +5,6 @@ import { useId, useState } from "react";
 import { useNavigate } from "react-router";
 
 import { api } from "../lib/api";
-import { isDesktop, signOut } from "../lib/session";
 import { THEMES, savedTheme, setTheme, type Theme } from "../lib/theme";
 
 /** The signed-in person, from GET /me. The name already falls back to the email (U8). */
@@ -46,7 +45,7 @@ function LinkGroup({ group }: { group: MenuGroup }) {
   );
 }
 
-/** The initials button at the end of the top bar, and its menu: who's signed in, the theme, the groups of links, Company settings and Sign out (N7). */
+/** The initials button at the end of the top bar, and its menu: who the user is, the theme, the groups of links, and Company settings (N7). */
 export function UserMenu({ groups }: { groups: MenuGroup[] }) {
   const me = useQuery({ queryKey: ["me"], queryFn: () => api<Me>("/me") });
   const [theme, setShownTheme] = useState(savedTheme);
@@ -57,12 +56,6 @@ export function UserMenu({ groups }: { groups: MenuGroup[] }) {
     if (!isTheme(value)) return;
     setTheme(value);
     setShownTheme(value);
-  }
-
-  function signOutHere() {
-    // The router outlives the session, so it moves too, or signing in again would reopen this page (U5).
-    void navigate("/");
-    void signOut();
   }
 
   const person = me.data;
@@ -115,11 +108,6 @@ export function UserMenu({ groups }: { groups: MenuGroup[] }) {
           <DropdownMenu.Item onSelect={() => void navigate("/settings")} className={`mt-2.5 ${ITEM}`}>
             Company settings
           </DropdownMenu.Item>
-          {!isDesktop && (
-            <DropdownMenu.Item onSelect={signOutHere} className={ITEM}>
-              Sign out
-            </DropdownMenu.Item>
-          )}
         </DropdownMenu.Content>
       </DropdownMenu.Portal>
     </DropdownMenu.Root>

@@ -1,7 +1,5 @@
 import { useSyncExternalStore } from "react";
 
-import { SESSION_ENDED, currentSession, currentToken, endSession, isSharedApp } from "./session";
-
 export type ApiErrorKind = "fields" | "missing" | "connection" | "server" | "signed-out";
 
 export class ApiError extends Error {
@@ -16,10 +14,7 @@ export class ApiError extends Error {
   }
 }
 
-/** The shared app is reached over the internet, and the local copy runs on this computer (N5). */
-export const CONNECTION_MESSAGE = isSharedApp
-  ? "Can't reach Accountable. Check your internet connection."
-  : "Can't reach Accountable. Check that it's still running.";
+export const CONNECTION_MESSAGE = "Can't reach Accountable. Check that it's still running.";
 
 let connectionLost = false;
 const listeners = new Set<() => void>();
@@ -68,20 +63,16 @@ function loseConnection(): never {
   throw new ApiError("connection", CONNECTION_MESSAGE);
 }
 
-function headersFor(token: string | null, body: unknown): Record<string, string> {
-  return {
-    ...(token === null ? {} : { Authorization: `Bearer ${token}` }),
-    ...(body === undefined ? {} : { "Content-Type": "application/json" }),
-  };
+function headersFor(body: unknown): Record<string, string> {
+  return body === undefined ? {} : { "Content-Type": "application/json" };
 }
 
 async function send(path: string, { method = "GET", body, signal }: Options): Promise<Response> {
-  const token = await currentToken();
   try {
     return await fetch(`/api${path}`, {
       method,
       signal,
-      headers: headersFor(token, body),
+      headers: headersFor(body),
       body: body === undefined ? undefined : JSON.stringify(body),
     });
   } catch (error) {
@@ -115,7 +106,6 @@ async function readErrorReply(reply: Response): Promise<ErrorReply> {
 }
 
 function errorFor(status: number, { detail, fields }: ErrorReply) {
-  if (status === 401) return new ApiError("signed-out", detail ?? SESSION_ENDED);
   if (status === 404) return new ApiError("missing", detail ?? "That record no longer exists.");
   if (status === 422) return new ApiError("fields", detail ?? "Check the form.", fields ?? {});
   return new ApiError("server", detail ?? "Something went wrong.");
@@ -123,12 +113,9 @@ function errorFor(status: number, { detail, fields }: ErrorReply) {
 
 /** The backend's reply, once it has passed the checks every reply gets, or the error it gave. */
 async function receive(path: string, options: Options): Promise<Response> {
-  const sentIn = currentSession();
   const reply = await send(path, options);
   if (isFromDevServer(reply)) loseConnection();
   setConnectionLost(false);
-  // Someone may have signed out and in again while the request was on its way (U6).
-  if (reply.status === 401 && currentSession() === sentIn) endSession(SESSION_ENDED);
   if (!reply.ok) throw errorFor(reply.status, await readErrorReply(reply));
   return reply;
 }
@@ -138,10 +125,7 @@ export async function api<T>(path: string, options: Options = {}): Promise<T> {
   return (reply.status === 204 ? undefined : await reply.json()) as T;
 }
 
-/**
- * A file the backend sends, such as the logo or a PDF. A plain link or an image's address
- * can't fetch it, because the token goes in a header, never a cookie. Its errors are api()'s.
- */
+/** A file the backend sends, such as the logo or a PDF. Its errors are api()'s. */
 export async function fetchFile(path: string): Promise<Blob> {
   const reply = await receive(path, {});
   return reply.blob();

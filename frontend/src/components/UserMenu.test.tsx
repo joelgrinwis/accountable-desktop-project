@@ -5,9 +5,8 @@ import { describe, expect, it, vi } from "vitest";
 
 import { ACCOUNTING_LINKS } from "../books/links";
 import { queryDefaults } from "../lib/queryDefaults";
-import { useSession } from "../lib/session";
 import { THEME_KEY } from "../lib/theme";
-import { mockApi, startSignedIn, user } from "../test-utils";
+import { mockApi, user } from "../test-utils";
 import { UserMenu } from "./UserMenu";
 
 const ALEX = { id: "alex", name: "Alex Rivera", email: "alex@accountable.example", initials: "AR" };
@@ -16,15 +15,10 @@ const ROBIN = { id: "robin", name: "robin@accountable.example", email: "robin@ac
 const root = document.documentElement;
 const ACCOUNTING = ["Profit and loss", "Balance sheet", "Journal", "Aged balances"];
 
-/** Where the app is and whether anyone is signed in, as the rest of the page would see them. */
+/** Where the app is, as the rest of the page would see it. */
 function Surroundings() {
   const { pathname } = useLocation();
-  const { status } = useSession();
-  return (
-    <p>
-      At {pathname}, {status}
-    </p>
-  );
+  return <p>At {pathname}</p>;
 }
 
 function openMenuAt(path = "/") {
@@ -80,17 +74,17 @@ describe("the menu button", () => {
     expect((await menuButton()).textContent).toBe("AR");
   });
 
-  it("still opens the menu, with the themes, Company settings and Sign out, when the backend can't say who's signed in", async () => {
+  it("still opens the menu, with the themes, and Company settings, when the backend can't say who the user is", async () => {
     mockApi({});
     openMenuAt();
     await user().click(screen.getByRole("button", { name: "Menu" }));
     expect(themes()).toEqual(["Light (checked)", "Dark", "System"]);
-    expect(items()).toEqual([...ACCOUNTING, "Company settings", "Sign out"]);
+    expect(items()).toEqual([...ACCOUNTING, "Company settings"]);
   });
 });
 
 describe("the menu", () => {
-  it("shows the name and email, the three themes with a check by the current one, Company settings and Sign out", async () => {
+  it("shows the name and email, the three themes with a check by the current one, and Company settings", async () => {
     mockApi({ "GET /me": ALEX });
     openMenuAt();
     await user().click(await menuButton());
@@ -100,7 +94,7 @@ describe("the menu", () => {
     expect(menu().getByText("Theme")).toBeTruthy();
     expect(within(menu().getByRole("group", { name: "Theme" })).getAllByRole("menuitemradio")).toHaveLength(3);
     expect(themes()).toEqual(["Light (checked)", "Dark", "System"]);
-    expect(items()).toEqual([...ACCOUNTING, "Company settings", "Sign out"]);
+    expect(items()).toEqual([...ACCOUNTING, "Company settings"]);
   });
 
   it("shows the email once for someone with no display name", async () => {
@@ -180,7 +174,6 @@ describe("the menu", () => {
     ["with the person", { "GET /me": ALEX }, "Menu for Alex Rivera"],
     ["without the person", {}, "Menu"],
   ])("opens the Company settings page and closes, %s", async (_case, routes, button) => {
-    startSignedIn();
     mockApi(routes);
     openMenuAt("/deals/7");
     const clicks = user();
@@ -188,7 +181,7 @@ describe("the menu", () => {
 
     await clicks.click(menu().getByRole("menuitem", { name: "Company settings" }));
 
-    expect(await screen.findByText("At /settings, signed-in")).toBeTruthy();
+    expect(await screen.findByText("At /settings")).toBeTruthy();
     expect(screen.queryByRole("menu")).toBeNull();
   });
 
@@ -219,7 +212,6 @@ describe("the menu", () => {
     ["with the person", { "GET /me": ALEX }, "Menu for Alex Rivera"],
     ["without the person", {}, "Menu"],
   ])("opens an Accounting page and closes the menu on choosing its link, %s", async (_case, routes, button) => {
-    startSignedIn();
     mockApi(routes);
     openMenuAt("/deals/7");
     const clicks = user();
@@ -227,7 +219,7 @@ describe("the menu", () => {
 
     await clicks.click(menu().getByRole("menuitem", { name: "Journal" }));
 
-    expect(await screen.findByText("At /accounting/journal, signed-in")).toBeTruthy();
+    expect(await screen.findByText("At /accounting/journal")).toBeTruthy();
     expect(screen.queryByRole("menu")).toBeNull();
   });
 
@@ -247,18 +239,5 @@ describe("the menu", () => {
 
     expect(screen.queryByRole("menu")).toBeNull();
     expect(document.activeElement).toBe(button);
-  });
-
-  it("signs out to the sign-in screen at the Dashboard's address", async () => {
-    startSignedIn();
-    mockApi({ "GET /me": ALEX });
-    openMenuAt("/deals/7");
-    expect(screen.getByText("At /deals/7, signed-in")).toBeTruthy();
-    const clicks = user();
-    await clicks.click(await menuButton());
-
-    await clicks.click(menu().getByRole("menuitem", { name: "Sign out" }));
-
-    expect(await screen.findByText("At /, signed-out")).toBeTruthy();
   });
 });

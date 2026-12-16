@@ -15,13 +15,13 @@ import { CashFlowRow } from "./cashflow/CashFlowRow";
 import { Bill } from "./bills/pages/Bill";
 import { Bills } from "./bills/pages/Bills";
 import { SettingsPage } from "./company/SettingsPage";
+import { AppCache } from "./components/AppCache";
 import { Icon } from "./components/Icon";
 import { MissingRecord } from "./components/MissingRecord";
 import { MoneySection } from "./components/MoneySection";
 import type { RecordPanel } from "./components/RecordLayout";
 import { Search } from "./components/Search";
 import { Shell, type Section } from "./components/Shell";
-import { SignedIn } from "./components/SignIn";
 import { Contact } from "./crm/pages/Contact";
 import { Dashboard, type DashboardSection } from "./crm/pages/Dashboard";
 import { Contacts } from "./crm/pages/Contacts";
@@ -149,11 +149,9 @@ export function App() {
   // index.html has already put the saved theme's mode on the page. This keeps System following the device.
   useEffect(() => applyTheme(savedTheme()), []);
 
-  // The router is made once, outside SignedIn, so signing in opens the address the app was opened at.
-  // SignedIn gives each session its own query cache.
   return (
-    <SignedIn>
+    <AppCache>
       <RouterProvider router={router} />
-    </SignedIn>
+    </AppCache>
   );
 }

@@ -4,15 +4,13 @@ import { describe, expect, it } from "vitest";
 // The app's modules load with this file, so the test's own time is starting the app.
 import "./App";
 import { cashFlowReply } from "./cashflow/test-cash-flow";
-import { META, mockApi, user } from "./test-utils";
+import { META, mockApi } from "./test-utils";
 
 describe("starting the app", () => {
-  it("puts it in the page's root element, on the sign-in screen and then the Dashboard", async () => {
+  it("puts it in the page's root element, on the Dashboard", async () => {
     mockApi({
       "GET /meta": META,
       "GET /me": { id: "alex", name: "Alex Rivera", email: "alex@accountable.example", initials: "AR" },
-      "GET /local/teammates": [{ id: "alex", name: "Alex Rivera", email: "alex@accountable.example", initials: "AR" }],
-      "POST /local/sign-in": { token: "alex-token" },
       "GET /cash-flow": cashFlowReply(),
       "GET /invoices/money": {
         owed: { cents: "0", count: 0 },
@@ -44,11 +42,6 @@ describe("starting the app", () => {
     await act(() => import("./main"));
 
     const page = within(root);
-    expect((await page.findByRole("heading", { level: 1 })).textContent).toBe("Sign in");
-    expect(page.queryByRole("navigation", { name: "Sections" })).toBeNull();
-
-    await user().click(await page.findByRole("button", { name: /^Alex Rivera/ }));
-
     expect(await page.findByRole("heading", { level: 1, name: "Dashboard" })).toBeTruthy();
     expect(page.getByRole("navigation", { name: "Sections" })).toBeTruthy();
     const bar = within(page.getByRole("banner"));

@@ -9,7 +9,7 @@ import { pageReply } from "./books/profit/test-profit";
 import { cashFlowReply, quietMonths } from "./cashflow/test-cash-flow";
 import { todayIso } from "./lib/dates";
 import { THEME_KEY } from "./lib/theme";
-import { META, mockApi, startSignedIn, user, type Call } from "./test-utils";
+import { META, mockApi, user } from "./test-utils";
 
 const SEARCH_BOX = "Search organizations, contacts, deals and products";
 const ALEX = { id: "alex", name: "Alex Rivera", email: "alex@accountable.example", initials: "AR" };
@@ -192,16 +192,12 @@ const ORGANIZATION = {
   ...WHO,
 };
 
-let calls: Call[];
-
 beforeEach(() => {
   vi.useFakeTimers({ toFake: ["Date"], now: new Date(2026, 9, 31, 12, 0) });
   // Every other read fails, which each page handles in its own way.
-  calls = mockApi({
+  mockApi({
     "GET /meta": META,
     "GET /me": ALEX,
-    "GET /local/teammates": [ALEX],
-    "POST /local/sign-in": { token: "alex-token" },
     "GET /cash-flow": NO_CASH_FLOW,
     "GET /invoices/money": NO_INVOICE_MONEY,
     "GET /bills/dashboard": NO_MONEY,
@@ -245,53 +241,19 @@ function standInDevice(dark: boolean) {
   };
 }
 
-async function signInScreen() {
-  await screen.findByRole("heading", { level: 1, name: "Sign in" });
-  return screen.findByRole("button", { name: /^Alex Rivera/ });
-}
-
-describe("the app, signed out", () => {
-  it.each(["/", "/deals/7", "/no/such/page"])(
-    "shows the sign-in screen at %s, with no top bar, and keeps the address",
-    async (path) => {
-      visit(path);
-      render(<App />);
-      await signInScreen();
-
-      expect(screen.queryByRole("banner")).toBeNull();
-      expect(screen.queryByRole("navigation", { name: "Sections" })).toBeNull();
-      expect(window.location.pathname).toBe(path);
-      // Every other route would refuse without a token.
-      expect(calls.map(({ method, path }) => `${method} ${path}`)).toEqual(["GET /local/teammates"]);
-    },
-  );
-
-  it("follows the device from the start when System is saved, before anyone signs in", async () => {
+describe("the app", () => {
+  it("follows the device from the start when System is saved", async () => {
     localStorage.setItem(THEME_KEY, "system");
     const device = standInDevice(false);
+    visit("/");
     render(<App />);
-    await signInScreen();
+    await heading();
     expect(document.documentElement.dataset.mode).toBe("light");
 
     act(() => device.turn(true));
 
     expect(document.documentElement.dataset.mode).toBe("dark");
   });
-
-  it("opens the page at that address once signed in", async () => {
-    visit("/deals");
-    render(<App />);
-
-    await user().click(await signInScreen());
-
-    expect((await heading()).textContent).toBe("Deals");
-    expect(window.location.pathname).toBe("/deals");
-    expect(topBar().getAllByRole("link")).toHaveLength(9);
-  });
-});
-
-describe("the app, signed in", () => {
-  beforeEach(() => startSignedIn());
 
   it("opens on the Dashboard, with the top bar, its search box and the menu", async () => {
     visit("/");

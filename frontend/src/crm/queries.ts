@@ -13,7 +13,6 @@ import { api } from "../lib/api";
 import { todayIso } from "../lib/dates";
 import { useNotify } from "../lib/notify";
 import { useWrite, type Authorship, type Holding, type Person } from "../lib/records";
-import { isSharedApp } from "../lib/session";
 import { useToday } from "../lib/useToday";
 import { applyMove, moveMessage, type Move } from "./deals";
 
@@ -331,10 +330,7 @@ export function useMoveDeal() {
 
 const TICK_KEY = ["tick-follow-up"];
 
-/** The shared app is reached over the internet, and the local copy runs on this computer (N5). */
-const TICK_FAILED = isSharedApp
-  ? "Couldn't save that. Check your internet connection."
-  : "Couldn't save that. Check that Accountable is still running.";
+const TICK_FAILED = "Couldn't save that. Check that Accountable is still running.";
 
 const timelines = { predicate: (query: Query) => query.queryKey[2] === "timeline" };
 
