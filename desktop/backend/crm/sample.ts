@@ -190,7 +190,7 @@ function walkDeal(
   walk.stages.slice(1).forEach((stage, index) => {
     const step = index + 1;
     const day = addDays(walk.lastStep, -gap * (steps - step));
-    changeStage(database, dealId, stage, day, moment(day, number + step));
+    changeStage(database, dealId, stage, { today: day, now: moment(day, number + step) });
   });
   return { dealId, firstDay };
 }

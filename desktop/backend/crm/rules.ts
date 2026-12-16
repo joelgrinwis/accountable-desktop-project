@@ -105,7 +105,8 @@ export function changeStage(
     stage: string;
     main_contact_id: number | null;
   };
-  if (newStage === deal.stage) return false;
+  const result: StageResult = { changed: false, closeDate: null, newCustomer: null };
+  if (newStage === deal.stage) return result;
   database
     .prepare(
       "INSERT INTO stage_changes (deal_id, from_stage, to_stage, changed_at, created_at, created_by) VALUES (?, ?, ?, ?, ?, ?)",
@@ -117,14 +118,17 @@ export function changeStage(
     updated_by: USER.id,
     updated_at: now,
   };
-  if ((CLOSED_STAGES as readonly string[]).includes(newStage)) sets.close_date = options.closeDate ?? today;
-  else if (options.closeDate) sets.close_date = options.closeDate;
+  if ((CLOSED_STAGES as readonly string[]).includes(newStage)) {
+    sets.close_date = options.closeDate ?? today;
+    result.closeDate = sets.close_date;
+  } else if (options.closeDate) sets.close_date = options.closeDate;
   if (options.toTop ?? true) sets.position = topPosition(database, newStage);
   if (options.value !== undefined && options.value !== null) sets.value = options.value;
   const names = Object.keys(sets);
   database
     .prepare(`UPDATE deals SET ${names.map((name) => `${name} = ?`).join(", ")} WHERE id = ?`)
     .run(...names.map((name) => sets[name]!), dealId);
-  if (newStage === "won") makeCustomer(database, deal.main_contact_id, now);
-  return true;
+  result.changed = true;
+  if (newStage === "won") result.newCustomer = makeCustomer(database, deal.main_contact_id, now);
+  return result;
 }
