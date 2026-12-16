@@ -28,9 +28,7 @@ const PENDING: string[] = [];
  * one of these may differ for now. The area that brings the data takes its entry out, and the test for the
  * entry fails once nothing differs any more, so none stays by mistake.
  */
-const WAITING_FOR_OTHER_AREAS: { pattern: RegExp; waitingFor: string }[] = [
-  { pattern: /^\/api\/cash-flow(\/expected)?$/, waitingFor: "the CRM's likely deals in the cash flow" },
-];
+const WAITING_FOR_OTHER_AREAS: { pattern: RegExp; waitingFor: string }[] = [];
 const waitingFor = (url: string) => WAITING_FOR_OTHER_AREAS.find(({ pattern }) => pattern.test(url));
 
 type Recording = { path: string; query: Record<string, string>; status: number; body: unknown };

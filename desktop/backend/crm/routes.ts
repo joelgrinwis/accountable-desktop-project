@@ -1,4 +1,6 @@
 import { ok, type Router } from "../http.js";
+import { registerCash } from "../registry.js";
+import { CRM_CASH } from "./cash.js";
 import { dashboardRoutes } from "./dashboard.js";
 import { recordRoutes } from "./records.js";
 import { writeRoutes } from "./writes.js";
@@ -17,6 +19,7 @@ export function crmRoutes(router: Router): void {
       activity_types: ACTIVITY_TYPES,
     }),
   );
+  registerCash(CRM_CASH);
   recordRoutes(router);
   writeRoutes(router);
   dashboardRoutes(router);
