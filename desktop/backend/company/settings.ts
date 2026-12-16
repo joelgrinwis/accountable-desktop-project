@@ -310,7 +310,11 @@ function logo(context: Context): Reply {
   );
   if (!found) throw new HttpError(404, "No logo");
   // The picture itself, with its type, as a browser would be given it.
-  return { status: 200, body: new Uint8Array(found.image), headers: { "content-type": found.media_type } };
+  return {
+    status: 200,
+    body: new Uint8Array(found.image),
+    headers: { "content-type": found.media_type, "x-content-type-options": "nosniff" },
+  };
 }
 
 export function settingsRoutes(router: Router): void {

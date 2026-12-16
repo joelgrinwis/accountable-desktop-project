@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { deflateSync } from "node:zlib";
 import { expect } from "vitest";
 import { createApp, type App } from "./app.js";
 import { insert, stored, type Values } from "./common.js";
@@ -11,7 +13,7 @@ export const NOW = new Date("2026-10-31T15:00:00Z");
 export const NOW_TEXT = "2026-10-31T15:00:00Z";
 
 export type Body = Record<string, unknown>;
-export type Reply = { status: number; body: Body };
+export type Reply = { status: number; body: Body; headers?: Record<string, string> };
 
 /** A list reply's records. */
 export const list = (reply: Reply): Body[] => reply.body as unknown as Body[];
@@ -208,4 +210,87 @@ export async function billing(): Promise<Billing> {
       return reply.body;
     },
   };
+}
+
+/** A PDF's text, page by page, read back through its fonts. */
+export async function pagesText(pdf: unknown): Promise<string[]> {
+  const { extractText, getDocumentProxy } = await import("unpdf");
+  const { text } = await extractText(await getDocumentProxy(new Uint8Array(pdf as Uint8Array)));
+  return text;
+}
+
+/** A solid #0E6B6B logo, 600 by 200, as a PNG in base64, which is how the settings take one. */
+export function aLogo(): string {
+  const width = 600;
+  const height = 200;
+  const rows = Buffer.alloc((width * 3 + 1) * height);
+  for (let y = 0; y < height; y++) {
+    const start = y * (width * 3 + 1) + 1;
+    for (let x = 0; x < width; x++) rows.set([0x0e, 0x6b, 0x6b], start + x * 3);
+  }
+  const chunk = (kind: string, data: Buffer) => {
+    const body = Buffer.concat([Buffer.from(kind), data]);
+    const length = Buffer.alloc(4);
+    length.writeUInt32BE(data.length);
+    const crc = Buffer.alloc(4);
+    crc.writeUInt32BE(crc32(body));
+    return Buffer.concat([length, body, crc]);
+  };
+  const header = Buffer.alloc(13);
+  header.writeUInt32BE(width, 0);
+  header.writeUInt32BE(height, 4);
+  header.set([8, 2, 0, 0, 0], 8);
+  const png = Buffer.concat([
+    Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
+    chunk("IHDR", header),
+    chunk("IDAT", deflateSync(rows)),
+    chunk("IEND", Buffer.alloc(0)),
+  ]);
+  return png.toString("base64");
+}
+
+function crc32(data: Buffer): number {
+  let crc = 0xffffffff;
+  for (const byte of data) {
+    crc ^= byte;
+    for (let k = 0; k < 8; k++) crc = crc & 1 ? 0xedb88320 ^ (crc >>> 1) : crc >>> 1;
+  }
+  return (crc ^ 0xffffffff) >>> 0;
+}
+
+export const squash = (text: string) => text.replace(/\s+/g, " ").trim();
+
+/** The pages as backend/tests/characterization/<name>.txt records them, each under its own --- page N --- heading. */
+export function recorded(name: string): string[] {
+  const file = new URL(`../../backend/tests/characterization/${name}.txt`, import.meta.url);
+  return readFileSync(file, "utf8")
+    .split(/^--- page \d+ ---\n/m)
+    .slice(1)
+    .map(squash);
+}
+
+/** Each page's text with its line and page breaks folded into spaces. */
+export async function readBack(pdf: unknown): Promise<string[]> {
+  return (await pagesText(pdf)).map(squash);
+}
+
+/** How many images each page draws. */
+export async function imagesPerPage(pdf: unknown): Promise<number[]> {
+  const { getDocumentProxy, getResolvedPDFJS } = await import("unpdf");
+  const { OPS } = await getResolvedPDFJS();
+  const document = await getDocumentProxy(new Uint8Array(pdf as Uint8Array));
+  const counts: number[] = [];
+  for (let number = 1; number <= document.numPages; number++) {
+    const { fnArray } = await (await document.getPage(number)).getOperatorList();
+    counts.push(
+      fnArray.filter((op: number) => op === OPS.paintImageXObject || op === OPS.paintInlineImageXObject).length,
+    );
+  }
+  return counts;
+}
+
+/** Each embedded font's name, without the tag a subset's name starts with. */
+export function fontNames(pdf: unknown): Set<string> {
+  const text = Buffer.from(pdf as Uint8Array).toString("latin1");
+  return new Set([...text.matchAll(/\/BaseFont\s*\/(?:[A-Z]{6}\+)?([\w-]+)/g)].map((found) => found[1]!));
 }

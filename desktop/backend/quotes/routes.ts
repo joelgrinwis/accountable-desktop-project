@@ -233,6 +233,8 @@ function lookNow(database: Database) {
 
 function pdfRoute(context: Context): Promise<Reply> {
   const { document, draft } = quoteForPdf(context.database, pathId(context.params.quote_id, "quote_id"));
+  // A draft carries the company as it is now, which may still have no name.
+  if (!document.company.name) throw conflict(NO_COMPANY_NAME);
   const { shown, logo } = lookNow(context.database);
   return pdfReply(layoutValues(document, shown as unknown as Values, draft) as unknown as DocumentValues, logo);
 }

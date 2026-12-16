@@ -1,5 +1,6 @@
 import type { Database } from "../database.js";
-import { addDays, rows } from "../common.js";
+import { rows } from "../common.js";
+import { addDays } from "../days.js";
 import type { Cash, CashItem } from "../registry.js";
 import type { Row } from "../sql.js";
 import { OPEN_STAGES, expectedRevenue } from "./rules.js";
