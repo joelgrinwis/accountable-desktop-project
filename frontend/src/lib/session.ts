@@ -24,6 +24,9 @@ function sharedAppClient() {
 
 const supabase = sharedAppClient();
 
+/** The desktop app opens the frontend from its own app: address. It has one user, who is always signed in. */
+export const isDesktop = window.location.protocol === "app:";
+
 export const isSharedApp = supabase !== null;
 
 function savedToken(): string | null {
@@ -54,7 +57,13 @@ function newSession(): Session {
   return { status: "signed-in", id: sessionsBegun };
 }
 
-let session: Session = supabase ? { status: "checking" } : savedToken() ? newSession() : SIGNED_OUT;
+let session: Session = isDesktop
+  ? newSession()
+  : supabase
+    ? { status: "checking" }
+    : savedToken()
+      ? newSession()
+      : SIGNED_OUT;
 const listeners = new Set<() => void>();
 
 function show(next: Session) {
@@ -86,6 +95,7 @@ export function currentSession(): Session {
 
 /** Read for each request, so a sign-out in another tab shows on the next one (U5). */
 export async function currentToken(): Promise<string | null> {
+  if (isDesktop) return "desktop";
   if (!supabase) return unsavedToken ?? savedToken();
   const { data } = await supabase.auth.getSession();
   return data.session?.access_token ?? null;
@@ -150,5 +160,7 @@ function followOtherTabs(event: StorageEvent) {
   if (savedToken()) begin();
 }
 
-if (supabase) supabase.auth.onAuthStateChange((_event, saved) => followSupabase(saved !== null));
+if (isDesktop) {
+  // Nothing to follow: nobody signs in or out.
+} else if (supabase) supabase.auth.onAuthStateChange((_event, saved) => followSupabase(saved !== null));
 else window.addEventListener("storage", followOtherTabs);

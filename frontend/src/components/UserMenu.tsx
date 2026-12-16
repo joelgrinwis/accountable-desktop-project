@@ -5,7 +5,7 @@ import { useId, useState } from "react";
 import { useNavigate } from "react-router";
 
 import { api } from "../lib/api";
-import { signOut } from "../lib/session";
+import { isDesktop, signOut } from "../lib/session";
 import { THEMES, savedTheme, setTheme, type Theme } from "../lib/theme";
 
 /** The signed-in person, from GET /me. The name already falls back to the email (U8). */
@@ -115,9 +115,11 @@ export function UserMenu({ groups }: { groups: MenuGroup[] }) {
           <DropdownMenu.Item onSelect={() => void navigate("/settings")} className={`mt-2.5 ${ITEM}`}>
             Company settings
           </DropdownMenu.Item>
-          <DropdownMenu.Item onSelect={signOutHere} className={ITEM}>
-            Sign out
-          </DropdownMenu.Item>
+          {!isDesktop && (
+            <DropdownMenu.Item onSelect={signOutHere} className={ITEM}>
+              Sign out
+            </DropdownMenu.Item>
+          )}
         </DropdownMenu.Content>
       </DropdownMenu.Portal>
     </DropdownMenu.Root>
