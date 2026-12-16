@@ -85,4 +85,35 @@ npm run make
 
 ## Running the app
 
-Until the agents have built the desktop app, this is Accountable's local copy, and `docs/STATUS.md` says how to run it. The agents replace this section as they build the desktop app.
+Accountable Desktop runs on Mac, Windows and Linux. It needs no server, account or internet connection, and its data is a SQLite file in your system's usual folder for app data. It opens signed in as the person named in `INTENT.md`, with sample data. The menu can start again from the sample data or start empty, after a warning.
+
+### Build and install it
+
+You need Node.js 24 or later. Then, from a fresh clone:
+
+```
+npm install
+npm run make
+```
+
+`npm run make` builds the installer for the system it runs on, so build on the system you want to install on. It finds the result in `out/make/`:
+
+| System  | Installer                                                  | Built on |
+| ------- | ---------------------------------------------------------- | -------- |
+| Mac     | `out/make/Accountable-0.1.0-<arch>.dmg`                    | a Mac    |
+| Windows | `out/make/squirrel.windows/<arch>/AccountableSetup.exe`    | Windows  |
+| Linux   | `out/make/deb/x64/accountable_0.1.0_amd64.deb` (and a zip) | Linux    |
+
+The installers aren't signed, so each system warns you the first time. Here is how to open the app anyway.
+
+- **Mac:** open the `.dmg` and drag Accountable into Applications. Open it from Applications. If macOS says it can't verify the app, click Done, open System Settings, then Privacy & Security, scroll down and click **Open Anyway** next to Accountable, then confirm. If it says the app is damaged, run `xattr -cr /Applications/Accountable.app` in Terminal and open it again.
+- **Windows:** run `AccountableSetup.exe`. If Windows SmartScreen says it protected your PC, click **More info**, then **Run anyway**. The app installs for your user and opens when it's done.
+- **Linux:** install the `.deb` with `sudo apt install ./out/make/deb/x64/accountable_0.1.0_amd64.deb`, then start Accountable from your applications menu or run `accountable`. Without a Debian-based system, unzip the `.zip` and run `accountable` inside it.
+
+### Develop and test
+
+- `npm run desktop` builds and opens the app without an installer.
+- `npm run check` runs the formatting, lint, type and secrets checks and every test. `npm run check:quick` leaves out the end-to-end tests.
+- `npm run format` fixes the formatting.
+
+`docs/STATUS.md` has more detail.
