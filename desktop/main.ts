@@ -5,7 +5,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { answerApi } from "./api.js";
-import { dataActions } from "./data.js";
+import { startBackend } from "./backend/start.js";
+import { createDataActions } from "./data.js";
 import { openOutside } from "./links.js";
 import { buildMenu } from "./menu.js";
 
@@ -42,9 +43,11 @@ async function serve(file: string): Promise<Response> {
   return new Response(await readFile(file), { headers: { "content-type": type } });
 }
 
+let backend: ReturnType<typeof startBackend>;
+
 function handle(request: Request): Response | Promise<Response> {
   const { pathname } = new URL(request.url);
-  if (pathname.startsWith("/api/")) return answerApi(request);
+  if (pathname.startsWith("/api/")) return answerApi(backend.app, request);
   return serve(fileFor(pathname));
 }
 
@@ -69,6 +72,8 @@ function openWindow() {
 }
 
 void app.whenReady().then(() => {
+  // The data file is in the usual folder for app data, and a new one starts with the sample data.
+  backend = startBackend(path.join(app.getPath("userData"), "accountable.db"));
   protocol.handle(SCHEME, handle);
   // Offline for good: anything that isn't the app's own address is refused.
   session.defaultSession.webRequest.onBeforeRequest((details, callback) => {
@@ -78,7 +83,7 @@ void app.whenReady().then(() => {
   session.defaultSession.on("will-download", (_event, item) => {
     item.setSaveDialogOptions({ defaultPath: path.join(app.getPath("downloads"), item.getFilename()) });
   });
-  Menu.setApplicationMenu(buildMenu(dataActions));
+  Menu.setApplicationMenu(buildMenu(createDataActions(() => backend.database)));
   openWindow();
   app.on("activate", () => {
     if (BrowserWindow.getAllWindows().length === 0) openWindow();

@@ -1,28 +1,26 @@
 /**
- * The JSON API the frontend calls, answered inside the app by the backend's router,
- * with no network port open.
+ * The JSON API the frontend calls, answered inside the app by the backend in desktop/backend.
  */
+import type { App } from "./backend/app.js";
 
-import { USER } from "./backend/app.js";
-import type { Reply } from "./backend/http.js";
-import { store } from "./data.js";
-
-function respond(reply: Reply): Response {
-  if (reply.body instanceof Uint8Array) return new Response(new Uint8Array(reply.body), reply);
-  return new Response(JSON.stringify(reply.body), {
-    status: reply.status,
-    headers: reply.headers ?? { "content-type": "application/json" },
-  });
+function json(status: number, body: unknown, headers?: Record<string, string>): Response {
+  if (status === 204) return new Response(null, { status });
+  // Bytes, such as a PDF, come with the headers that say what they are.
+  if (body instanceof Uint8Array) return new Response(new Uint8Array(body), { status, headers });
+  return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
 }
 
 async function bodyOf(request: Request): Promise<unknown> {
-  if (request.method === "GET" || request.method === "HEAD") return undefined;
-  const text = await request.text();
-  return text ? (JSON.parse(text) as unknown) : undefined;
+  if (request.method === "GET" || request.method === "DELETE") return undefined;
+  try {
+    return await request.json();
+  } catch {
+    return null;
+  }
 }
 
-export async function answerApi(request: Request): Promise<Response> {
-  const { pathname, search } = new URL(request.url);
-  if (request.method === "GET" && pathname === "/api/me") return respond({ status: 200, body: USER });
-  return respond(await store().app.request(request.method, pathname + search, await bodyOf(request)));
+export async function answerApi(app: App, request: Request): Promise<Response> {
+  const url = new URL(request.url);
+  const reply = await app.request(request.method, `${url.pathname}${url.search}`, await bodyOf(request));
+  return json(reply.status, reply.body, reply.headers);
 }

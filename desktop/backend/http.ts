@@ -3,9 +3,21 @@ import type { Database } from "./database.js";
 export type Query = URLSearchParams;
 
 /** What a route handler gets: the database, the clock, and the request. */
+/** A kind of record that holds another, such as an invoice holding its deal, so the held one can't be deleted. */
+export type Hold = {
+  /** The table that is held: "deals" or "organizations". */
+  held: string;
+  /** The holding table and its column that points at the held record. */
+  table: string;
+  column: string;
+  /** One holding record, as the delete dialog names it, such as "invoice". */
+  noun: string;
+};
+
 export type Context = {
   database: Database;
   clock: Clock;
+  holds: readonly Hold[];
   params: Record<string, string>;
   query: Query;
   body: unknown;
@@ -36,6 +48,9 @@ export class HttpError extends Error {
 }
 
 export const ok = (body: unknown): Reply => ({ status: 200, body });
+export const created = (body: unknown): Reply => ({ status: 201, body });
+/** A delete that worked: no body. */
+export const deleted = (): Reply => ({ status: 204, body: null });
 
 type Route = { method: string; segments: string[]; handler: Handler };
 
@@ -58,6 +73,18 @@ export class Router {
 
   get(pattern: string, handler: Handler): void {
     this.add("GET", pattern, handler);
+  }
+
+  post(pattern: string, handler: Handler): void {
+    this.add("POST", pattern, handler);
+  }
+
+  patch(pattern: string, handler: Handler): void {
+    this.add("PATCH", pattern, handler);
+  }
+
+  delete(pattern: string, handler: Handler): void {
+    this.add("DELETE", pattern, handler);
   }
 
   /** Every route's method and pattern, as the Python backend's OpenAPI listed them. */

@@ -2,9 +2,10 @@ import type { Database } from "./database.js";
 import type { Clock } from "./http.js";
 import { USER } from "./app.js";
 import { fillCrmSample } from "./crm/sample.js";
+import { fillBillsSample } from "./bills/sample.js";
 
 /** Each area's sample data, in the order the Python backend put it in: later areas point at earlier ones. */
-const AREA_SAMPLES: ((database: Database, clock: Clock) => void)[] = [fillCrmSample];
+const AREA_SAMPLES: ((database: Database, clock: Clock) => void)[] = [fillCrmSample, fillBillsSample];
 
 /** The one user, so every record has someone who added it. */
 export function addUser(database: Database, now: Date): void {
