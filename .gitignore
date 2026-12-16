@@ -1,0 +1,82 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node (frontend)
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+.cache/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+blob-report/
+.playwright-mcp/
+
+# Python (backend, uv)
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+.hypothesis/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+coverage/
+
+# The local copy's database and the key it signs its tokens with
+/data/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Supabase CLI local state
+supabase/.temp/
+supabase/.branches/
+
+# Coding agents' personal settings
+.claude/settings.local.json
+.github/copilot/settings.local.json
+
+# Claude Code's worktrees, one folder for each parallel session
+.claude/worktrees/
+
+# Editors and OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Logs and scratch
+logs/
+*.log
+tmp/
