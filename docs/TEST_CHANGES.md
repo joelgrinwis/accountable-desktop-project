@@ -90,3 +90,79 @@ Python, uv, Render and Supabase are gone, so the tests that only existed for the
 
 - `App.test.tsx`: "follows the device from the start when System is saved".
 - The desktop backend's Vitest run has a coverage threshold of 80% (`desktop/vitest.config.ts`), as `INTENT.md` asks. It stands at about 95% of lines.
+
+
+## Bills, books, profit and loss, aged balances, cash flow, migrations and sign-in (accounting thread)
+
+Python files moved to `desktop/backend/bills/` (`bills.test.ts`, `dashboard.test.ts`), `books/` (`books.test.ts`, `checks.test.ts`, `journal.test.ts`, `reads.test.ts`, `describe.test.ts`, `profitAndLossReport.test.ts`, `profitAndLossRules.test.ts`), `aging/` (`ages.test.ts`, `routes.test.ts`, `books.test.ts`), `cashflow/cash.test.ts`, `company/numbers.test.ts` and `schema.test.ts`. Every test keeps its Python function name, including the `test_` prefix. Counts: 84 bills and profit-and-loss tests, 115 books tests, 66 aged-balance, cash-flow and numbers tests, all ported; 14 schema tests from `test_migrations.py`.
+
+#### Books
+
+Python files `test_books.py`, `test_books_checks.py`, `test_books_journal.py` and `test_books_reads.py` moved to `desktop/backend/books/books.test.ts`, `checks.test.ts`, `journal.test.ts`, `reads.test.ts` and `describe.test.ts` (the wording tests). The shared helpers and the four checks are in `books/testing.ts`. Test names keep the Python function names, and a parametrized case is an `it.each` under the same name.
+
+#### Changed
+
+- `test_an_issue_that_cannot_post_leaves_the_invoice_a_draft`, `test_a_payment_a_void_and_a_delete_that_cannot_post_change_nothing`, `test_a_bills_add_edit_and_delete_that_cannot_post_change_nothing`, `test_a_settings_save_that_cannot_post_leaves_the_settings_alone`: Python replaced `post._write` with a function that raised. A TypeScript module's exports can't be replaced, so a SQLite trigger now makes every journal insert fail, and the tests check the request rejects and nothing was kept.
+- `test_twenty_payments_and_bills_at_once_keep_the_four_checks`: the desktop backend runs one request at a time, so the twenty requests are sent one after the other.
+- `test_each_entry_is_put_down_to_the_signed_in_person_whatever_the_request_says`: there is no sign-in, so it checks that every entry is put down to the one user, whatever `created_by` the body names.
+- `test_the_books_have_no_route_that_writes`, `test_nothing_writes_through_the_entries_or_the_ledger`: a request with no route answers 404 where Python answered 405.
+- `test_no_function_updates_or_deletes_a_journal_row_but_the_clearing_steps`: scans the backend's `.ts` files for SQL that updates or deletes `journal_` rows, instead of the Python files for SQLAlchemy calls.
+- `test_the_ledger_reads_with_the_same_queries_whatever_the_page`, `test_a_page_of_100_entries_names_its_records_in_one_read_for_each_kind`: count the statements the database is asked to prepare, where Python counted SQLAlchemy `before_cursor_execute` events.
+- `test_a_search_folds_case_in_other_languages_as_the_top_bar_does`: SQLite folds the case of ASCII letters only, and so does the top bar. The test checks that accented text typed as it is stored is found, and that a capital accented letter typed in lower case is not.
+- `test_entries_come_newest_first_then_newest_posted_first_each_with_its_lines_and_link`: `created_by` is the one user, not null, because an entry with no user given is put down to the one user.
+- The books' checks (`test_books_checks.py`) read the rows with SQL through `node:sqlite` instead of SQLAlchemy Core; the rules they check are the same.
+
+#### Removed
+
+- None.
+
+Python tests in these files: 115. Ported with the same name: 115. Changed: 12 (the rows above). Dropped: 0.
+
+#### Changed
+
+- `test_the_views_only_read` (aged balances): a POST, PATCH or DELETE on the views answers 404 (no route) where Python answered 405, so the test accepts 404 or 405 and checks nothing changed.
+- `test_numbers_taken_at_the_same_moment_have_no_gaps_or_repeats` (numbers): the desktop backend runs one request at a time, so the 20 numbers are taken one after the other, in `company/numbers.test.ts`.
+- `test_neither_route_writes_anything` (cash flow): counted SQLAlchemy statements; now checks SQLite's `total_changes()` is the same after both routes.
+- `test_the_areas_give_the_cash_flow_their_money` (cash flow): read `app.state.cash`; now checks the registry's `allCash()` holds the invoices', bills' and CRM's cash.
+- `test_the_totals_equal_the_books_on_the_sample_data_on_a_series_of_days`: fills the sample with `fillSample` instead of the Python `cli.fill_sample`.
+- `test_a_deal_closing_at_the_end_of_the_calendar_…` found a bug: `crm/cash.ts` used `common.addDays`, which overflows past 9999-12-31; it now uses `days.addDays`, which stops at the last day.
+
+#### Removed
+
+- None.
+
+Counts: Python tests in my files 66 (aged_balances 26, aged_balances_books 2, cash_flow 32, numbers 6); ported with same name 66 (5 numbers tests were already in `company/documents.test.ts`); changed 5 (the bug fix aside); dropped 0.
+
+#### Changed
+
+- `test_an_edit_changes_only_the_fields_sent_and_records_who_made_it`, `test_marking_paid_and_unpaid_are_changes_by_whoever_made_them`, `test_a_save_that_alters_nothing_isnt_a_change`: no teammates to sign in as, so they check that the one user is recorded and the changed time moves (or stays).
+- `test_a_body_naming_someone_or_a_key_changes_nothing`: plants an id of someone who does not exist in place of a teammate's.
+- `test_anything_but_whole_cents_in_range_is_refused`: the `4950.0` case is dropped, as JavaScript reads it as the whole number 4950.
+- `test_the_categories_are_the_six_in_order`: only checks the list. The `get_args(Category)` check on the Python type is gone.
+- `test_two_saves_of_one_number_at_once_give_one_bill`: the backend runs one request at a time, so the two saves are sent one after the other.
+- `test_the_database_refuses_an_add_that_gets_past_the_check`, `test_the_database_refuses_a_move_that_gets_past_the_check`, `test_the_database_refuses_to_delete_an_organization_with_bills`: there is no check to switch off with a monkeypatch or dependency override, so they test SQLite's unique index and foreign key directly in SQL.
+- `test_sums_past_2_to_the_53_cents_are_exact_strings`: the huge entries are inserted in SQL as bigints, since the posting helpers take JavaScript numbers.
+- `test_the_reads_are_a_fixed_few_with_one_entry_and_with_many`: counts prepared statements on the database, not SQLAlchemy cursor events.
+
+#### Removed
+
+- None.
+
+Counts: Python tests in my files 84 (test_bills 43, test_bills_dashboard 8, test_profit_and_loss 24, test_profit_and_loss_rules 9); ported with same name 84 (72 unchanged apart from language, 12 of them changed as listed); changed 12; dropped 0.
+
+
+#### Schema tests from `test_migrations.py`
+
+Ported to `schema.test.ts` against the fresh schema, with the same names: the spec indexes, the unique indexes, the one accepted quote per deal, every foreign key having an index, who-added columns and 64-bit money, the quote and invoice delete rules, the journal line checks, one reversal per entry, half an opening balance, and the check constraints. They read SQLite's pragmas where Python read SQLAlchemy's inspector.
+
+#### Removed: migrations
+
+The desktop app has one schema (`schema.sql`) and no Alembic, Postgres or older databases to upgrade, so every test of an upgrade or of Postgres is gone. This is the full list of 56 dropped.
+
+Postgres only (row-level security, 64-bit types and defaults on Postgres, skipped SQLite rebuilds): `test_on_postgres_the_sqlite_rebuilds_are_skipped`, `test_on_postgres_deal_values_are_64_bit`, `test_on_postgres_prices_are_64_bit`, `test_on_postgres_quote_amounts_are_64_bit`, `test_on_postgres_a_deal_has_one_accepted_quote_at_most`, `test_on_postgres_bill_amounts_are_64_bit`, `test_on_postgres_every_table_gets_row_level_security`, `test_on_postgres_the_settings_table_keeps_each_default`, `test_on_postgres_the_settings_row_is_added_with_only_its_times`, `test_on_postgres_money_is_64_bit`, `test_on_postgres_the_design_and_accent_color_keep_their_defaults_in_the_table`, `test_on_postgres_the_new_tables_get_row_level_security`, `test_on_postgres_the_opening_balance_is_64_bit_and_kept_whole`, `test_on_postgres_the_books_tables_get_row_level_security_and_64_bit_cents_and_the_checks`, `test_on_postgres_0014_adds_the_columns_and_the_index`, `test_on_postgres_an_invoice_has_a_quote_with_a_unique_index`.
+
+Upgrading an older database, the migration chain or Alembic's comparison with the models (there are no migrations and no models to compare): `test_the_automatic_comparison_finds_no_differences`, `test_every_table_column_and_nullable_matches`, `test_indexes_match`, `test_foreign_keys_and_their_delete_rules_match`, `test_every_numbered_table_is_set_never_to_reuse_an_id`, `test_upgrading_an_older_database_keeps_every_row_and_link`, `test_an_upgraded_database_never_reuses_an_id`, `test_the_delete_rules_still_work_after_an_upgrade`, `test_an_upgrade_that_stops_partway_changes_nothing`, `test_an_upgrade_adds_the_products_table_with_no_products_in_it`, `test_upgrading_from_before_sign_in_keeps_every_row_with_no_one_recorded`, `test_an_upgrade_to_sign_in_that_stops_partway_changes_nothing`, `test_upgrading_from_before_the_settings_keeps_every_row_and_adds_the_blank_settings`, `test_upgrading_from_before_the_counters_keeps_every_row_and_starts_each_count_at_1`, `test_upgrading_from_before_bills_keeps_every_row_and_adds_an_empty_bills_table`, `test_after_the_upgrade_the_database_keeps_bill_numbers_apart_and_holds_suppliers`, `test_upgrading_from_before_quotes_keeps_every_row_and_the_quotes_count`, `test_a_new_database_starts_with_the_blank_settings_before_the_sample_data`, `test_the_migrations_have_one_head`, `test_the_migrations_see_every_areas_tables`, `test_upgrading_from_before_invoices_keeps_every_row_and_adds_empty_invoices_in_classic`, `test_upgrading_gives_invoices_already_issued_their_order_by_issue_date_then_id`, `test_upgrading_from_before_the_opening_balance_keeps_the_settings_and_gives_none`, `test_upgrading_posts_the_entries_for_every_record_that_already_exists`, `test_a_void_invoice_gets_its_issue_entry_and_a_reversal_dated_the_same_and_drafts_get_none`, `test_an_overdrawn_opening_balance_is_posted_with_the_sides_swapped`, `test_an_opening_balance_of_zero_gets_no_entry`, `test_a_database_with_no_records_gets_no_entries`, `test_it_takes_the_same_number_of_queries_for_5_records_as_for_50`, `test_the_books_tables_match_the_migrations`, `test_0014_fills_in_each_kind_of_entry_in_the_wording`, `test_0014_gives_an_entry_whose_record_has_gone_its_events_words_and_no_document`, `test_0014_takes_an_invoices_number_for_its_entries_and_its_payments`, `test_0014_takes_the_same_number_of_queries_for_5_entries_as_for_50`, `test_the_fill_equals_what_posting_wrote_on_the_sample_data`, `test_0014_makes_the_columns_and_the_index_and_has_one_head`, `test_0013_matches_the_invoices_table`, `test_upgrading_leaves_every_invoice_as_it_was_with_no_quote`, `test_after_the_upgrade_the_database_gives_a_quote_one_invoice`, `test_downgrading_takes_the_column_and_its_index_and_keeps_the_invoices`.
+
+#### Removed: sign-in (`test_auth.py`)
+
+There is no sign-in, token, teammate list, key set or Supabase, so all 25 tests are removed: `test_the_sign_in_screen_lists_the_four_teammates`, `test_choosing_a_teammate_gives_a_token_that_works`, `test_only_a_teammate_can_be_chosen`, `test_a_database_from_before_sign_in_gets_the_teammates_as_the_local_copy_starts`, `test_signing_in_survives_a_restart`, `test_two_first_sign_ins_at_once_share_one_key`, `test_each_database_has_its_own_key`, `test_a_local_token_is_refused_at_any_other_address`, `test_the_local_sign_in_isnt_there_at_any_other_address`, `test_a_local_token_is_refused_from_any_other_computer`, `test_the_local_sign_in_isnt_there_from_any_other_computer`, `test_a_good_token_works_and_adds_the_person`, `test_a_changed_name_or_email_is_taken_from_the_next_token`, `test_someone_already_seen_costs_the_sign_in_check_no_trip_to_the_database`, `test_after_a_restart_someone_already_in_the_users_table_still_gets_in`, `test_someone_with_no_display_name_goes_by_their_email`, `test_the_name_is_the_one_supabases_dashboard_shows`, `test_the_keys_are_fetched_once_for_many_requests`, `test_the_keys_are_kept_however_long_the_app_runs`, `test_a_key_it_hasnt_seen_fetches_the_keys_once_more`, `test_made_up_key_ids_dont_keep_it_fetching`, `test_keys_that_cant_be_fetched_refuse_the_request`, `test_keys_already_fetched_keep_working_while_supabase_is_down`, `test_the_shared_app_has_no_local_sign_in`, `test_the_key_set_comes_from_the_projects_own_address`. What still matters, that every record is added by the one user, is covered by the `sign-in` tests in `e2e/` and the user checks in the area tests.
