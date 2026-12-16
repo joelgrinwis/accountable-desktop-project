@@ -31,10 +31,8 @@ const PENDING = [
   "/api/invoices",
   "/api/meta",
   "/api/organizations",
-  "/api/products",
   "/api/quotes",
   "/api/search",
-  "/api/settings",
 ];
 
 type Recording = { path: string; query: Record<string, string>; status: number; body: unknown };
