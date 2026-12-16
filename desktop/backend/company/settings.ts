@@ -18,7 +18,7 @@ import {
   type Values,
 } from "../common.js";
 import * as books from "../books/post.js";
-import * as v from "../validate.js";
+import * as v from "../forms.js";
 import { check as checkLogo, type CheckedLogo } from "./logo.js";
 import { numberStartingWith } from "./documents.js";
 import { MAX_RATE, PER_PERCENT } from "./tax.js";

@@ -24,7 +24,7 @@ import {
   type Row,
   type Values,
 } from "../common.js";
-import * as v from "../validate.js";
+import * as v from "../forms.js";
 import { companyIn, currentSettings, detailsNow, take, type Settings } from "../company/documents.js";
 import {
   documentFigures,

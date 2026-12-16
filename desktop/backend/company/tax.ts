@@ -1,5 +1,5 @@
 import { MAX_CENTS } from "../common.js";
-import * as v from "../validate.js";
+import * as v from "../forms.js";
 
 export const MAX_QUANTITY = 1_000_000;
 export const QUANTITY_MESSAGE = "Enter a whole number from 1 to 1,000,000";

@@ -1,131 +1,150 @@
-import { invalid, MAX_CENTS, MAX_ID } from "./common.js";
-import { HttpError } from "./http.js";
+import { MAX_ID, fieldError } from "./support.js";
 
-/** Thrown by a check for a value that is the right kind but breaks a rule, with the rule's own message. */
-export class Refusal extends Error {}
+/** A value a field refuses. With a message it is the check's own; without one the field's usual message is shown. */
+export class Invalid extends Error {}
 
-export type Check = (value: unknown) => unknown;
-export type Spec = Record<string, { check: Check; required?: boolean; message?: string }>;
+export const MAX_VALUE = 1_000_000_000_000;
+export const MAX_CENTS = MAX_VALUE * 100;
+export const NAME_MESSAGE = "Enter a name";
+const UNSTORABLE = "Use plain text here";
 
-/** Several bad fields at once, such as the places inside a list of lines. */
-export class Problems extends Error {
-  constructor(readonly fields: Record<string, string>) {
-    super("Check the form.");
-  }
-}
+export type Parser<T> = (value: unknown) => T;
+export type Field<T = unknown> = { parse: Parser<T>; required?: boolean; nullable?: boolean; default?: T };
 
-/** A list of records, each read against its own spec. A line is keyed by its whole place, such as lines.2.quantity. */
-export function list(
-  name: string,
-  spec: Spec,
-  messages: Record<string, string>,
-  limit: { max: number; message: string; before?: boolean },
-): Check {
-  return (value) => {
-    if (!Array.isArray(value)) throw new Error("not a list");
-    if (limit.before && value.length > limit.max) throw new Refusal(limit.message);
-    const problems: Record<string, string> = {};
-    const items = value.map((item, place) => {
-      try {
-        return read(item, spec, messages);
-      } catch (error) {
-        if (error instanceof HttpError && error.fields) {
-          const isBody = "body" in error.fields;
-          if (isBody) problems[`${name}.${place}`] = messages[name] ?? "Check this field";
-          else
-            for (const [field, message] of Object.entries(error.fields))
-              problems[`${name}.${place}.${field}`] = message;
-          return null;
-        }
-        throw error;
-      }
-    });
-    if (Object.keys(problems).length > 0) throw new Problems(problems);
-    if (!limit.before && value.length > limit.max) throw new Refusal(limit.message);
-    return items;
-  };
-}
-export const MISSING = Symbol("missing");
-
-export function isStorable(text: string): boolean {
-  if (text.includes("\u0000")) return false;
-  return !/[\ud800-\udbff](?![\udc00-\udfff])|(?<![\ud800-\udbff])[\udc00-\udfff]/.test(text);
-}
-
-const storable = (text: string): string => {
-  if (!isStorable(text)) throw new Refusal("Use plain text here");
+/** Text a database can store: no NUL, and no character with no valid encoding. */
+function storable(text: string): string {
+  if (text.includes("\0") || !text.isWellFormed()) throw new Invalid(UNSTORABLE);
   return text;
+}
+
+const text = (value: unknown): string => {
+  if (typeof value !== "string") throw new Invalid();
+  return value;
 };
 
-/** Reads a JSON body against a spec. Unknown fields are ignored. Fields that were sent are returned; every bad one is reported. */
-export function read(body: unknown, spec: Spec, messages: Record<string, string>): Record<string, unknown> {
-  const object =
-    body !== null && typeof body === "object" && !Array.isArray(body) ? (body as Record<string, unknown>) : null;
-  if (object === null) throw invalid({ body: "Check this field" });
+export const name: Parser<string> = (value) => {
+  const trimmed = text(value).trim();
+  if (!trimmed) throw new Invalid(NAME_MESSAGE);
+  return storable(trimmed);
+};
+
+export const optionalText: Parser<string | null> = (value) => {
+  if (value === null) return null;
+  return storable(text(value).trim()) || null;
+};
+
+const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+export const email: Parser<string | null> = (value) => {
+  const found = optionalText(value);
+  if (found !== null && !EMAIL.test(found)) throw new Invalid("Enter a valid email address");
+  return found;
+};
+
+const HAS_SCHEME = /^[a-z][a-z0-9+.-]*:(?!\d)/i;
+const WEBSITE_MESSAGE = "Enter a website address, such as https://example.com";
+export const website: Parser<string | null> = (value) => {
+  let found = optionalText(value);
+  if (found === null) return null;
+  if (!HAS_SCHEME.test(found)) found = `https://${found}`;
+  try {
+    const url = new URL(found);
+    if (!["http:", "https:"].includes(url.protocol) || !url.hostname || /\s/.test(found))
+      throw new Invalid(WEBSITE_MESSAGE);
+  } catch {
+    throw new Invalid(WEBSITE_MESSAGE);
+  }
+  return found;
+};
+
+function wholeNumber(value: unknown, strict: boolean): number {
+  if (typeof value === "number" && Number.isInteger(value)) return value;
+  if (!strict && typeof value === "string" && /^\s*[+-]?\d+\s*$/.test(value)) return Number(value);
+  throw new Invalid();
+}
+
+function inRange(value: number, least: number, most: number): number {
+  if (value < least || value > most) throw new Invalid();
+  return value;
+}
+
+/** A record's id in a body: a whole number from 1 to the largest id. */
+export const id: Parser<number> = (value) => inRange(wholeNumber(value, false), 1, MAX_ID);
+export const dollars: Parser<number> = (value) => inRange(wholeNumber(value, true), 0, MAX_VALUE);
+export const cents: Parser<number> = (value) => inRange(wholeNumber(value, true), 0, MAX_CENTS);
+export const probability: Parser<number> = (value) => inRange(wholeNumber(value, true), 0, 100);
+export const strictBoolean: Parser<boolean> = (value) => {
+  if (typeof value !== "boolean") throw new Invalid();
+  return value;
+};
+
+export function oneOf<T extends string>(...allowed: readonly T[]): Parser<T> {
+  return (value) => {
+    if (typeof value !== "string" || !(allowed as readonly string[]).includes(value)) throw new Invalid();
+    return value as T;
+  };
+}
+
+/** A calendar day, "YYYY-MM-DD". */
+export const day: Parser<string> = (value) => {
+  const found = text(value);
+  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(found);
+  if (!match) throw new Invalid();
+  const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3])));
+  if (date.toISOString().slice(0, 10) !== found || Number(match[1]) < 1) throw new Invalid();
+  return found;
+};
+
+const TIME = /^(\d{4}-\d{2}-\d{2})(?:[T ](\d{2}:\d{2})(?::(\d{2})(?:\.(\d{1,6}))?)?)?\s*(Z|[+-]\d{2}:?\d{2})?$/i;
+
+/** A time with or without a zone, stored in UTC as the database keeps it: a time with no zone is read as UTC. */
+export const incomingTime: Parser<string> = (value) => {
+  const match = typeof value === "string" ? TIME.exec(value.trim()) : null;
+  if (!match) throw new Invalid();
+  const [, date, clock = "00:00", seconds = "00", fraction = "", zone = "Z"] = match;
+  const offset = zone.toUpperCase() === "Z" ? "Z" : `${zone.slice(0, 3)}:${zone.slice(-2)}`;
+  const parsed = new Date(`${date}T${clock}:${seconds}${offset}`);
+  if (Number.isNaN(parsed.getTime())) throw new Invalid();
+  const iso = parsed.toISOString();
+  return `${iso.slice(0, 10)} ${iso.slice(11, 19)}.${fraction.padEnd(6, "0")}`;
+};
+
+export type Schema = Record<string, Field>;
+export type Messages = Record<string, string>;
+
+const CHECK_THIS = "Check this field";
+
+function readField(spec: Field, given: unknown, message: string): unknown {
+  try {
+    return given === null && spec.nullable ? null : spec.parse(given);
+  } catch (error) {
+    if (!(error instanceof Invalid)) throw error;
+    throw new Invalid(error.message || message);
+  }
+}
+
+/**
+ * Reads a request's body against a schema. A new record (`partial` false) gets each field's default, and a
+ * field with none must be sent. An edit (`partial` true) keeps only the fields that were sent. A field the
+ * schema doesn't name is ignored, which is how who added or changed a record can't be set from outside.
+ */
+export function readBody(body: unknown, schema: Schema, messages: Messages, partial: boolean): Record<string, unknown> {
+  if (body === null || typeof body !== "object" || Array.isArray(body)) throw fieldError({ body: CHECK_THIS });
+  const sent = body as Record<string, unknown>;
   const values: Record<string, unknown> = {};
-  const problems: Record<string, string> = {};
-  for (const [name, field] of Object.entries(spec)) {
-    const fallback = field.message ?? messages[name] ?? "Check this field";
-    if (!(name in object)) {
-      if (field.required) problems[name] = fallback;
-      continue;
-    }
-    try {
-      const value = object[name];
-      values[name] = typeof value === "string" ? field.check(storable(value)) : field.check(value);
-    } catch (error) {
-      if (error instanceof Problems) Object.assign(problems, error.fields);
-      else problems[name] = error instanceof Refusal ? error.message : fallback;
+  const errors: Record<string, string> = {};
+  for (const [field, spec] of Object.entries(schema)) {
+    const message = messages[field] ?? CHECK_THIS;
+    if (field in sent) {
+      try {
+        values[field] = readField(spec, sent[field], message);
+      } catch (error) {
+        errors[field] = (error as Error).message;
+      }
+    } else if (!partial) {
+      if (spec.required) errors[field] = message;
+      else values[field] = spec.default ?? null;
     }
   }
-  if (Object.keys(problems).length > 0) throw invalid(problems);
+  if (Object.keys(errors).length > 0) throw fieldError(errors);
   return values;
 }
-
-export const text: Check = (value) => {
-  if (typeof value !== "string") throw new Error("not text");
-  return value;
-};
-
-/** Spaces at the ends dropped, blank kept as null. */
-export const optionalText: Check = (value) => {
-  if (value === null) return null;
-  const trimmed = (text(value) as string).trim();
-  return trimmed === "" ? null : trimmed;
-};
-
-export function name(blankMessage: string): Check {
-  return (value) => {
-    const trimmed = (text(value) as string).trim();
-    if (!trimmed) throw new Refusal(blankMessage);
-    return trimmed;
-  };
-}
-
-export function strictInt(min: number, max: number): Check {
-  return (value) => {
-    if (typeof value !== "number" || !Number.isInteger(value) || value < min || value > max) throw new Error("bad int");
-    return value;
-  };
-}
-
-export const cents = strictInt(0, MAX_CENTS);
-export const id = strictInt(1, MAX_ID);
-export const boolean: Check = (value) => {
-  if (typeof value !== "boolean") throw new Error("not boolean");
-  return value;
-};
-
-export function nullable(check: Check): Check {
-  return (value) => (value === null ? null : check(value));
-}
-
-export function isoDate(value: unknown): string {
-  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) throw new Error("not a date");
-  const at = new Date(`${value}T00:00:00Z`);
-  if (Number.isNaN(at.getTime()) || at.toISOString().slice(0, 10) !== value) throw new Error("not a date");
-  return value;
-}
-
-/** Characters in a string, as Python counts them. */
-export const length = (value: string): number => [...value].length;

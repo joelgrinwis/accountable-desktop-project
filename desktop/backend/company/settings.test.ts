@@ -375,7 +375,10 @@ describe("prefixes", () => {
 
   it("test_a_new_prefix_cant_be_one_a_number_of_the_other_kind_already_starts_with", async () => {
     const b = await billing();
-    const quote = await b.t.post("/api/quotes", { deal_id: b.deal, lines: [] });
+    const quote = await b.t.post("/api/quotes", {
+      deal_id: b.t.make.deal("Open"),
+      lines: [{ product_id: b.products["Pro license"], quantity: 1, unit_price_cents: 100 }],
+    });
     expect(quote.status, JSON.stringify(quote.body)).toBe(201);
     expect(quote.body.number).toBe("QT-0001");
     saved(await b.t.patch(SETTINGS, { quote_prefix: "EST-" }));

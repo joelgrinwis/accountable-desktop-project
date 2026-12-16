@@ -16,7 +16,7 @@ import {
   writing,
   type Row,
 } from "../common.js";
-import * as v from "../validate.js";
+import * as v from "../forms.js";
 
 export const NAME_TAKEN = "A product with this name already exists";
 export const ARCHIVED_NAME_TAKEN = "An archived product has this name. Restore it or choose another.";
