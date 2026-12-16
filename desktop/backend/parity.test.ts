@@ -25,22 +25,16 @@ const PENDING = [
   "/api/bills",
   "/api/books",
   "/api/cash-flow",
-  "/api/contacts",
-  "/api/dashboard",
-  "/api/deals",
-  "/api/meta",
-  "/api/organizations",
   "/api/search",
 ];
 
 /**
  * Answers that can't be the same until another area's sample data or holds are in: bills bring the suppliers
- * (organizations 25 and up), and quotes, invoices and bills hold deals and organizations. A recording matching
+ * (organizations 25 and up), and hold organizations. A recording matching
  * one of these may differ for now. The area that brings the data takes its entry out, and the test for the
  * entry fails once nothing differs any more, so none stays by mistake.
  */
 const WAITING_FOR_OTHER_AREAS = [
-  { pattern: /^\/api\/deals\/\d+\/delete-impact$/, waitingFor: "the holds of quotes and invoices" },
   {
     pattern: /^\/api\/organizations(\/\d+(\/timeline|\/delete-impact)?)?$/,
     waitingFor: "the suppliers and holds of bills",
