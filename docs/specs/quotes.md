@@ -49,7 +49,7 @@ An accepted quote can make one invoice (Q38), which doesn't change its status.
 
 ### Saving and sending
 
-- **Q19.** Save quote saves the form, once however quickly it's pressed (F10), and shows "Quote saved." Errors show beside their fields (F2), a line's beside that line's box. If the save fails, the page keeps what was typed and says so. Anything typed while a save is on its way stays, still to be saved. On a new draft it carries over to the page the first save opens, with the box being typed in still focused. A save that changes nothing doesn't count as a change (U10). While someone is typing, a teammate's newer save to the same draft doesn't overwrite what they've typed, as on the Company settings page (B10), and the last save wins. Leaving the page drops anything not yet saved, as there.
+- **Q19.** Save quote saves the form, once however quickly it's pressed (F10), and shows "Quote saved." Errors show beside their fields (F2), a line's beside that line's box. If the save fails, the page keeps what was typed and says so. Anything typed while a save is on its way stays, still to be saved. On a new draft it carries over to the page the first save opens, with the box being typed in still focused. A save that changes nothing doesn't count as a change (U10). While the user is typing, a newer reply for the same draft doesn't overwrite what they've typed, as on the Company settings page (B10). Leaving the page drops anything not yet saved, as there.
 - **Q20.** Mark as sent, on a draft, asks first: "Mark QT-0004 as sent? It can't be changed after this. To change it later, copy it to a new draft." It saves anything typed first, then sends, so what's sent is what's on screen. Sending fixes the company's details (Q30), the tax (Q17) and Prepared for (Q18) on the quote, records the day it was sent, and shows "Quote sent." It's refused, leaving the quote a draft with what was typed saved, when:
 
 | When | Message |
@@ -60,7 +60,7 @@ An accepted quote can make one invoice (Q38), which doesn't change its status.
 | The valid-until date is before today | Choose a valid-until date from today on. (beside the date) |
 | No company name is saved (B14) | Add the company's name in Company settings first. |
 
-- **Q21.** Only a draft can be changed. A sent, accepted or declined quote's page shows the quote with no form, and the API refuses any change to its valid-until date or its lines with a 409: "QT-0004 has been sent, so it can't be changed. Copy it to make a new draft.", with accepted or declined in place of sent. A teammate's save to a draft that was sent while they were editing it is refused with the same words, and what they typed stays on screen. It stays when the page reads the quote again, too. If a draft is sent, accepted or declined while something typed on its page is unsaved, the page keeps the form with what was typed, shows the quote's new status chip in place of its buttons, and puts a notice under the title with the same words and Show the sent quote, or the accepted or declined one. That button drops what was typed and shows the quote as it now is. Nothing typed there can be saved, by Enter either. With nothing unsaved, the page shows the quote as it now is straight away.
+- **Q21.** Only a draft can be changed. A sent, accepted or declined quote's page shows the quote with no form, and the API refuses any change to its valid-until date or its lines with a 409: "QT-0004 has been sent, so it can't be changed. Copy it to make a new draft.", with accepted or declined in place of sent. A save to a draft that was sent while it was being edited is refused with the same words, and what they typed stays on screen. It stays when the page reads the quote again, too. If a draft is sent, accepted or declined while something typed on its page is unsaved, the page keeps the form with what was typed, shows the quote's new status chip in place of its buttons, and puts a notice under the title with the same words and Show the sent quote, or the accepted or declined one. That button drops what was typed and shows the quote as it now is. Nothing typed there can be saved, by Enter either. With nothing unsaved, the page shows the quote as it now is straight away.
 
 ### Accepting and declining
 
@@ -80,7 +80,7 @@ An accepted quote can make one invoice (Q38), which doesn't change its status.
 
 ### No deleting
 
-- **Q26.** Quotes are never deleted, so their numbers never have gaps. Neither the app nor the API has a way to delete one. `npm run empty` removes them with every other record (C4).
+- **Q26.** Quotes are never deleted, so their numbers never have gaps. Neither the app nor the API has a way to delete one. "Start empty…" removes them with every other record (C4).
 - **Q27.** A quote holds its deal ([D4](records.md#deleting)), so a deal with quotes can't be deleted, and its delete dialog says "This deal has 2 quotes, so it can't be deleted." Quotes don't hold the deal's organization. Deleting it leaves the deal and its quotes: the drafts then show no organization under Prepared for, only the deal's main contact if it has one, and can't be sent until the deal has an organization again, and the sent ones keep theirs (Q18).
 
 ### The quote page

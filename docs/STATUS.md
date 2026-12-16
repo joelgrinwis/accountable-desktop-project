@@ -1,38 +1,32 @@
-This repo starts from Accountable as it was at the end of Week 2 Day 4 of the course: the web app, with its React frontend and Python backend, and every feature up to the books and quote to invoice. `docs/spec.md` describes it as it stands, and `INTENT.md` describes the desktop app to build from it. The history of each earlier change is in Accountable's own repo.
+Accountable Desktop is the desktop app, built from the web app Accountable. `docs/spec.md` describes it as it stands, and `INTENT.md` says what changed from the web app. The history of the web app is in its own repo.
 
 ## Running Accountable
 
-Accountable runs two ways:
+Accountable Desktop is an Electron app for one person. It has no sign-in, no server to start and no internet connection to make. Its data is one file on your computer. Python and uv aren't needed.
 
-- **The local copy**, from `npm run dev`, runs on your own computer with made-up data and four made-up teammates. Nothing you enter leaves the computer.
-- **The shared app** is the team's Accountable, on Render, with its data in Supabase. Everyone signs in with their own email and password. `npm start` runs the same thing on your computer, against the same Supabase data. Its setup steps are in Accountable's own repo, since the desktop app doesn't use it.
+### Install, once
 
-### Install two things, once
+Install **Node**, version 24 or later, from <https://nodejs.org>, then in this folder run `npm install`.
 
-1. **Node**, version 24 or later: get the LTS installer from <https://nodejs.org>.
-2. **uv**: follow the steps at <https://docs.astral.sh/uv/getting-started/installation/>.
+### Try it, or build the app
 
-You'll also need Google Chrome, which is the one browser Accountable is tested with.
+- `npm run dev` builds the app and opens it in its own window. The first time it fetches what is missing, so it takes a few minutes and needs the internet. After that it starts in seconds. Close the window to stop it, or press Ctrl+C in the terminal.
+- `npm run make` builds the installer for the system it runs on, so build on the system you want to install on. The result is in `out/make/`: a `.dmg` on a Mac, `AccountableSetup.exe` on Windows, and a `.deb` and a zip on Linux. The installers aren't signed, so each system warns you the first time. `README.md` has the steps to open the app anyway on each system.
 
-### Start the local copy
+The app opens straight on the dashboard, as Joel Grinwis, with made-up sample data to look around in.
 
-Open a terminal in this folder and run:
+### Your data
 
-```
-npm run dev
-```
+Everything is in one file, `accountable.db`, in the app's data folder: `~/Library/Application Support/Accountable` on a Mac, `%APPDATA%\Accountable` on Windows, `~/.config/Accountable` on Linux. The installers and uninstalling leave it alone.
 
-The first time, this downloads what Accountable needs, so it takes a few minutes and needs an internet connection. After that it starts in seconds and works with no connection at all. When it's ready it prints an address:
+- **File, then Start again from sample data…** replaces everything with fresh sample data, invoices and payments included, and puts back the made-up company's settings, logo and opening balance.
+- **File, then Start empty…** removes every record, invoices and payments included, so you can type in your own. It leaves the company settings and the logo as they are.
 
-```
-Accountable is running at http://localhost:5173
-```
+Both warn you first and only go ahead when you confirm.
 
-Open that address in Chrome. Keep the terminal window open while you use Accountable.
+To back up, copy `accountable.db` somewhere safe. There's no undo and nothing is backed up for you, so if the file is lost, your records go with it.
 
-It opens on a sign-in screen listing four made-up teammates: Alex Rivera, Dana Whitfield, Theo Brandt and robin@accountable.example, who has no display name. Click one to sign in as them. There are no passwords, because everything here is made up and stays on this computer. Each record shows which teammate added it and who last changed it. The browser stays signed in through refreshes and restarts.
-
-If it says a port is in use, Accountable is probably already running in another window.
+### What's in it
 
 Products is the price list: what the business sells, each with a unit price in dollars and cents. Archive takes a product off the list without deleting it. Tick Show archived to see archived products, and Restore puts one back.
 
@@ -44,32 +38,17 @@ Bills holds the bills the business receives from its suppliers. A supplier is an
 
 Below the dashboard's own part, the Money section starts with the cash flow: the money in and out in each of the last 12 months, the cash balance at each month's end, and a dashed forecast for the next 3 months from the open invoices and unpaid bills. The Likely deals switch adds the open deals as a band on top of the forecast, and clicking this month or a forecast month lists what's expected in it. The balance counts from the opening balance in Company settings, and without one the chart shows money in and out with no balance. Below the cash flow, the Money section puts what customers owe us beside what we owe suppliers. On the left: what customers owe, how much is overdue and how late, and the payments received each month. On the right: what we owe and what's overdue, a timeline of the bills due in the next 30 days, and spending by category for the last 12 months.
 
-The menu under your initials also has an Accounting group, with Profit and loss, Balance sheet, Journal and Aged balances. Each page says its report is coming soon. Behind them the books are kept: the first start after this change posts the entries for every invoice, payment, bill and opening balance the database already has, so the books are complete from the start, and on a new database the sample data posts its own.
+The menu under your initials also has an Accounting group, with Profit and loss, Balance sheet, Journal and Aged balances. Behind them the books are kept: every invoice, payment, bill and opening balance posts its entries, and the sample data posts its own.
 
-The search box in the top bar finds organizations, contacts, deals and active products by any part of their name. The round button at the top right, with your initials, opens a menu with your name, the theme, Company settings and Sign out. Company settings holds the business's details for its quotes and invoices: its name, address, email and phone, the sales tax, the payment terms, and the prefixes for quote and invoice numbers. Its Cash panel holds the opening balance, the cash in the bank at the start of a chosen day, which the dashboard's cash flow counts from. Its Documents panel sets how invoices look: one of three designs, an accent color and the company's logo, with a sample invoice that changes as you choose. The whole team shares one set. The theme can be Light, Dark, or System, which follows your computer's own setting as it changes. This browser remembers your choice.
+The search box in the top bar finds organizations, contacts, deals and active products by any part of their name. The round button at the top right, with your initials, opens a menu with your name, the theme, the Accounting pages and Company settings. Company settings holds the business's details for its quotes and invoices: its name, address, email and phone, the sales tax, the payment terms, and the prefixes for quote and invoice numbers. Its Cash panel holds the opening balance, the cash in the bank at the start of a chosen day, which the dashboard's cash flow counts from. Its Documents panel sets how invoices look: one of three designs, an accent color and the company's logo, with a sample invoice that changes as you choose. The theme can be Light, Dark, or System, which follows your computer's own setting as it changes. The window remembers your choice.
 
 ### Stop it
 
-Click on the terminal window and press Ctrl+C.
-
-### Start again from the sample data, or start with your own
-
-Accountable comes with made-up sample data so you can look around.
-
-- `npm run seed` replaces everything with fresh sample data, invoices and payments included, and puts back the made-up company's settings, logo and opening balance.
-- `npm run empty` removes every record, invoices and payments included, so you can type in your own. It leaves the company settings and the logo as they are.
-
-Both tell you what will be lost and only go ahead if you type `yes`. Both are safe with the app running: refresh the browser to see the result. Both keep the four teammates, so there's still someone to sign in as. They only ever touch the local copy, never the team's data in Supabase.
-
-### Back up your data
-
-The local copy keeps everything in one file, `data/accountable.db`. Copy that file somewhere safe to back it up. There's no undo, and nothing is backed up for you, so if the file is lost or this folder is deleted, your records go with it.
-
-Records added before sign-in existed show their dates with no name.
+Close the window. `npm run dev` also stops with Ctrl+C.
 
 ## Running the tests
 
-`npm run check` runs the code checks and then `npm test`. `npm test` runs the type checks and every test: backend, frontend and end-to-end. It takes about four minutes on a 10-core Mac, and ends with a short summary. It keeps going if one part fails, names what failed at the end, and exits with an error. A leftover `.only` in a test also counts as a failure, because it would quietly skip other tests. It uses its own temporary databases, so it never touches your data.
+`npm run check` runs the code checks and then `npm test`. `npm test` runs the type checks and every test: the desktop backend's, the frontend's and the end-to-end tests of the built app. It takes about four minutes on a 10-core Mac, and ends with a short summary. It keeps going if one part fails, names what failed at the end, and exits with an error. A leftover `.only` in a test also counts as a failure, because it would quietly skip other tests. It uses its own temporary data files and the built app, so it never touches your data. In the cloud it runs under `xvfb-run`, since the app needs a display.
 
 The end-to-end tests run side by side, using a number of workers chosen from your computer's cores and memory, so a smaller computer runs fewer at once and takes longer. To set the number yourself, for example while the computer is busy, run `ACCOUNTABLE_TEST_WORKERS=2 npm test`. The speed tests always run last and alone, so their timings are fair.
 

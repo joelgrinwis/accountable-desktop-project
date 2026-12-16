@@ -2,7 +2,7 @@
 
 SIDENOTE: this repo is part of a course by Ed Donner. If the student needs help, read `README.md`
 
-This project converts Accountable, an existing web app, into a desktop app. Accountable runs a small business's sales and money: organizations, contacts, deals and the pipeline, products, quotes, invoices, bills and the books. Today it's a React and Vite frontend in `frontend/` and a Python FastAPI backend in `backend/`, with SQLite locally.
+Accountable Desktop is an Electron desktop app, converted from the Accountable web app. It runs one person's small business, sales and money: organizations, contacts, deals and the pipeline, products, quotes, invoices, bills and the books. It's a React and Vite frontend in `frontend/` and a TypeScript backend in `desktop/backend/`, with SQLite in one data file, and the Electron shell in `desktop/`. There is no Python, no server and no sign-in. `backend/` holds only the recorded answers and PDF texts that the parity tests compare against.
 
 ## Read first
 

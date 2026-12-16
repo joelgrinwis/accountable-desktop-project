@@ -4,43 +4,31 @@ Part of the [spec](../spec.md), which has the summary, the terms, the quality ru
 
 ## Architecture
 
-The local copy, from `npm run dev`:
+Accountable Desktop is one Electron app. It has no server and opens no network port:
 
 ```
-Browser                       http://localhost:5173
-  React app  ---- /api ---->  Vite dev server (proxies /api)
-                                    |
-                              FastAPI on 127.0.0.1:8765
-                              signs and checks the made-up teammates' tokens
-                                    |
-                              SQLAlchemy Core + Alembic
-                                    |
-                              data/accountable.db (SQLite)
+Electron main process (desktop/main.ts)
+  |  opens the window, the menu and the data file
+  |  answers app://accountable/ with the built frontend, and app://accountable/api/... with the backend
+  |
+  +-- Window (Chromium, sandboxed, no Node)        <---- app://accountable/api/... ---->   Backend (desktop/backend/)
+        React app from frontend/dist                                                          a JSON router in the same process
+                                                                                              node:sqlite, in the app's own file
+                                                                                              pdfkit, for quotes and invoices
+                                                                                                     |
+                                                                                              accountable.db (SQLite),
+                                                                                              in the system's app data folder
 ```
 
-The shared app, on Render or from `npm start`:
+The window loads its pages and calls its API on the app's own address, `app://accountable/`, which the main process handles itself, so nothing listens on a port and the window can't reach another address: every request that isn't the app's own is refused ([S3](security.md#security)). Links to web addresses and email addresses open in the system's browser or mail app. A PDF is saved through the system's Save dialog. The File menu has Start again from sample data and Start empty, each after a warning ([C4](running.md#running-and-keeping-data)).
 
-```
-Browser  ---- sign-in ---->  Supabase Auth
-  React app
-     |
-     +---- pages and /api, with the token ---->  FastAPI on Render, https://<service name>.onrender.com
-                                                 (npm start: 127.0.0.1:8000)
-                                                 serves frontend/dist and /api
-                                                 checks each token with Supabase's public keys
-                                                       |
-                                                 SQLAlchemy Core + Alembic
-                                                       |
-                                                 Postgres on Supabase, through the session pooler
-```
-
-In both, the browser talks to one address for pages and data, so the backend needs no cross-origin setup. In the shared app it also talks to Supabase Auth, to sign in and renew its token.
+The frontend and the backend are separate code in one app: the frontend knows only the JSON API, as it did with the web app, and the backend answers it from a router with the same routes, rules and replies as the Python backend it replaced. `backend/reference/recordings/` holds the Python backend's answer to every JSON read, and a test compares the two ([testing.md](testing.md#testing)).
 
 ```
 package.json, package-lock.json   root scripts, npm workspace for frontend/
-pyproject.toml, uv.lock           backend/accountable/ as an installable package, and the ruff, ty and coverage settings
-render.yaml                       the shared app's Render web service, with no secret values
-playwright.config.ts
+forge.config.mjs                  Electron Forge: what the installers hold and which installer each system gets
+playwright.config.ts              the end-to-end tests, which start the built app
+assets/                           the app's icon and the course illustration
 eslint.config.js, .prettierrc.json, .prettierignore, .gitleaks.toml   settings for npm run check
 lefthook.yml                      the git pre-commit hook
 .claude/settings.json             the coding agent's permissions and hooks
@@ -54,171 +42,73 @@ shared/                           expected-revenue-cases.json, website-cases.jso
                                   sides draw quotes and invoices from: the designs' sizes, places, fonts and colors,
                                   each kind's own words, and the fonts' character widths
 scripts/
-  setup.mjs                       shared setup, used by the scripts below that start things, Node built-ins only. It also
-                                  gives the local commands an environment without the Supabase settings (C9)
-  dev.mjs                         npm run dev
-  start.mjs                       npm start: reads .env, builds the frontend, runs the shared app on this computer
+  setup.mjs                       shared setup, used by the scripts below that start things, Node built-ins only: the
+                                  Node version, npm install when it's needed, and starting processes
+  dev.mjs                         npm run dev: setup, build the desktop app, open it
+  make.mjs                        npm run make: builds the frontend and the app, then this system's installer
+  build-desktop.mjs               builds the frontend, compiles desktop/ and copies the files it reads at run time
+  copy-desktop-files.mjs          copies schema.sql and the fonts next to the compiled backend
   test.mjs                        npm test
   check.mjs                       npm run check and npm run check:quick
   e2e.mjs                         npm run e2e: chosen end-to-end tests only
   checks.mjs                      runs the layers behind all three, side by side where it can, and prints one summary
-  data.mjs                        npm run seed and npm run empty
-  test-plan.mjs                   how npm test shares out the machine, and which ports each run's slot, its workers and the turns use
+  test-plan.mjs                   how npm test shares out the machine, and which ports each run's slot and its turns use
   test-runs.mjs                   lets the test runs on one computer share it: slots, the two turns to go and their queue, who's busy, and the speed tests' turn
-  test-servers.mjs                starts one backend and one Vite server for each Playwright worker
   test-report.mjs                 turns what each test runner wrote into the summary that ends npm test
   agent-check-on-stop.mjs         the coding agent's hook that runs npm run check:quick when it finishes a turn
   agent-guard-env.mjs             the coding agent's hook that stops any edit to .env
-  agent-guard-uv.mjs              the coding agent's hook that stops python and pip run without uv
   agent-guard-read-only.mjs       the reviewer's hook that lets its shell run only commands that read
   agent-guard-playwright-folder.mjs   ui-check's hook that keeps the files it saves in .playwright-mcp/
-  agent-hooks.mjs                 what those five hooks decide
-  setup.test.mjs, start.test.mjs, test-plan.test.mjs, test-runs.test.mjs, test-report.test.mjs, agent-hooks.test.mjs,
-  vite-watch.test.mjs
-backend/accountable/
-  main.py                         app, trusted hosts, the sign-in check, JSON-only check, startup, the list of areas
-                                  with each one's routes, messages, search kinds, holds and cash, and the built
-                                  frontend in the shared app
-  settings.py                     which copy runs, from DATABASE_URL, SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY (C8)
-  db.py                           engine for SQLite or Postgres, metadata, foreign keys, write lock, migrations on start
-  auth.py                         the token check, the signed-in person and GET /me, and the local copy's sign-in routes
-  users.py                        the users table, names and initials, and the made-up teammates (U13)
-  who.py                          who added and last changed, for every area: the columns a record's table keeps, the
-                                  values a save writes, and the names and times in replies (U10)
-  api.py                          what every area's API shares: the base request model and its checks on what's sent,
-                                  the field types and request parameters, a sum of cents sent as digits, the errors
-                                  shown beside a field, and a route that reads JSON numbers with every digit sent
-  search.py                       the top bar's search, GET /search: the check on the text, one query over the kinds
-                                  each area gives it, the order, the limit of 5 and the counts (K1 to K8)
-  sample.py                       what every area's sample data shares: the time a sample record was put down at,
-                                  which made-up teammate added it and which last changed it (U14), and the lines a
-                                  won deal was sold with, which its accepted quote and its invoice both have (M3)
-  holds.py                        what holds a deal or an organization from being deleted: the Hold each area gives,
-                                  the counts for the delete dialog and the refusal (D4)
-  months.py                       the last 12 months, which every area's charts by month show, and the 3 after this
-                                  one, for the cash flow's forecast, each with its year and its first and last days
-  cash.py                         what an area's money gives the cash flow: a total for each day it came in or went
-                                  out, and each item expected, with its expected date, amount and what a month's list
-                                  shows of it (Y2 to Y13)
-  labels.py                       what an area that posts to the books gives them to name its records: the invoice's
-                                  number, a bill's number and supplier, found for many ids in one read (J12, X13)
-  cli.py                          seed and empty commands, for the local copy only, across every area: each area's
-                                  sample data in order, its records counted, and every table but the people's and
-                                  the settings' wiped, in the order their foreign keys allow, the journal's included,
-                                  with the opening balance's entry posted again after empty (J10)
-  migrations/                     Alembic, with batch mode on. 0006 adds number_counters, 0007 bills, 0008 quotes
-                                  and quote_lines, 0009 the invoices tables, company_logo, and the design and accent
-                                  color settings, 0010 each invoice's issue_order, and 0011 the opening balance's two
-                                  columns, blank, 0012 the books' two tables, with the entries for the records already there,
-                                  0013 invoices.quote_id, blank on the invoices already there, with its unique index, and 0014 the
-                                  entries' description and document, filled in for the entries already there
-  crm/
-    tables.py                     SQLAlchemy Core tables, and RECORDS, the ones seed and empty count
-    schemas.py                    the CRM's Pydantic request and reply models, and the messages for its fields
-    rules.py                      stage-change rules, usual probabilities, expected revenue
-    timeline.py                   merged timelines and last-activity queries
-    search.py                     what the top bar's search looks for in the CRM: organizations, contacts and deals
-    cash.py                       the open deals as the cash flow's likely deals (Y13)
-    sample_data.py                sample records, dated from a given day
-    routers/                      meta, organizations, contacts, deals, activities, dashboard
-  products/                       the price list (G1 to G12), which never imports crm/
-    tables.py                     the products table, and RECORDS
-    schemas.py                    its request and reply models, and the messages for its fields
-    router.py                     the products routes and their queries
-    search.py                     what the top bar's search looks for among products: active ones only
-    sample_data.py                the sample products, dated from a given day
-  company/                        the company settings (B1), the one area every other can import
-    tables.py                     the company_settings, company_logo and number_counters tables
-    schemas.py                    the settings' request and reply models, their checks, and the messages for their fields
-    router.py                     GET and PATCH /settings, and their queries
-    documents.py                  the settings as saved, for any area, and for quotes and invoices the company's
-                                  details as a document shows them, the logo, and the next number with its count (B15)
-    tax.py                        for quotes and invoices: a line's amount, the subtotal, the tax and the total, and
-                                  the quantity's type and limits (B16, B17)
-    lines.py                      for quotes and invoices: a line as their replies carry it, a document's figures from
-                                  its lines, and saving the lines, removing, changing and adding them, and whether a
-                                  save changes any
-    layout.py                     where everything goes on each page of a quote or an invoice, as layout.ts does it,
-                                  from document-designs.json
-    pdf.py                        draws a laid-out quote or invoice with ReportLab, in the look the settings have, as
-                                  the download both PDF routes give
-    fonts.py                      writes shared/document-fonts.json from the font files, with uv run -m accountable.company.fonts
-    characters.py                 which characters the fonts can show, from document-fonts.json, the words invoices use
-                                  for those they can't, and a quote's text without them for its PDF
+  agent-hooks.mjs                 what those four hooks decide
+  setup.test.mjs, test-plan.test.mjs, test-runs.test.mjs, test-report.test.mjs, agent-hooks.test.mjs, vite-watch.test.mjs
+desktop/                          the Electron app, in TypeScript, compiled to desktop/dist by tsc
+  main.ts                         the main process: the app:// address, the window and its safety settings, the
+                                  refusal of every request that isn't the app's own, the Save dialog and the data file
+  api.ts                          answers a window's /api request from the backend's router
+  links.ts                        opens web and mail links in the system's browser or mail app
+  menu.ts                         the File menu: Start again from sample data and Start empty, each after a warning
+  data.ts                         what those two do to the data file
+  backend/                        the backend: one router, and each area's routes beside its sample data (the folders
+                                  below keep the areas' names, and follow the same import rules as the frontend's)
+    start.ts, app.ts              opens the data file and fills a new one, and puts the areas' routes together
+    http.ts                       the router, replies, errors and the clock
+    database.ts, schema.sql       node:sqlite, with foreign keys on, and the tables a new file starts with
+    restart.ts                    Start again from sample data and Start empty
+    user.ts                       the one user (U8)
+    common.ts, sql.ts, dates.ts, days.ts, months.ts, chartMonths.ts, forms.ts, validate.ts, validation.ts
+                                  what every area shares: who added and changed (U10), times, the last 12 months,
+                                  the checks on what's sent and the messages for fields
+    search.ts                     the top bar's search, GET /search (K1 to K8)
+    registry.ts, support.ts       what holds a deal or an organization from being deleted (D4), and the areas' shared reads
+    sample.ts, sample-lines.ts, sample-time.ts, sampleTimes.ts
+                                  what every area's sample data shares: the time a record was put down at, and the lines a
+                                  won deal was sold with (M3)
+    pdf.ts                        draws a laid-out quote or invoice with pdfkit, as the download both PDF routes give
     fonts/                        Instrument Sans, Instrument Serif and JetBrains Mono as TTF files, and their OFL
-    logo.py                       the logo's check, with Pillow: a real PNG or JPEG within B21's limits
-    sample_data.py                the sample company (B12), with its design, accent color, logo and opening balance
-    sample-logo.png               the sample company's made-up logo
-  books/                          the double-entry books (J1 to J16), an area every other can import, which imports only
-                                  the top level
-    tables.py                     the journal_entries and journal_lines tables, and RECORDS
-    accounts.py                   the fixed chart of twelve accounts: key, name, type and usual side (J1, J2)
-    post.py                       posting and reversing entries inside the caller's transaction: one function for each
-                                  thing an area does to the money, which checks an entry balances before writing it (J3 to J7)
-    schemas.py                    the reply models for the reads, and the messages for their parameters
-    describe.py                   the description and document number of each event's entry (J4), the one place the wording is
-                                  written for new entries. Migration 0014 writes the same wording in SQL of its own, since a migration
-                                  must not change when the app does, and a test checks the two agree
-    router.py                     GET /books/balances, /books/months, /books/entries and /books/accounts/{key}/ledger, and their
-                                  queries, including the ledger's running balance by window function (J12, J18), and
-                                  GET /books/profit-and-loss with its /entries (X1 to X18), with the queries
-    profit_and_loss.py            the periods, the margin and the changes from the period before, in whole numbers,
-                                  which take plain values and read nothing (X3 to X7)
-  aging/                          aged balances (X1 to X20), a later area that imports only crm/tables.py,
-                                  invoices/tables.py and bills/tables.py, and keeps no tables of its own
-    ages.py                       the five parts and which one a days-past-due falls in (X1), and the order of
-                                  organizations (X10), both plain functions of values, so tests fix the day
-    router.py                     GET /aged-balances/customers and /aged-balances/suppliers, and their queries (X2, X3)
-    schemas.py                    the reply models, and the message for a day after today (X7)
-  quotes/                         quotes (Q5 to Q37), which imports only crm/tables.py, crm/rules.py, products/tables.py
-                                  and company/
-    tables.py                     the quotes and quote_lines tables, RECORDS, and the hold a quote has on its deal
-    schemas.py                    its request and reply models, and the messages for its fields
-    router.py                     the quotes routes and their queries: adding, saving, sending, accepting, declining
-                                  and copying, and the PDF's route
-    document.py                   a quote as its page and its PDF show it, and as the layout takes it for the PDF
-    sample_data.py                the sample quotes, built from the sample products and deals, dated from a given day
-  invoices/                       invoices and payments (V1 to V38), which imports crm/tables.py, products/tables.py,
-                                  quotes/tables.py (and nothing else of quotes') and company/
-    tables.py                     the invoices, invoice_lines and payments tables, RECORDS, and HOLDS for main.py,
-                                  with invoices.quote_id
-    schemas.py                    request and reply models, and the messages for their fields
-    figures.py                    what an invoice shows as, its days late and what's owed (V3), with today passed in
-    routers/                      invoices (with drafts, issuing and voiding) and making a draft from an accepted quote (V33), payments, pdf and money
-    cash.py                       the payments, and the open invoices with their customers' average days paid late,
-                                  for the cash flow (Y2, Y5, Y6)
-    labels.py                     an invoice's name for the books' entries: its number (X13)
-    sample_data.py                the sample invoices and payments, dated from a given day
-  bills/                          the bills from suppliers (E1 to E24), a later area
-    tables.py                     the bills table, its Hold on the supplier organization, and RECORDS
-    schemas.py                    its request and reply models, the six categories, its checks, and the messages for
-                                  its fields
-    router.py                     the bills routes, the figures for bills' side of the Money section, and their queries
-    cash.py                       the paid and unpaid bills, for the cash flow (Y2, Y7)
-    labels.py                     a bill's name for the books' entries: its number from its supplier (X13)
-    books.py                      what a bill's save posts to the books, from the bill before and after it (E25, J6)
-    sample_data.py                the sample suppliers and their bills, dated from a given day
-  cashflow/                       the cash flow (Y1 to Y22), a later area that keeps no tables and imports only company/
-    router.py                     GET /cash-flow and GET /cash-flow/expected: every area's cash folded into the 15
-                                  months, the balances and a month's list
-    schemas.py                    its reply models
-backend/tests/
-  characterization/               what each quote's and invoice's PDF says, page by page, as the characterization
-                                  tests in test_quote_invoice_pdfs.py read it back
+    crm/                          organizations, contacts, deals, activities, the dashboard, timelines, stage rules
+    products/, quotes/, invoices/, bills/, books/, cashflow/, aging/
+                                  each area's routes (routes.ts), rules and sample data, with its tests beside it
+    company/                      the company settings, the logo, the numbers and sums quotes and invoices share, and
+                                  how a document is laid out and which characters it can show
+    *.test.ts                     the backend's unit tests, run by Vitest, and testing.ts and area-testing.ts, which
+                                  start the backend in memory for them
+backend/
+  reference/recordings/           the Python backend's answer to every JSON read, for every sample record. Never changed
+  tests/characterization/         the text of each quote's and invoice's PDF from the Python backend, page by page
 frontend/index.html               the page, with a short script that applies the saved theme before anything draws
 frontend/src/
   main.tsx, App.tsx, styles.css   styles.css holds every color, as light and dark tokens. App.tsx puts
                                   the areas together, the dashboard's one Money section included, with the cash
                                   flow's row at its top
-  test-utils.tsx, test-setup.ts   the unit tests' helpers, and test-supabase.ts, which stands in for Supabase's client
-  lib/                            fetch client, session, query defaults, money in dollars and in cents, reading a typed
+  test-utils.tsx, test-setup.ts   the unit tests' helpers
+  lib/                            fetch client, query defaults, money in dollars and in cents, reading a typed
                                   price, or an amount with a minus sign, date formatting, useToday, validation, files.ts for a file's bytes as base64
                                   and a picture's size,
                                   the saved theme, and for every area's records and forms: records.ts, with who added and
                                   changed a record and the hooks that save and delete one, saveErrors.ts, which shows a
                                   save's errors beside its fields, useCloseIfUnreadable.ts, and notify.ts, which
-                                  shows messages and keeps each to its session
-  components/                     Shell, SignIn, UserMenu, DataTable, RecordPicker, LoadFailed, Chip and others,
+                                  shows messages
+  components/                     Shell, AppCache (the query cache), UserMenu, DataTable, RecordPicker, LoadFailed, Chip and others,
                                   Confirm: the dialog that asks before anything that can't be undone, which
                                   ConfirmDelete builds on, RecordLayout: a record page's header, panels, the panels
                                   other areas add and who added and changed it, and Search: the top bar's search box,
@@ -248,11 +138,11 @@ frontend/src/
   company/
     SettingsPage.tsx              the Company settings page and its form
     settings.ts                   the settings' type, reading and saving them, and the form's checks
-    tax.ts                        the sums on quotes and invoices, as tax.py does them, and reading a quantity
-    layout.ts                     where everything goes on each page of a quote or an invoice, as layout.py does it,
-                                  and their look from the settings
+    tax.ts                        the sums on quotes and invoices, as the backend does them, and reading a quantity
+    layout.ts                     where everything goes on each page of a quote or an invoice, which the backend's
+                                  PDF uses too, and their look from the settings
     DocumentDrawing.tsx           draws laid-out pages as SVG, for a quote's and an invoice's preview and the sample
-    characters.ts                 which characters invoices can show, as characters.py says
+    characters.ts                 which characters invoices can show, which the backend's PDF uses too
     DocumentsPanel.tsx            the Documents panel: design, accent color, logo, and the preview App.tsx gives it
     documentPreview.ts            the look the panel's sample is drawn in, and the type of the drawing App.tsx hands the page
     accent.ts                     the accent color's check (B20)
@@ -326,37 +216,38 @@ frontend/src/
     CashFlowChart.tsx             the bars, the balance line and the likely deals' band, with Recharts
     MonthDialog.tsx               what's expected in a month, with links to each invoice, bill and deal
     test-cash-flow.ts             the cash flow's tests' replies, for a today of Nov 5, 2026, and the chart's size
-frontend/dist/                    the built frontend, from npm start and Render, git-ignored
-e2e/
-data/                             the local copy's database and what it needs to sign its own tokens, created on first
-                                  run and git-ignored
+frontend/dist/                    the built frontend, git-ignored
+desktop/dist/                     the compiled app, git-ignored
+out/                              the installers `npm run make` builds, git-ignored
+e2e/                              the end-to-end tests, which start the built app on a data folder of their own
 ```
 
 ### Layout rules
 
-Accountable will grow from a sales CRM into a Business OS, including ERP, so the layout leaves room for the next business area and adds nothing else. `backend/tests/test_layout.py` and `frontend/src/layout.test.ts` enforce the rules a test can check.
+Accountable will grow from a sales CRM into a Business OS, including ERP, so the layout leaves room for the next business area and adds nothing else. `frontend/src/layout.test.ts` enforces the rules a test can check.
 
-- **Each business area has a folder of its own, on both sides.** `crm/` holds everything specific to the sales CRM, and `products/` the price list. A later area gets a folder beside them with its own tables, routes and pages: quotes, invoices and bills have theirs, in `quotes/`, `invoices/` and `bills/` on both sides, and the cash flow has `cashflow/`, which keeps no tables of its own, and the books have `books/`, which sits beside `company/` at the bottom because every area posts to it. What areas share comes from the top level.
-- **Aged balances read the records of three areas and write nothing.** `aging/` is a later area on both sides that keeps no tables of its own. On the backend it imports only the tables of `crm/`, `invoices/` and `bills/`, to read organizations, issued invoices with their payments, and bills, and never their routes, rules or the books. It works its figures out from the records on purpose, so the books stay a separate check on them (X4). On the frontend it imports no other area: its page reads only `/api/aged-balances/...`, and the links to organizations, invoices and bills are plain addresses. `App.tsx` gives the router the page, in place of the placeholder AgedBalances had, at the same address (J15).
-- **Imports between areas go one way.** `crm/`, `products/`, `company/` and `books/` are the first areas, and import no other area but `company/` and `books/`, so `crm/` never imports `products/`, and none of them ever imports a later area. `books/` imports only the top level, and so never `company/`, which is why `company/` can post the opening balance to it (J7): `company/` imports `books/` for that and for nothing else. A later area may import `books/post.py` too, and nothing else of `books/`, to post its entries inside its own transaction, passing plain values and never a table of its own. A later area builds on them, and may import only these of theirs: on the backend, `crm/tables.py` and `products/tables.py`, for foreign keys and reads, and `crm/rules.py`, so a deal changes stage the one way however it's asked for, such as when a quote is accepted; on the frontend, `crm/queries.ts` and `products/queries.ts`, for their types and reads, and `crm/deals.ts`, such as which stages are open. Any area may import `company/` and `books/post.py`. Later areas never import each other, with one exception, in one direction: `invoices/` may import `quotes/tables.py` (and nothing else of quotes'), for `invoices.quote_id` and to read an accepted quote, its lines and its fixed Prepared for when making an invoice from it (V33). `quotes/` imports nothing of `invoices/`, so the route is `POST /api/invoices/from-quote/{quote_id}`, and the quote's page learns of its invoice from `/api/invoices?quote_id=7` and is handed its Create invoice button and invoice line by `App.tsx` (Q38). The cash flow reads every area's money without importing any of them: each area that moves money gives `main.py` its cash, in the terms of the top-level `cash.py`, as it gives its holds, and `main.py` puts them on the app, where the cash flow's routes read them. So `cashflow/` imports only `company/` and the top level on the backend, and nothing from another area on the frontend, where its links to invoices, bills and deals are addresses, such as `/invoices/7`.
-- **A later area shows its records on the CRM's pages through `App.tsx`,** never by changing the CRM's queries or replies. A deal's quotes come from the quotes area's own route, such as `/api/quotes?deal_id=7`, in a panel the quotes area gives `App.tsx`, which hands it to the deal's page (R7). The dashboard takes sections the same way (H10). So an organization's bills come from `/api/bills?organization_id=7`, in the Bills panel, a deal's invoices from `/api/invoices?deal_id=7`, in the Invoices panel, and the Money section's cash flow row and its two sides from `/api/cash-flow`, `/api/invoices/money` and `/api/bills/dashboard`, never from `/api/dashboard`. Every area's routes start with words of their own after `/api`, which `backend/tests/test_layout.py` checks, so `main.py` can give a field error the right area's messages.
-- **A later area's record can hold a deal or an organization** (D4). The area says which of its columns hold one, as a `Hold`, and `main.py` hands every area's holds to the CRM's delete routes through the app, so the CRM never names the area. Quotes give one, on `quotes.deal_id`, with the word `quote`, invoices two, on `invoices.deal_id` and `invoices.organization_id`, with the word `invoice`, and bills one, on `bills.organization_id`, with the word `bill`.
-- **`company/` holds the company settings, on both sides.** It's an area beside `crm/` and `products/`, called `company/` because the backend's `settings.py` already decides which copy runs. It imports only the top level, and `books/` to post the opening balance (B25), and never another area. It isn't at the top level because not every area needs it: the CRM and products don't. It's the one area every other can import: later areas that need the company's details, such as quotes and invoices, can import it. `company/documents.py` gives them the settings as saved and each document's next number, and takes from `main.py` where each kind keeps the numbers it has taken, so a changed prefix is checked against them (B6). `company/tax.py` and `company/tax.ts` give them the sums on their lines, `company/lines.py` the saving of those lines, and `company/layout.py`, `company/pdf.py`, `company/layout.ts` and `company/DocumentDrawing.tsx` their pages, on the PDF and in the preview. The sample company is in `company/sample_data.py`, and the function that fills a new database fills it too.
-- **The top level holds only what every area needs.** Signing in and people are needed by every area, so `auth.py` and `users.py` sit there, and `users.py` holds the made-up teammates that any area's sample records are put down to. `sample.py` gives every area's sample data the same times of day and the same rule for which teammate added and last changed each record. It also gives quotes' and invoices' sample data their lines, from the price list each reads, because the two never read each other: a won deal's lines follow from its value alone, so its accepted quote and its invoice have the same ones. `who.py` gives every area's record tables the same four columns, `created_at`, `updated_at`, `created_by` and `updated_by`, and what saves and replies do with them. `api.py` has the base request model and its checks, the field types such as names, emails, websites, ids, dollars and cents, the sums of cents that bills, invoices and the cash flow send as digits, and the errors shown beside a field. Each area keeps the messages for its own fields, and `main.py` hands the error handler the messages of the area whose route a request reached, from the words the route starts with. Two areas can each have a field of one name with different rules: the CRM's activities need a description, and a product's is optional. The top bar's search spans every area, so `search.py` sits at the top level too: it runs the one query and puts the results in order, and each area's own `search.py` says what to look for in its tables. `holds.py` lets any area's records hold a deal or an organization (D4), `cash.py` lets any area give the cash flow its money, `labels.py` lets invoices and bills name their records for the books' entries without `books/` importing either, as `main.py` hands them over, and `months.py` gives every area's charts by month the same 12 months, and the cash flow the 3 after them. An area can import any of these, but they never import an area, so `main.py` passes `db.py` the function that fills a new database, passes `search.py` each area's kinds and puts each area's holds and cash on the app. `main.py` keeps one list of areas, each with its routers, its fields' messages, its search kinds, its holds, its cash and where its documents keep their numbers, so a later area joins with one entry. Only `main.py`, `cli.py` and the migrations name an area's folder.
-- **One database setup.** All tables share one `metadata` and one migration history, and anything specific to SQLite or Postgres stays in `db.py` and the migrations. There's no raw SQL, check constraints included, apart from turning on row-level security in the migrations, which SQLAlchemy can't say.
-- **A router file holds its routes and their queries.** The dashboard's figures and funnel live in its router. `products/`, `company/`, `books/`, `quotes/`, `bills/`, `cashflow/` and `aging/` each have one router, so it's `router.py` in their folder, with no folder around it. `invoices/` has four, so they're in `invoices/routers/`, as the CRM's are in `crm/routers/`. In `crm/`, a module outside `routers/` exists only because several files use it, as `quotes/document.py` does, which the router and the PDF both use, and each area's `search.py` exists because the top-level `search.py` needs it, as each area's `cash.py` does because the cash flow needs it.
-- **How quotes and invoices look is in `company/`.** The choice of design, the accent color and the logo are company settings, which `company/` keeps and checks, and both areas draw the designs, so the drawing is in `company/` too, with each kind's words in `shared/document-designs.json`. Each area builds its document's plain values, the quote's in `quotes/document.py` and `quotes/QuotePreview.tsx`, and the invoice's in `invoices/routers/pdf.py` and `invoices/pages/Invoice.tsx`, and hands them to the shared layout. Each also keeps its own rules for what a new line starts from, its checks and its messages, and hands the lines to `company/lines.py` to save. The Company settings page shows the sample invoice through a component `App.tsx` hands it, so `company/` never imports `invoices/`.
+- **Each business area has a folder of its own, on both sides.** `crm/` holds everything specific to the sales CRM, and `products/` the price list. A later area gets a folder beside them with its own routes, rules, sample data and pages: quotes, invoices and bills have theirs, in `quotes/`, `invoices/` and `bills/` on both sides, and the cash flow has `cashflow/` and the books `books/`, which sits beside `company/` at the bottom because every area posts to it. What areas share comes from the top level of `desktop/backend/`.
+- **Aged balances read the records of three areas and write nothing.** `aging/` is a later area on both sides. On the backend it reads the tables of organizations, issued invoices with their payments, and bills, and never their routes, rules or the books. It works its figures out from the records on purpose, so the books stay a separate check on them (X4). On the frontend it imports no other area: its page reads only `/api/aged-balances/...`, and the links to organizations, invoices and bills are plain addresses (J15).
+- **Imports between areas go one way.** `crm/`, `products/`, `company/` and `books/` are the first areas, and import no other area but `company/` and `books/`, so `crm/` never imports `products/`, and none of them ever imports a later area. `books/` imports only the top level, and so never `company/`, which is why `company/` can post the opening balance to it (J7). A later area may import `books/post.ts` too, and nothing else of `books/`, to post its entries inside its own transaction. A later area builds on the first areas, and on the frontend may import only `crm/queries.ts` and `products/queries.ts`, for their types and reads, and `crm/deals.ts`, such as which stages are open. Later areas never import each other, with one exception, in one direction: `invoices/` may read an accepted quote, its lines and its fixed Prepared for when making an invoice from it (V33), so the route is `POST /api/invoices/from-quote/{quote_id}`, and the quote's page learns of its invoice from `/api/invoices?quote_id=7` and is handed its Create invoice button and invoice line by `App.tsx` (Q38). The cash flow reads every area's money without importing any of them: each area that moves money gives the backend its cash, and the cash flow's routes read them. On the frontend, `cashflow/` imports nothing from another area, and its links to invoices, bills and deals are addresses, such as `/invoices/7`.
+- **A later area shows its records on the CRM's pages through `App.tsx`,** never by changing the CRM's queries or replies. A deal's quotes come from the quotes area's own route, such as `/api/quotes?deal_id=7`, in a panel the quotes area gives `App.tsx`, which hands it to the deal's page (R7). The dashboard takes sections the same way (H10). So an organization's bills come from `/api/bills?organization_id=7`, in the Bills panel, a deal's invoices from `/api/invoices?deal_id=7`, in the Invoices panel, and the Money section's cash flow row and its two sides from `/api/cash-flow`, `/api/invoices/money` and `/api/bills/dashboard`, never from `/api/dashboard`. Every area's routes start with words of their own after `/api`.
+- **A later area's record can hold a deal or an organization** (D4). The area says which of its columns hold one, as a hold, and the backend hands every area's holds to the CRM's delete routes, so the CRM never names the area. Quotes give one, on `quotes.deal_id`, with the word `quote`, invoices two, on `invoices.deal_id` and `invoices.organization_id`, with the word `invoice`, and bills one, on `bills.organization_id`, with the word `bill`.
+- **`company/` holds the company settings, on both sides.** It's an area beside `crm/` and `products/`. It imports only the top level, and `books/` to post the opening balance (B25), and never another area. It's the one area every other can import: later areas that need the company's details, such as quotes and invoices, can import it. `company/documents.ts` gives them the settings as saved and each document's next number, `company/tax.ts` on each side gives them the sums on their lines, `company/lines.ts` the saving of those lines, and `frontend/src/company/layout.ts` and `DocumentDrawing.tsx` their pages, in the preview, while `desktop/backend/pdf.ts` draws the same pages for the PDF, from the same layout code. The sample company is in `company/sample.ts`, and the function that fills a new data file fills it too.
+- **The top level holds only what every area needs.** `user.ts` holds the one user, and `common.ts` gives every area's records the same four columns, `created_at`, `updated_at`, `created_by` and `updated_by`, and what saves and replies do with them (U10). `sample.ts` gives every area's sample data the same times of day, and puts every record down to the one user. It also gives quotes' and invoices' sample data their lines, from the price list each reads, because the two never read each other: a won deal's lines follow from its value alone, so its accepted quote and its invoice have the same ones. `validate.ts` and `validation.ts` have the field types such as names, emails, websites, ids, dollars and cents, the sums of cents that bills, invoices and the cash flow send as digits, and the errors shown beside a field. Each area keeps the messages for its own fields. The top bar's search spans every area, so `search.ts` sits at the top level too: it runs the one query and puts the results in order, and each area's own `search.ts` says what to look for in its tables. `registry.ts` lets any area's records hold a deal or an organization (D4) and any area give the cash flow its money, `months.ts` gives every area's charts by month the same 12 months, and the cash flow the 3 after them. An area can import any of these, but they never import an area. `app.ts` keeps one list of areas, so a later area joins with one entry.
+- **One database setup.** All tables are in `schema.sql`, which a new data file is made from. It's the one place that says what the tables are, and the checks the database makes, foreign keys and unique names included, are the database's own.
+- **An area's routes and their queries are together.** The dashboard's figures and funnel are in `crm/dashboard.ts`. Each area has a `routes.ts`, and a module beside it exists only because several files use it, as a quote's document does, which its route and the PDF both use, and each area's `search.ts` exists because the top-level `search.ts` needs it, as each area's `cash.ts` does because the cash flow needs it.
+- **How quotes and invoices look is in `company/`.** The choice of design, the accent color and the logo are company settings, which `company/` keeps and checks, and both areas draw the designs, so the drawing is in `company/` too, with each kind's words in `shared/document-designs.json`. Each area builds its document's plain values, the quote's in `quotes/routes.ts` and `quotes/QuotePreview.tsx`, and the invoice's in `invoices/routes.ts` and `invoices/pages/Invoice.tsx`, and hands them to the shared layout. Each also keeps its own rules for what a new line starts from, its checks and its messages, and hands the lines to `company/lines.ts` to save. The Company settings page shows the sample invoice through a component `App.tsx` hands it, so `company/` never imports `invoices/`.
 - **`components/` and `lib/` hold only what any area could use.** Anything that knows about deals or contacts goes in `crm/`, and anything that knows about products in `products/`. The search box is in `components/` and knows nothing about records: each area's `searchGroups.tsx` says what its results look like, and `App.tsx` hands them to the box and the box to the shell. `App.tsx` also gives the shell its sections, and the CRM's pages the panels and sections later areas add. What any area's chart needs, such as its tooltip and the axes' text, is in `components/charts/`, and the CRM's charts and their geometry stay in `crm/charts/`. A record page's layout, who added and last changed a record, the hooks that save and delete records, the checks on a form's fields and a save's errors shown beside them are in `components/` and `lib/`, so `products/` and any later area's pages and forms use the same ones. Among the top-level files, `components/` and `lib/`, only `App.tsx` names an area's folder, `company/` included, which it names for the Company settings route. The menu opens the page by its address, so `components/` doesn't name `company/`.
-- **Only `lib/api.ts` talks to the backend,** so every reply gets the same error handling, **and only `lib/session.ts` talks to Supabase.** **Messages go through `lib/notify.ts`,** so each stays with its session (U5). ESLint refuses `toast` from Sonner anywhere else but the tests.
+- **Only `lib/api.ts` talks to the backend,** so every reply gets the same error handling. **Messages go through `lib/notify.ts`.** ESLint refuses `toast` from Sonner anywhere else but the tests.
 - **No extra layers.** No service or repository classes, base classes, generic routers that build routes for each record, or a folder per record type. Split a file when it's become hard to work in, not before.
 - **Tests stay flat for now.** Nothing imports them, so moving them later costs nothing.
 
 ## Libraries
 
-Versions were checked on 2026-10-31, and pypdf's on 2026-11-05. All of them accept React 19.3, and Tailwind's Vite plugin and Vitest both accept Vite 8. Several are recent major versions, so check their current docs when working on them rather than relying on memory, especially TanStack Table 9, React Router 8, Vite 8, Vitest 5 and Zod 4.
+Versions were checked on 2026-10-31 for the frontend, and when the desktop app was built for the rest. Several are recent major versions, so check their current docs when working on them rather than relying on memory, especially TanStack Table 9, React Router 8, Vite 8, Vitest 5, Zod 4 and Electron.
 
 | Job | Library |
 |---|---|
+| The desktop app, its installers | Electron 45, Electron Forge 8, with the deb, zip, Squirrel (Windows) and dmg makers |
 | UI, build | React 19, Vite 8 |
 | Pages | React Router 8 |
 | Server data | TanStack Query 5 |
@@ -371,22 +262,17 @@ Versions were checked on 2026-10-31, and pypdf's on 2026-11-05. All of them acce
 | Messages | Sonner 2 |
 | Icons | The design reference's own icons in `components/Icon.tsx`, and lucide-react for any it doesn't show |
 | Fonts | `@fontsource-variable/instrument-sans`, `@fontsource/instrument-serif`, `@fontsource-variable/jetbrains-mono` (OFL-1.1, the font files ship in the packages) |
-| Running both servers | concurrently |
-| Signing in, in the browser | `@supabase/supabase-js` 2, in the shared app only |
-| Backend | FastAPI, Uvicorn, SQLAlchemy Core, Alembic, Pydantic |
-| Postgres | psycopg 3, SQLAlchemy's driver for it |
-| PDFs | ReportLab 5, for quotes and invoices, with Pillow for the logo |
-| Checking tokens | PyJWT, with `cryptography` for Supabase's signing keys |
+| The data file | `node:sqlite`, which comes with Node and Electron, so nothing is compiled and no native library is installed |
+| PDFs | pdfkit, for quotes and invoices, with the app's own fonts |
 | Frontend tools | `typescript`, `@vitejs/plugin-react`, `@tailwindcss/vite` |
-| Test tools | Vitest, `@vitest/coverage-v8`, `@testing-library/react`, `@testing-library/dom`, `@testing-library/user-event`, `jsdom`, `pytest`, `pytest-cov`, `httpx`, `pypdf` 6, `@playwright/test` |
-| Code checks | Prettier, ESLint 9 with `typescript-eslint`, `eslint-plugin-react-hooks` and `eslint-plugin-jsx-a11y`, ruff, ty, gitleaks, lefthook for the git hook, GitHub Actions for CI |
+| Test tools | Vitest, `@vitest/coverage-v8`, `@testing-library/react`, `@testing-library/dom`, `@testing-library/user-event`, `jsdom`, `unpdf`, `@playwright/test` with its Electron support |
+| Code checks | Prettier, ESLint 9 with `typescript-eslint`, `eslint-plugin-react-hooks` and `eslint-plugin-jsx-a11y`, gitleaks, lefthook for the git hook |
 
 - **Fonts:** the brand skill says Google Fonts. The npm packages hold the same fonts, so they look the same and work offline (C2).
 - **Drag and drop:** `@dnd-kit/core` was last released in December 2024, though it's still by far the most used, at about 40 million downloads a week. Its successor, `@dnd-kit/react`, is active but was still at 0.5.3 when checked. Accountable uses the stable package, whose React range covers React 19.
-- **Two TypeScripts:** the type check uses TypeScript 7, from `frontend/`. `typescript-eslint` can't read TypeScript 7 yet, because it has no JavaScript API, so the root has TypeScript 6.0 for ESLint alone. When `typescript-eslint` supports 7, the root one goes.
+- **Two TypeScripts:** the type check uses TypeScript 7, from `frontend/`. `typescript-eslint` can't read TypeScript 7 yet, because it has no JavaScript API, so the root has TypeScript 6.0 for ESLint and for compiling `desktop/`. When `typescript-eslint` supports 7, the root one goes.
 - **ESLint 9:** `eslint-plugin-jsx-a11y` doesn't support ESLint 10 yet.
-- **Migrations:** Alembic is here because people have real data in the database, and later features will change the tables. Without migrations, the only way to pick up a new column would be a reset that wipes that data. Migrations run by themselves when the backend starts, on both databases.
-- **Sign-in and Postgres:** these three came with sign-in. `@supabase/supabase-js` is Supabase's own client, and handles signing in, keeping the session and renewing the token, which would otherwise be hand-written against Supabase Auth's API. psycopg is what SQLAlchemy needs to reach Postgres at all. PyJWT checks token signatures against Supabase's public keys, which isn't something to hand-roll.
-- **PDFs:** ReportLab is the most used Python library for making PDFs, under a BSD licence, and makes both quotes' and invoices' PDFs. It and Pillow install from uv as wheels, with nothing for the system to provide, so they run on Render's native Python runtime. WeasyPrint, which turns HTML into PDF, would need Pango from the system, so it can't. Pillow also checks the logo (B21), so it isn't a second new library. The fonts the PDFs carry are the app's own three, as TTF files under the OFL in `company/fonts/`, since the npm packages hold only web fonts.
-- **pypdf:** for the tests only. They read a PDF's text back to check its figures, and a cut-down font stores glyph numbers, so it takes a reader that follows the font's map back to letters. Pure Python, with no dependencies, under a BSD licence.
-- **Fonts in the shared app:** the same Fontsource files are built into `frontend/dist`, so the shared app loads nothing from outside its own address but Supabase.
+- **No migrations:** the desktop app starts from one `schema.sql`, because it has no older data files to carry forward. A later version that changes the tables would add what's needed to bring an older file along.
+- **PDFs:** pdfkit is a widely used pure JavaScript library for making PDFs, and runs in Electron's Node with nothing for the system to provide. Quotes' and invoices' pages are laid out by `frontend/src/company/layout.ts`, from the same JSON as the preview, and pdfkit only draws what the layout says, with the app's own three fonts as TTF files under the OFL in `desktop/backend/fonts/`, since the npm packages hold only web fonts.
+- **unpdf:** for the tests only. They read a PDF's text back to check its figures, and a cut-down font stores glyph numbers, so it takes a reader that follows the font's map back to letters.
+- **Fonts in the app:** the same Fontsource files are built into `frontend/dist`, which the app serves from its own address, so it loads nothing from outside.

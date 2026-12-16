@@ -71,3 +71,22 @@ The tests now run against the built desktop app, driven with Playwright's Electr
 - `security` "in a real browser, a page from another local address can't reach anything" is now "the app can't reach another address: a read, a write and a file from another address all fail".
 - `security` "files outside the frontend aren't served, however the address is written", "a database file is never served…" and "the app's own files are still served" keep their checks, reading through the app's own address. The Vite-only forms (`/@fs`, `?raw`) stay in the list, and a browser tidies `/../` itself, so the forms with `..%2f` and `..%5c` stand in for it. "the app's own files are still served" reads the built script where it read `/src/main.tsx`.
 - `start` "a taken port stops the start with a plain message" and "a port taken only on the other local address stops the start too": the app uses no port.
+
+## Removing the Python backend and the sign-in code
+
+Python, uv, Render and Supabase are gone, so the tests that only existed for them are gone too.
+
+### Removed
+
+- All of `backend/tests/*.py` (the Python backend's pytest tests). Every one had already been moved to `desktop/backend/**/*.test.ts` or `e2e/`, as listed above. `backend/tests/characterization/` and `backend/reference/recordings/` stay, because the parity and PDF tests read them.
+- `frontend/src/components/SignIn.test.tsx` and `lib/session.test.ts`: the sign-in screen and the stored session no longer exist.
+- `lib/api.test.ts`: the "signing in" group (token sent, 401 handling, session ended) and the "shared app" connection message. The one connection message ("Can't reach Accountable. Check that it's still running.") keeps its test.
+- `UserMenu.test.tsx`: "signs out…". `App.test.tsx`: the "signed out" group, and "Sign in" as the first screen. `main.test.tsx`: the sign-in step.
+- `crm/queries.test.tsx`: "a move still on its way when its session ends" and the shared-app tick message.
+- `products/pages/Products.test.tsx`: "archiving, then signing out".
+- `scripts/start.test.mjs`, and in `scripts/setup.test.mjs`, `test-report.test.mjs` and `agent-hooks.test.mjs` the tests of uv (`uvProblem`, the uv guard hook), of the shared app's start (`isReady`, `localEnv`) and of reading pytest results (`readPytest`).
+
+### Added
+
+- `App.test.tsx`: "follows the device from the start when System is saved".
+- The desktop backend's Vitest run has a coverage threshold of 80% (`desktop/vitest.config.ts`), as `INTENT.md` asks. It stands at about 95% of lines.

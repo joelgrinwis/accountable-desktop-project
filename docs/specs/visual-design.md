@@ -15,7 +15,7 @@ Dark mode keeps the brand skill's page and Sea Mist ink, but not its black panel
 | Token | Light | Dark | Use |
 |---|---|---|---|
 | Page | `#F0F4F5` | `#04232E` | Page background, row hover, inputs including the search box, secondary buttons, percentage pills, the highlighted menu item and search result |
-| Panel | `#FFFFFF` | `#0B3240` | Panels, cards, the top bar, the sign-in panel, the revenue figure's backing |
+| Panel | `#FFFFFF` | `#0B3240` | Panels, cards, the top bar, the revenue figure's backing |
 | Raised | `#FFFFFF` | `#12404F` | Dialogs, the menu, search results, picker lists, chart tooltips and messages, which float over the rest |
 | Ink | `#073B4C` Midnight | `#CDD8DB` Sea Mist | Body text and headings, the revenue line, the deals-won bars, the Won fill, the cash flow's balance line |
 | Ink on Won | `#CDD8DB` Sea Mist | `#073B4C` Midnight | Text on the Won fill |
@@ -28,8 +28,8 @@ Dark mode keeps the brand skill's page and Sea Mist ink, but not its black panel
 | Soft Coral | `#FBC6B5` | `#815F56` | Money expected out on the cash flow, halfway between Coral and the panel |
 | Soft Marigold | `#FFE0A2` | `#857A43` | The cash flow's likely deals band, halfway between Marigold and the panel |
 | Focus ring | `#118AB2` Cerulean | `#4CB3D6` | Focus rings, a lighter Cerulean in dark mode so it shows on every layer |
-| Primary | `#06D6A0` Sea Green, Midnight text | Same | Main buttons, including Sign in, current section, the chosen period on Profit and loss, the paid part of an invoice's bar, the chosen design's ring, money in on the cash flow |
-| Secondary | `#FFC145` Marigold, Midnight text | Same | The initials circle, on the menu button and the local copy's sign-in screen |
+| Primary | `#06D6A0` Sea Green, Midnight text | Same | Main buttons, including Save, current section, the chosen period on Profit and loss, the paid part of an invoice's bar, the chosen design's ring, money in on the cash flow |
+| Secondary | `#FFC145` Marigold, Midnight text | Same | The initials circle, on the menu button |
 | Sea Green text | `#047A5B` | `#51E2BC` | If Sea Green is ever needed as text, and a switch's track while it's on |
 | Marigold text | `#866522` | `#FFD47D` | If Marigold is ever needed as text |
 | Raspberry text | `#D23E62` | `#F591A9` | Error messages beside a field. Light mode uses the Alert chip's shade |
@@ -199,19 +199,13 @@ Plain business English, short labels, no exclamation marks.
 | Where | Text |
 |---|---|
 | Buttons | Add deal, Save deal, Delete deal, Log activity, Add product, Save product, Archive, Restore, New quote, Save quote, Mark as sent, Accept, Decline, Copy to new draft, New invoice, Add line, Save draft, Issue invoice, Delete draft, Record payment, Void, Download PDF, Choose logo, Remove logo, Add bill, Save bill, Delete bill, Mark paid, Mark unpaid, Undo, Show all bills |
-| Menu button, for screen readers | Menu for Alex Rivera |
-| Menu | Theme. Light. Dark. System. Accounting. Profit and loss. Balance sheet. Journal. Aged balances. Company settings. Sign out. |
+| Menu button, for screen readers | Menu for Joel Grinwis |
+| Menu | Theme. Light. Dark. System. Accounting. Profit and loss. Balance sheet. Journal. Aged balances. Company settings. |
 | Balance sheet | Balance sheet. Date. What the business owns. What it owes and what's the owner's. Cash. Receivable. Payable. Tax payable. Owner's equity. Profit to date. Total. The two sides are equal. Out of balance. What the business owns is $120.00 more than what it owes and what belongs to the owner. What it owes and what belongs to the owner is $120.00 more than what the business owns. Nothing in the books by this date. |
 | Balance sheet entries | Cash up to Oct 31, 2026. Profit to date up to Oct 31, 2026. Balance on Oct 31, 2026. Showing 100 of 230. Show more. No entries up to Oct 31, 2026. Invoice issued. Payment recorded. Bill added. Bill paid. Opening balance set. Invoice voided. Payment deleted. Bill changed. Bill marked unpaid. Bill deleted. Opening balance changed. Opening balance cleared. |
 | Aged balances | Aged balances. Balances as of Oct 31, 2026. Balances as of. Back to today. Customers. Suppliers. Money customers owe on issued invoices, by how late it is. Money the business owes on bills, by how late it is. Organization. Not yet due. 1 to 30 days. 31 to 60 days. 61 to 90 days. Over 90 days. Total owed. Total. Show 25 more. Nothing owed. Customers owe nothing on this day. The business owes nothing on this day. Not yet due. 12 days. |
 | Journal and ledgers | Journal. 230 entries. Search description or document. All accounts. From. To. Clear filters. Reversal. Reversed. Account. Debit. Credit. Total. Load more. Showing 100 of 230 entries. All entries. Balance. No entries match. No entries yet. They appear here as invoices, payments and bills are entered. No entries in this account yet. This account no longer exists. Accounting. Hide accounting. No entries. |
-| Sign-in | Sign in. Email. Password. |
-| Sign-in failed | That email and password don't match. |
-| Sign-in service unreachable | Can't reach the sign-in service. Check your internet connection. |
-| Too many sign-in tries | Too many tries. Wait a minute and try again. |
-| Session ended | Your session has ended. Sign in again. |
-| Local copy's sign-in | This is a local copy with made-up data. Choose who to sign in as. |
-| Who added and changed | Added by Alex Rivera on Oct 12, 2026. Last changed by Dana Whitfield on Oct 30, 2026. |
+| Who added and changed | Added by Joel Grinwis on Oct 12, 2026. Last changed by Joel Grinwis on Oct 30, 2026. |
 | Company settings page | Company settings. Company. Tax. Quotes and invoices. Cash. Opening balance. As of. Documents. Design. Accent color. Logo. Save settings. |
 | Opening balance hint | The cash in the bank at the start of that day. The dashboard's cash flow counts from it. Put a minus sign in front if the account was overdrawn. |
 | No company name saved | No company name yet. Enter one below. |
@@ -248,8 +242,7 @@ Plain business English, short labels, no exclamation marks.
 | Profit and loss | Profit and loss. Revenue counts on the day an invoice is issued and expenses on the bill date, so profit isn't the same as cash. Last 12 months. Revenue. Profit. Total expenses. Profit margin. Month. Quarter. Year. Earlier period. Later period. Change from February 2026. so far. New. Q1 2026. |
 | Profit and loss, dialog and empty | Revenue, March 2026. 14 entries. Invoice INV-0042. Bill 8841 from Northwind Software. Issued. Voided. Added. Changed. Deleted. Reversal. Deleted bill. Deleted invoice. Show more. Close. The chart will show here once you've issued an invoice or added a bill. |
 | Empty follow-ups | No follow-ups due. |
-| Connection lost, local copy | Can't reach Accountable. Check that it's still running. |
-| Connection lost, shared app | Can't reach Accountable. Check your internet connection. |
+| Connection lost | Can't reach Accountable. Check that it's still running. |
 | Failed read | Couldn't load this. |
 | Failed read, with something already showing | Couldn't refresh this, so it may be out of date. |
 | Delete dialog | Delete Harbor & Pine? Its 4 contacts and 3 deals will stay, with no organization. This can't be undone. |
@@ -266,7 +259,7 @@ Money always carries its currency, as in `$48,000`. A product's price also carri
 - **Mockup 3, Deal wall:** the style of the pipeline board.
 - **A top-down sales funnel** in place of Mockup 2's funnel bars, in the style common in sales CRMs.
 
-Organizations, Contacts, Deals, Products, Quotes, Invoices, Bills, the record pages, the dashboard's Money section, Profit and loss and the Balance sheet aren't in the mockup, and follow the screens in [profit-and-loss.md](profit-and-loss.md#screens), [balance-sheet.md](balance-sheet.md#screens), [records.md](records.md#screens), [products.md](products.md#screens), [quotes.md](quotes.md#screens), [invoices.md](invoices.md#screens), [bills.md](bills.md#screens) and [cash-flow.md](cash-flow.md#screens), with the Money section laid out as one in [dashboard.md](dashboard.md#dashboard-1), with the same shell, colors and type. Nor is the quote document, the preview and the PDF, which [quotes.md](quotes.md#quote-document) sets out, or the invoice's three designs, which [invoices.md](invoices.md#designs) sets out. Nor are the sign-in screen, the search results, the menu and the Company settings page, which follow their own screens in [user.md](user.md#sign-in-screen), [search.md](search.md#search-box-and-results), [shell.md](shell.md#shell) and [settings.md](settings.md#company-settings-page). The mockup's top bar has no Products, Quotes, Invoices or Bills section, search box or menu, and ends with the date. Mockups 1 to 3 stay in `docs/mockups/` as a record of the options, and aren't a reference. The figures in the mockups come from `docs/mockups/shared.js` and are examples. The app's sample data follows M1 to M6.
+Organizations, Contacts, Deals, Products, Quotes, Invoices, Bills, the record pages, the dashboard's Money section, Profit and loss and the Balance sheet aren't in the mockup, and follow the screens in [profit-and-loss.md](profit-and-loss.md#screens), [balance-sheet.md](balance-sheet.md#screens), [records.md](records.md#screens), [products.md](products.md#screens), [quotes.md](quotes.md#screens), [invoices.md](invoices.md#screens), [bills.md](bills.md#screens) and [cash-flow.md](cash-flow.md#screens), with the Money section laid out as one in [dashboard.md](dashboard.md#dashboard-1), with the same shell, colors and type. Nor is the quote document, the preview and the PDF, which [quotes.md](quotes.md#quote-document) sets out, or the invoice's three designs, which [invoices.md](invoices.md#designs) sets out. Nor are the search results, the menu and the Company settings page, which follow their own screens in [user.md](user.md#sign-in-screen), [search.md](search.md#search-box-and-results), [shell.md](shell.md#shell) and [settings.md](settings.md#company-settings-page). The mockup's top bar has no Products, Quotes, Invoices or Bills section, search box or menu, and ends with the date. Mockups 1 to 3 stay in `docs/mockups/` as a record of the options, and aren't a reference. The figures in the mockups come from `docs/mockups/shared.js` and are examples. The app's sample data follows M1 to M6.
 
 The mockups show light mode only. Dark mode follows the dark values in [Color tokens](#color-tokens), and `docs/mockups/dark-mode/` holds screenshots of the dashboard and the pipeline in both modes, at 1440 by 900 with the sample data.
 
