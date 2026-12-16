@@ -79,6 +79,20 @@ function unitLayers(report, text) {
       read: () => readPytest(text("backend.xml")),
     },
     {
+      name: "Desktop",
+      command: node,
+      args: [
+        bin("vitest", "vitest.mjs"),
+        "run",
+        "--root",
+        "desktop",
+        "--reporter=default",
+        "--reporter=json",
+        `--outputFile.json=${report("desktop.json")}`,
+      ],
+      read: () => readVitest(text("desktop.json"), ROOT),
+    },
+    {
       name: "Frontend",
       command: node,
       args: [
