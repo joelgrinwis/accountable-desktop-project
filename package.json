@@ -20,9 +20,15 @@
     "record:backend": "uv run --frozen python backend/reference/record.py",
     "seed": "node scripts/data.mjs seed",
     "empty": "node scripts/data.mjs empty",
-    "desktop": "npm run build --workspace frontend && tsc -p desktop && node scripts/copy-desktop-files.mjs && electron ."
+    "desktop": "npm run build --workspace frontend && tsc -p desktop && node scripts/copy-desktop-files.mjs && electron .",
+    "make": "node scripts/make.mjs"
   },
   "devDependencies": {
+    "@electron-forge/cli": "^8.1.1",
+    "@electron-forge/maker-deb": "^8.1.1",
+    "@electron-forge/maker-dmg": "^8.1.1",
+    "@electron-forge/maker-squirrel": "^8.1.1",
+    "@electron-forge/maker-zip": "^8.1.1",
     "@eslint/js": "^9.39.5",
     "@playwright/test": "^1.64.1",
     "@types/node": "^26.6.6",
@@ -42,7 +48,10 @@
   },
   "allowScripts": {
     "electron": true,
-    "lefthook": true
+    "lefthook": true,
+    "electron-winstaller": true,
+    "macos-alias": true,
+    "fs-xattr": true
   },
   "main": "desktop/dist/desktop/main.js",
   "dependencies": {
