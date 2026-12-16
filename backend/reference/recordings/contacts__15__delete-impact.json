@@ -1,0 +1,9 @@
+{
+  "body": {
+    "activities": 1,
+    "deals": 5
+  },
+  "path": "/api/contacts/15/delete-impact",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 27,
+          "kind": "contact",
+          "name": "Beth Ortiz"
+        },
+        "at": "2026-08-29T11:22:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Budget confirmed for next quarter",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 267,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/27/timeline",
+  "query": {},
+  "status": 200
+}

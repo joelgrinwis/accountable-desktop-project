@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-05-23",
+    "created_at": "2026-04-29T10:45:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 15000,
+    "id": 46,
+    "main_contact_id": 23,
+    "main_contact_name": "Yuki Tanaka",
+    "name": "Integration",
+    "organization_id": 23,
+    "organization_name": "Alder & Finch Legal",
+    "position": -9,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-05-23T14:53:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "value": 15000
+  },
+  "path": "/api/deals/46",
+  "query": {},
+  "status": 200
+}

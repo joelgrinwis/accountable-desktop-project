@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-03-03",
+    "created_at": "2026-02-07T15:50:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 0,
+    "id": 71,
+    "main_contact_id": 15,
+    "main_contact_name": "Ana Costa",
+    "name": "Upgrade",
+    "organization_id": 15,
+    "organization_name": "Brightwater Solar",
+    "position": -2,
+    "probability": 0,
+    "stage": "lost",
+    "updated_at": "2026-03-03T11:58:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 6000
+  },
+  "path": "/api/deals/71",
+  "query": {},
+  "status": 200
+}

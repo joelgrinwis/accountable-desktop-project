@@ -1,0 +1,83 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-08-27T10:25:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "deal": {
+      "id": 59,
+      "name": "Team training",
+      "stage": "won"
+    },
+    "decided_on": "2026-09-13",
+    "id": 6,
+    "lines": [
+      {
+        "amount_cents": 96000,
+        "description": "One named user, with every module and updates.",
+        "id": 15,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 2,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 170000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 16,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 2,
+        "unit_price_cents": 85000
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 17,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 394000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 18,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 394000
+      }
+    ],
+    "number": "QT-0006",
+    "prepared_for": {
+      "contact": "Jonas Weber",
+      "email": "jonas.weber@kestrelfreight.example",
+      "organization": "Kestrel Freight"
+    },
+    "quote_date": "2026-08-27",
+    "sent_on": "2026-08-28",
+    "status": "accepted",
+    "subtotal_cents": 900000,
+    "tax_cents": 79875,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 979875,
+    "updated_at": "2026-09-13T15:34:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "valid_until": "2026-09-26"
+  },
+  "path": "/api/quotes/6",
+  "query": {},
+  "status": 200
+}

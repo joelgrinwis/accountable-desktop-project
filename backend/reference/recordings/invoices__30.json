@@ -1,0 +1,91 @@
+{
+  "body": {
+    "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-15T14:16:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 65,
+      "name": "Upgrade"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-11-14",
+    "id": 30,
+    "issue_date": "2026-10-15",
+    "issue_order": 30,
+    "issued_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "lines": [
+      {
+        "amount_cents": 524700,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 89,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 106,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 90,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125300,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 91,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125300
+      }
+    ],
+    "number": "INV-0030",
+    "organization": {
+      "id": 15,
+      "name": "Brightwater Solar"
+    },
+    "owed_cents": 1197625,
+    "paid_cents": 0,
+    "payments": [],
+    "quote": {
+      "id": 12,
+      "number": "QT-0012",
+      "tax_label": "Sales tax",
+      "tax_rate": "8.875"
+    },
+    "quote_id": 12,
+    "shows_as": "issued",
+    "status": "issued",
+    "subtotal_cents": 1100000,
+    "tax_cents": 97625,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1197625,
+    "updated_at": "2026-10-15T15:16:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/30",
+  "query": {},
+  "status": 200
+}

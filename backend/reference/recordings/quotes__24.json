@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-24T12:47:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deal": {
+      "id": 36,
+      "name": "Security review",
+      "stage": "negotiation"
+    },
+    "decided_on": null,
+    "id": 24,
+    "lines": [
+      {
+        "amount_cents": 2301750,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 67,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 465,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 68,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 69,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125000
+      }
+    ],
+    "number": "QT-0024",
+    "prepared_for": {
+      "contact": "Li Wei",
+      "email": "li.wei@marlowe.example",
+      "organization": "Marlowe Insurance"
+    },
+    "quote_date": "2026-10-24",
+    "sent_on": null,
+    "status": "draft",
+    "subtotal_cents": 2876750,
+    "tax_cents": 255312,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 3132062,
+    "updated_at": "2026-10-24T15:47:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "valid_until": "2026-11-23"
+  },
+  "path": "/api/quotes/24",
+  "query": {},
+  "status": 200
+}

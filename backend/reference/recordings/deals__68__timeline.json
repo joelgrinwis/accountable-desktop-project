@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-10-30T12:07:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 177,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-10-22T15:50:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 176,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-10-19T16:31:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 204,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-10-14T10:33:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 175,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-10-08T11:14:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 203,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-10-06T13:16:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 174,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-09-28T14:57:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 202,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/68/timeline",
+  "query": {},
+  "status": 200
+}

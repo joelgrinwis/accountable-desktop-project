@@ -1,0 +1,104 @@
+{
+  "body": {
+    "bill_to": "Tallgrass Foods\nAttn: Tomás Reyes\ntomas.reyes@tallgrassfoods.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-09-28T15:25:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 62,
+      "name": "Data clean-up"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-10-28",
+    "id": 27,
+    "issue_date": "2026-09-28",
+    "issue_order": 27,
+    "issued_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "lines": [
+      {
+        "amount_cents": 2024550,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 82,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 409,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 83,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125450,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 84,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125450
+      }
+    ],
+    "number": "INV-0027",
+    "organization": {
+      "id": 12,
+      "name": "Tallgrass Foods"
+    },
+    "owed_cents": 0,
+    "paid_cents": 2830750,
+    "payments": [
+      {
+        "amount_cents": 2830750,
+        "created_at": "2026-10-03T11:22:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "id": 30,
+        "method": "check",
+        "paid_on": "2026-10-03",
+        "reference": "Check 1438"
+      }
+    ],
+    "quote": {
+      "id": 9,
+      "number": "QT-0009",
+      "tax_label": "Sales tax",
+      "tax_rate": "8.875"
+    },
+    "quote_id": 9,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 2600000,
+    "tax_cents": 230750,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 2830750,
+    "updated_at": "2026-09-28T16:25:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/27",
+  "query": {},
+  "status": 200
+}

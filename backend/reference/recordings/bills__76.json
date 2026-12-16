@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 180000,
+    "bill_date": "2026-09-10",
+    "bill_number": "SA-2213",
+    "category": "other",
+    "created_at": "2026-09-11T16:15:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-10-10",
+    "id": 76,
+    "notes": "Quarterly accounts",
+    "organization": {
+      "id": 11,
+      "name": "Stonebridge Accounting"
+    },
+    "paid_on": "2026-10-08",
+    "tax_cents": 15975,
+    "total_cents": 195975,
+    "updated_at": "2026-10-08T13:32:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/76",
+  "query": {},
+  "status": 200
+}

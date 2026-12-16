@@ -1,0 +1,100 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 21,
+          "kind": "deal",
+          "name": "Delivery routing"
+        },
+        "at": "2026-10-30T15:14:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 11,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 21,
+          "kind": "deal",
+          "name": "Delivery routing"
+        },
+        "at": "2026-10-26T15:34:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 63,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 21,
+          "kind": "deal",
+          "name": "Delivery routing"
+        },
+        "at": "2026-10-24T10:57:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 10,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 21,
+          "kind": "deal",
+          "name": "Delivery routing"
+        },
+        "at": "2026-10-22T10:17:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 62,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 21,
+          "kind": "deal",
+          "name": "Delivery routing"
+        },
+        "at": "2026-10-18T13:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 61,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 5
+  },
+  "path": "/api/deals/21/timeline",
+  "query": {},
+  "status": 200
+}

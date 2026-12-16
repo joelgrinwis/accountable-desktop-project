@@ -1,0 +1,120 @@
+{
+  "body": {
+    "bill_to": "Juniper Health\nAttn: Hannah Okafor\nhannah.okafor@juniperhealth.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-04-28T10:36:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 45,
+      "name": "Team training"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-05-28",
+    "id": 9,
+    "issue_date": "2026-04-28",
+    "issue_order": 9,
+    "issued_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "lines": [
+      {
+        "amount_cents": 720000,
+        "description": "One named user, with every module and updates.",
+        "id": 25,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 15,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 170000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 26,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 2,
+        "unit_price_cents": 85000
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 27,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 370000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 28,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 370000
+      }
+    ],
+    "number": "INV-0009",
+    "organization": {
+      "id": 14,
+      "name": "Juniper Health"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1633125,
+    "payments": [
+      {
+        "amount_cents": 979875,
+        "created_at": "2026-05-03T09:16:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "id": 12,
+        "method": "check",
+        "paid_on": "2026-05-03",
+        "reference": "Check 1204"
+      },
+      {
+        "amount_cents": 653250,
+        "created_at": "2026-05-14T14:33:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "id": 13,
+        "method": "bank_transfer",
+        "paid_on": "2026-05-14",
+        "reference": "Wire 4696"
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1500000,
+    "tax_cents": 133125,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1633125,
+    "updated_at": "2026-04-28T11:36:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/9",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-05",
+    "created_at": "2026-10-02T09:04:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 18200,
+    "id": 33,
+    "main_contact_id": 22,
+    "main_contact_name": "Nora Hale",
+    "name": "Online store",
+    "organization_id": 22,
+    "organization_name": "Summit Trail Outfitters",
+    "position": -4,
+    "probability": 70,
+    "stage": "negotiation",
+    "updated_at": "2026-10-26T16:55:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 26000
+  },
+  "path": "/api/deals/33",
+  "query": {},
+  "status": 200
+}

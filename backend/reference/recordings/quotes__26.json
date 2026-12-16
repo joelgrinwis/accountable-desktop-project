@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-24T16:39:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deal": {
+      "id": 34,
+      "name": "Three-year service contract",
+      "stage": "negotiation"
+    },
+    "decided_on": null,
+    "id": 26,
+    "lines": [
+      {
+        "amount_cents": 5266240,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 73,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 1120,
+        "unit_price_cents": 4702
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 74,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 75,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125000
+      }
+    ],
+    "number": "QT-0026",
+    "prepared_for": {
+      "contact": "Jonas Weber",
+      "email": "jonas.weber@kestrelfreight.example",
+      "organization": "Kestrel Freight"
+    },
+    "quote_date": "2026-10-24",
+    "sent_on": null,
+    "status": "draft",
+    "subtotal_cents": 5841240,
+    "tax_cents": 518410,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 6359650,
+    "updated_at": "2026-10-24T16:39:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "valid_until": "2026-11-23"
+  },
+  "path": "/api/quotes/26",
+  "query": {},
+  "status": 200
+}

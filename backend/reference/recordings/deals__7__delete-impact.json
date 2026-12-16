@@ -1,0 +1,12 @@
+{
+  "body": {
+    "activities": 3,
+    "held_by": [],
+    "stage_changes": 0,
+    "value": 16000,
+    "won": false
+  },
+  "path": "/api/deals/7/delete-impact",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,64 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 8,
+          "kind": "deal",
+          "name": "Patient portal"
+        },
+        "at": "2026-10-25T12:31:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Renewal date is in their contract",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 24,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 8,
+          "kind": "deal",
+          "name": "Patient portal"
+        },
+        "at": "2026-10-24T15:14:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Confirmed the meeting time",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 23,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 8,
+          "kind": "deal",
+          "name": "Patient portal"
+        },
+        "at": "2026-10-23T10:57:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Went over the scope on a call",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 22,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 3
+  },
+  "path": "/api/deals/8/timeline",
+  "query": {},
+  "status": 200
+}

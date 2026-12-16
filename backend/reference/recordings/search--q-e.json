@@ -1,0 +1,134 @@
+{
+  "body": {
+    "contacts": {
+      "count": 53,
+      "results": [
+        {
+          "id": 2,
+          "name": "Elena Petrova",
+          "organization_name": "Lantern Hotels"
+        },
+        {
+          "id": 58,
+          "name": "Eli Garcia",
+          "organization_name": "Oakhaven Care"
+        },
+        {
+          "id": 32,
+          "name": "Eli Zhou",
+          "organization_name": "Bluebird Bakery"
+        },
+        {
+          "id": 33,
+          "name": "Emma Garcia",
+          "organization_name": "Saltmarsh Studio"
+        },
+        {
+          "id": 59,
+          "name": "Emma Nolan",
+          "organization_name": "Stonebridge Accounting"
+        }
+      ]
+    },
+    "deals": {
+      "count": 66,
+      "results": [
+        {
+          "id": 5,
+          "name": "Booking system",
+          "organization_name": "Fernhill Veterinary",
+          "stage": "new"
+        },
+        {
+          "id": 3,
+          "name": "Brand refresh",
+          "organization_name": "Saltmarsh Studio",
+          "stage": "new"
+        },
+        {
+          "id": 14,
+          "name": "Campus network upgrade",
+          "organization_name": "Willow Creek Schools",
+          "stage": "qualified"
+        },
+        {
+          "id": 25,
+          "name": "Case management",
+          "organization_name": "Alder & Finch Legal",
+          "stage": "proposal"
+        },
+        {
+          "id": 52,
+          "name": "Data clean-up",
+          "organization_name": "Ironwood Joinery",
+          "stage": "won"
+        }
+      ]
+    },
+    "organizations": {
+      "count": 28,
+      "results": [
+        {
+          "id": 23,
+          "industry": "Professional services",
+          "name": "Alder & Finch Legal"
+        },
+        {
+          "id": 8,
+          "industry": "Food and drink",
+          "name": "Bluebird Bakery"
+        },
+        {
+          "id": 15,
+          "industry": "Energy",
+          "name": "Brightwater Solar"
+        },
+        {
+          "id": 26,
+          "industry": "Software",
+          "name": "Cloudline Hosting"
+        },
+        {
+          "id": 3,
+          "industry": "Construction",
+          "name": "Cobalt Ridge Roofing"
+        }
+      ]
+    },
+    "products": {
+      "count": 9,
+      "results": [
+        {
+          "id": 3,
+          "name": "Extra user seat, per month",
+          "unit_price_cents": 4950
+        },
+        {
+          "id": 8,
+          "name": "Data migration, per system",
+          "unit_price_cents": 450000
+        },
+        {
+          "id": 10,
+          "name": "Front desk kiosk",
+          "unit_price_cents": 114999
+        },
+        {
+          "id": 2,
+          "name": "Group-wide license, per site per year",
+          "unit_price_cents": 960000
+        },
+        {
+          "id": 5,
+          "name": "Premium support plan",
+          "unit_price_cents": 780000
+        }
+      ]
+    }
+  },
+  "path": "/api/search",
+  "query": {
+    "q": "e"
+  },
+  "status": 200
+}

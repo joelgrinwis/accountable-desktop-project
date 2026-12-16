@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Juniper Health\nAttn: Hannah Okafor\nhannah.okafor@juniperhealth.example",
+      "deal": {
+        "id": 56,
+        "name": "Onboarding package"
+      },
+      "due_date": "2026-09-22",
+      "id": 21,
+      "issue_date": "2026-08-23",
+      "issue_order": 21,
+      "number": "INV-0021",
+      "organization": {
+        "id": 14,
+        "name": "Juniper Health"
+      },
+      "owed_cents": 0,
+      "quote_id": 3,
+      "shows_as": "paid",
+      "total_cents": 1905313
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 56
+  },
+  "status": 200
+}

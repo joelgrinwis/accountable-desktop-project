@@ -1,0 +1,24 @@
+{
+  "body": {
+    "contacts": [],
+    "created_at": "2025-10-16T11:34:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deals": [],
+    "id": 30,
+    "industry": "Marketing",
+    "name": "Signalbox Marketing",
+    "notes": "Online ads, and our stand at the trade show.",
+    "updated_at": "2025-10-16T11:34:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "website": "https://www.signalbox.example"
+  },
+  "path": "/api/organizations/30",
+  "query": {},
+  "status": 200
+}

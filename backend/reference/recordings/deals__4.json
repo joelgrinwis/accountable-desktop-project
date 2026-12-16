@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-12-02",
+    "created_at": "2026-10-27T16:51:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 1500,
+    "id": 4,
+    "main_contact_id": 8,
+    "main_contact_name": "Ines Moreau",
+    "name": "Online ordering",
+    "organization_id": 8,
+    "organization_name": "Bluebird Bakery",
+    "position": -3,
+    "probability": 5,
+    "stage": "new",
+    "updated_at": "2026-10-27T16:51:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 30000
+  },
+  "path": "/api/deals/4",
+  "query": {},
+  "status": 200
+}

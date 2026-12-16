@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 175000,
+    "bill_date": "2025-12-20",
+    "bill_number": "SB-1291",
+    "category": "marketing",
+    "created_at": "2025-12-21T16:07:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-01-19",
+    "id": 12,
+    "notes": "Online ads",
+    "organization": {
+      "id": 30,
+      "name": "Signalbox Marketing"
+    },
+    "paid_on": "2026-01-16",
+    "tax_cents": 0,
+    "total_cents": 175000,
+    "updated_at": "2026-01-16T13:24:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/12",
+  "query": {},
+  "status": 200
+}

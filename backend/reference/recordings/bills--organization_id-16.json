@@ -1,0 +1,25 @@
+{
+  "body": [
+    {
+      "amount_cents": 640000,
+      "bill_date": "2026-06-03",
+      "bill_number": "POL-88301",
+      "category": "other",
+      "due_date": "2026-07-03",
+      "id": 52,
+      "notes": "Yearly business insurance",
+      "organization": {
+        "id": 16,
+        "name": "Marlowe Insurance"
+      },
+      "paid_on": "2026-06-30",
+      "tax_cents": 0,
+      "total_cents": 640000
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 16
+  },
+  "status": 200
+}

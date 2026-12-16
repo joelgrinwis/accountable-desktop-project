@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-05-28",
+    "created_at": "2026-04-30T15:02:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 24000,
+    "id": 47,
+    "main_contact_id": 8,
+    "main_contact_name": "Ines Moreau",
+    "name": "Upgrade",
+    "organization_id": 8,
+    "organization_name": "Bluebird Bakery",
+    "position": -10,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-05-28T11:10:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 24000
+  },
+  "path": "/api/deals/47",
+  "query": {},
+  "status": 200
+}

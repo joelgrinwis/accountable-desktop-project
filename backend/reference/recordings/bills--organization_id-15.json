@@ -1,0 +1,8 @@
+{
+  "body": [],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 15
+  },
+  "status": 200
+}

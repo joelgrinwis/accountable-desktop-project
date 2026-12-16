@@ -1,0 +1,73 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-07-14T16:43:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill IJ-5530 from Ironwood Joinery",
+        "document": "IJ-5530",
+        "entry_date": "2026-07-13",
+        "event": "bill_added",
+        "id": 117,
+        "kind": "bill",
+        "label": "IJ-5530 from Ironwood Joinery",
+        "lines": [
+          {
+            "account": "expense_office",
+            "credit_cents": 0,
+            "debit_cents": 860113
+          },
+          {
+            "account": "payable",
+            "credit_cents": 860113,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/60",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 60
+      },
+      {
+        "created_at": "2026-08-06T13:00:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Bill IJ-5530 paid",
+        "document": "IJ-5530",
+        "entry_date": "2026-08-06",
+        "event": "bill_paid",
+        "id": 118,
+        "kind": "bill_payment",
+        "label": "IJ-5530 from Ironwood Joinery",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 860113
+          },
+          {
+            "account": "cash",
+            "credit_cents": 860113,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/60",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 60
+      }
+    ],
+    "total": 2
+  },
+  "path": "/api/books/entries",
+  "query": {
+    "kind": "bill",
+    "source_id": 60
+  },
+  "status": 200
+}

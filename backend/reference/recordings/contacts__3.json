@@ -1,0 +1,34 @@
+{
+  "body": {
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "deals": [
+      {
+        "close_date": "2026-12-04",
+        "id": 9,
+        "name": "Site safety audit",
+        "stage": "new",
+        "value": 28000
+      }
+    ],
+    "email": "owen.walsh@cobaltridge.example",
+    "id": 3,
+    "job_title": "Managing Director",
+    "name": "Owen Walsh",
+    "organization_id": 3,
+    "organization_name": "Cobalt Ridge Roofing",
+    "phone": "(212) 555-0102",
+    "status": "lead",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/contacts/3",
+  "query": {},
+  "status": 200
+}

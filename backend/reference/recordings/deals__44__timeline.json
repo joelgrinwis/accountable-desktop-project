@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 44,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-04-23T12:19:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 81,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 44,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-04-14T15:02:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 80,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 44,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-04-11T16:07:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 132,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 44,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-04-05T10:45:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 79,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 44,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-03-30T11:50:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 131,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 44,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-03-27T13:28:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 78,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 44,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-03-18T14:33:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 130,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/44/timeline",
+  "query": {},
+  "status": 200
+}

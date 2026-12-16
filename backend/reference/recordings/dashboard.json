@@ -1,0 +1,505 @@
+{
+  "body": {
+    "band": [
+      {
+        "count": 11,
+        "stage": "new",
+        "value": 310000
+      },
+      {
+        "count": 9,
+        "stage": "qualified",
+        "value": 420000
+      },
+      {
+        "count": 8,
+        "stage": "proposal",
+        "value": 290000
+      },
+      {
+        "count": 8,
+        "stage": "negotiation",
+        "value": 220000
+      }
+    ],
+    "deals_won_last_month": 5,
+    "deals_won_this_month": 6,
+    "expected_revenue": 369500,
+    "expected_share": 30,
+    "follow_ups": {
+      "items": [
+        {
+          "about": {
+            "id": 27,
+            "kind": "deal",
+            "name": "Renewal and upgrade"
+          },
+          "description": "Send revised quote",
+          "follow_up_date": "2026-10-12",
+          "id": 285,
+          "overdue": true
+        },
+        {
+          "about": {
+            "id": 35,
+            "kind": "deal",
+            "name": "Payroll integration"
+          },
+          "description": "Call about payroll sign-off",
+          "follow_up_date": "2026-10-20",
+          "id": 286,
+          "overdue": true
+        },
+        {
+          "about": {
+            "id": 32,
+            "kind": "deal",
+            "name": "Data migration"
+          },
+          "description": "Chase signed order form",
+          "follow_up_date": "2026-10-26",
+          "id": 287,
+          "overdue": true
+        },
+        {
+          "about": {
+            "id": 3,
+            "kind": "contact",
+            "name": "Owen Walsh"
+          },
+          "description": "Book a site visit",
+          "follow_up_date": "2026-10-27",
+          "id": 288,
+          "overdue": true
+        },
+        {
+          "about": {
+            "id": 24,
+            "kind": "contact",
+            "name": "Peter Novak"
+          },
+          "description": "Reply to pricing question",
+          "follow_up_date": "2026-10-29",
+          "id": 289,
+          "overdue": true
+        },
+        {
+          "about": {
+            "id": 19,
+            "kind": "deal",
+            "name": "Portfolio reporting"
+          },
+          "description": "Confirm the budget holder",
+          "follow_up_date": "2026-10-30",
+          "id": 290,
+          "overdue": true
+        },
+        {
+          "about": {
+            "id": 18,
+            "kind": "deal",
+            "name": "Group-wide license"
+          },
+          "description": "Prepare demo notes",
+          "follow_up_date": "2026-10-31",
+          "id": 291,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 34,
+            "kind": "deal",
+            "name": "Three-year service contract"
+          },
+          "description": "Send contract draft",
+          "follow_up_date": "2026-11-02",
+          "id": 292,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 14,
+            "kind": "contact",
+            "name": "Hannah Okafor"
+          },
+          "description": "Introduce the account lead",
+          "follow_up_date": "2026-11-03",
+          "id": 293,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 33,
+            "kind": "deal",
+            "name": "Online store"
+          },
+          "description": "Check delivery dates",
+          "follow_up_date": "2026-11-04",
+          "id": 294,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 36,
+            "kind": "deal",
+            "name": "Security review"
+          },
+          "description": "Call about the security review",
+          "follow_up_date": "2026-11-05",
+          "id": 295,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 23,
+            "kind": "contact",
+            "name": "Yuki Tanaka"
+          },
+          "description": "Share a case study",
+          "follow_up_date": "2026-11-06",
+          "id": 296,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 26,
+            "kind": "deal",
+            "name": "Retail stock sync"
+          },
+          "description": "Review pricing options",
+          "follow_up_date": "2026-11-09",
+          "id": 297,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 22,
+            "kind": "deal",
+            "name": "Team training"
+          },
+          "description": "Agree training dates",
+          "follow_up_date": "2026-11-10",
+          "id": 298,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 23,
+            "kind": "deal",
+            "name": "Front desk kiosks"
+          },
+          "description": "Follow up on the quote",
+          "follow_up_date": "2026-11-12",
+          "id": 299,
+          "overdue": false
+        },
+        {
+          "about": {
+            "id": 4,
+            "kind": "contact",
+            "name": "Priya Nair"
+          },
+          "description": "Book a renewal call",
+          "follow_up_date": "2026-11-16",
+          "id": 300,
+          "overdue": false
+        }
+      ],
+      "overdue": 6,
+      "upcoming": 10
+    },
+    "funnel": [
+      {
+        "carried": null,
+        "stage": "new",
+        "value": 1920500
+      },
+      {
+        "carried": 82,
+        "stage": "qualified",
+        "value": 1573500
+      },
+      {
+        "carried": 70,
+        "stage": "proposal",
+        "value": 1100500
+      },
+      {
+        "carried": 69,
+        "stage": "negotiation",
+        "value": 754500
+      },
+      {
+        "carried": 66,
+        "stage": "won",
+        "value": 494500
+      }
+    ],
+    "late_deals": 5,
+    "months": [
+      {
+        "deals": 1,
+        "label": "Nov",
+        "month": "2025-11",
+        "revenue": 18000
+      },
+      {
+        "deals": 1,
+        "label": "Dec",
+        "month": "2025-12",
+        "revenue": 14500
+      },
+      {
+        "deals": 1,
+        "label": "Jan",
+        "month": "2026-01",
+        "revenue": 21000
+      },
+      {
+        "deals": 2,
+        "label": "Feb",
+        "month": "2026-02",
+        "revenue": 26000
+      },
+      {
+        "deals": 2,
+        "label": "Mar",
+        "month": "2026-03",
+        "revenue": 31500
+      },
+      {
+        "deals": 2,
+        "label": "Apr",
+        "month": "2026-04",
+        "revenue": 28000
+      },
+      {
+        "deals": 2,
+        "label": "May",
+        "month": "2026-05",
+        "revenue": 39000
+      },
+      {
+        "deals": 3,
+        "label": "Jun",
+        "month": "2026-06",
+        "revenue": 44500
+      },
+      {
+        "deals": 3,
+        "label": "Jul",
+        "month": "2026-07",
+        "revenue": 52000
+      },
+      {
+        "deals": 4,
+        "label": "Aug",
+        "month": "2026-08",
+        "revenue": 63500
+      },
+      {
+        "deals": 5,
+        "label": "Sep",
+        "month": "2026-09",
+        "revenue": 72000
+      },
+      {
+        "deals": 6,
+        "label": "Oct",
+        "month": "2026-10",
+        "revenue": 84500
+      }
+    ],
+    "open_deals": 36,
+    "open_pipeline": 1240000,
+    "overdue_follow_ups": 6,
+    "recent": [
+      {
+        "about": {
+          "id": 4,
+          "kind": "contact",
+          "name": "Priya Nair"
+        },
+        "at": "2026-10-30T16:43:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Book a renewal call",
+        "follow_up_date": "2026-11-16",
+        "follow_up_done": false,
+        "id": 300,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 21,
+          "kind": "deal",
+          "name": "Delivery routing"
+        },
+        "at": "2026-10-30T15:14:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 11,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 1,
+          "kind": "deal",
+          "name": "Document archive"
+        },
+        "at": "2026-10-30T14:17:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Sent updated pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 2,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-30T13:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 1,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-30T13:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 5,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 29,
+          "kind": "deal",
+          "name": "Phone system"
+        },
+        "at": "2026-10-30T12:47:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 28,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 68,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2026-10-30T12:07:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 177,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 1,
+          "kind": "deal",
+          "name": "Document archive"
+        },
+        "at": "2026-10-30T11:34:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Budget confirmed for next quarter",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 3,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 23,
+          "kind": "deal",
+          "name": "Front desk kiosks"
+        },
+        "at": "2026-10-30T11:26:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Follow up on the quote",
+        "follow_up_date": "2026-11-12",
+        "follow_up_done": false,
+        "id": 299,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-30T10:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 6,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "revenue_last_month": 72000,
+    "revenue_this_month": 84500,
+    "today": "2026-10-31"
+  },
+  "path": "/api/dashboard",
+  "query": {},
+  "status": 200
+}

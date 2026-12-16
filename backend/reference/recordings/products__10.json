@@ -1,0 +1,22 @@
+{
+  "body": {
+    "active": true,
+    "created_at": "2026-07-03T14:33:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "description": "A touch screen kiosk for check-ins, with a stand.",
+    "id": 10,
+    "name": "Front desk kiosk",
+    "unit_price_cents": 114999,
+    "updated_at": "2026-07-03T14:33:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    }
+  },
+  "path": "/api/products/10",
+  "query": {},
+  "status": 200
+}

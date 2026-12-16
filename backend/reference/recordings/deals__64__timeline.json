@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 64,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-10-10T16:59:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 161,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 64,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-10-01T11:42:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 160,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 64,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-09-28T12:07:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Renewal date is in their contract",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 192,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 64,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-09-22T14:25:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 159,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 64,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-09-16T15:50:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Confirmed the meeting time",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 191,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 64,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-09-13T09:08:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 158,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 64,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-09-04T10:33:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Went over the scope on a call",
+        "follow_up_date": "2026-09-07",
+        "follow_up_done": true,
+        "id": 190,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/64/timeline",
+  "query": {},
+  "status": 200
+}

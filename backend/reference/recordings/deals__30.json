@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-18",
+    "created_at": "2026-09-29T10:13:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 9800,
+    "id": 30,
+    "main_contact_id": 14,
+    "main_contact_name": "Hannah Okafor",
+    "name": "Support add-on",
+    "organization_id": 14,
+    "organization_name": "Juniper Health",
+    "position": -1,
+    "probability": 70,
+    "stage": "negotiation",
+    "updated_at": "2026-10-29T09:04:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "value": 14000
+  },
+  "path": "/api/deals/30",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,233 @@
+{
+  "body": [
+    {
+      "amount_cents": 112000,
+      "bill_date": "2025-12-05",
+      "bill_number": "WT77120",
+      "category": "travel",
+      "due_date": "2026-01-04",
+      "id": 10,
+      "notes": "Flights, Greyfriars Property",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2025-12-29",
+      "tax_cents": 9940,
+      "total_cents": 121940
+    },
+    {
+      "amount_cents": 54000,
+      "bill_date": "2026-01-17",
+      "bill_number": "WT77121",
+      "category": "travel",
+      "due_date": "2026-02-16",
+      "id": 17,
+      "notes": "Train and hotel, Copperline Electric",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-02-13",
+      "tax_cents": 0,
+      "total_cents": 54000
+    },
+    {
+      "amount_cents": 185000,
+      "bill_date": "2026-02-22",
+      "bill_number": "WT77122",
+      "category": "travel",
+      "due_date": "2026-03-24",
+      "id": 25,
+      "notes": "Flights and three nights, Lantern Hotels",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-03-18",
+      "tax_cents": 16419,
+      "total_cents": 201419
+    },
+    {
+      "amount_cents": 67500,
+      "bill_date": "2026-03-22",
+      "bill_number": "WT77123",
+      "category": "travel",
+      "due_date": "2026-04-21",
+      "id": 32,
+      "notes": "Hotel, Fernhill Veterinary",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-04-18",
+      "tax_cents": 5991,
+      "total_cents": 73491
+    },
+    {
+      "amount_cents": 132500,
+      "bill_date": "2026-04-15",
+      "bill_number": "WT77124",
+      "category": "travel",
+      "due_date": "2026-05-15",
+      "id": 38,
+      "notes": "Flights and hotel, Willow Creek Schools",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-05-11",
+      "tax_cents": 11759,
+      "total_cents": 144259
+    },
+    {
+      "amount_cents": 98000,
+      "bill_date": "2026-05-08",
+      "bill_number": "WT77125",
+      "category": "travel",
+      "due_date": "2026-06-07",
+      "id": 44,
+      "notes": "Flights, Oakhaven Care",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-06-02",
+      "tax_cents": 8698,
+      "total_cents": 106698
+    },
+    {
+      "amount_cents": 41250,
+      "bill_date": "2026-06-01",
+      "bill_number": "WT77126",
+      "category": "travel",
+      "due_date": "2026-07-01",
+      "id": 50,
+      "notes": "Train, visit to Harbor & Pine",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-06-25",
+      "tax_cents": 0,
+      "total_cents": 41250
+    },
+    {
+      "amount_cents": 240000,
+      "bill_date": "2026-06-23",
+      "bill_number": "WT77127",
+      "category": "travel",
+      "due_date": "2026-07-23",
+      "id": 55,
+      "notes": "Flights and four nights, Juniper Health",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 21300,
+      "total_cents": 261300
+    },
+    {
+      "amount_cents": 157000,
+      "bill_date": "2026-07-19",
+      "bill_number": "WT77128",
+      "category": "travel",
+      "due_date": "2026-08-18",
+      "id": 62,
+      "notes": "Flights and hotel, Summit Trail Outfitters",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 13934,
+      "total_cents": 170934
+    },
+    {
+      "amount_cents": 89500,
+      "bill_date": "2026-08-09",
+      "bill_number": "WT77129",
+      "category": "travel",
+      "due_date": "2026-09-08",
+      "id": 68,
+      "notes": "Flights, Brightwater Solar",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": "2026-09-04",
+      "tax_cents": 7943,
+      "total_cents": 97443
+    },
+    {
+      "amount_cents": 32000,
+      "bill_date": "2026-08-31",
+      "bill_number": "WT77130",
+      "category": "travel",
+      "due_date": "2026-09-30",
+      "id": 72,
+      "notes": "Train, visit to Northlight Dental",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 0,
+      "total_cents": 32000
+    },
+    {
+      "amount_cents": 214000,
+      "bill_date": "2026-09-19",
+      "bill_number": "WT77131",
+      "category": "travel",
+      "due_date": "2026-10-19",
+      "id": 77,
+      "notes": "Flights and three nights, Tallgrass Foods",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 18993,
+      "total_cents": 232993
+    },
+    {
+      "amount_cents": 126500,
+      "bill_date": "2026-10-13",
+      "bill_number": "WT77132",
+      "category": "travel",
+      "due_date": "2026-11-12",
+      "id": 83,
+      "notes": "Flights and two nights, Kestrel Freight's depot",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 11227,
+      "total_cents": 137727
+    },
+    {
+      "amount_cents": 48000,
+      "bill_date": "2026-10-26",
+      "bill_number": "WT77133",
+      "category": "travel",
+      "due_date": "2026-11-25",
+      "id": 84,
+      "notes": "Train and hotel, visit to Lantern Hotels",
+      "organization": {
+        "id": 29,
+        "name": "Wayfarer Travel"
+      },
+      "paid_on": null,
+      "tax_cents": 4260,
+      "total_cents": 52260
+    }
+  ],
+  "path": "/api/bills",
+  "query": {
+    "organization_id": 29
+  },
+  "status": 200
+}

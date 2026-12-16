@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 54,
+      "deal_name": "Pilot program",
+      "deal_stage": "won",
+      "id": 1,
+      "number": "QT-0001",
+      "organization_id": 12,
+      "organization_name": "Tallgrass Foods",
+      "quote_date": "2026-07-27",
+      "status": "accepted",
+      "subtotal_cents": 700000,
+      "tax_cents": 62125,
+      "total_cents": 762125,
+      "valid_until": "2026-08-26"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 54
+  },
+  "status": 200
+}

@@ -1,0 +1,22 @@
+{
+  "body": {
+    "active": true,
+    "created_at": "2026-01-24T14:17:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "description": "Unlimited users at one site.",
+    "id": 2,
+    "name": "Group-wide license, per site per year",
+    "unit_price_cents": 960000,
+    "updated_at": "2026-10-21T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/products/2",
+  "query": {},
+  "status": 200
+}

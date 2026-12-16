@@ -1,0 +1,84 @@
+{
+  "body": {
+    "accounts": [
+      {
+        "balance_cents": "22346533",
+        "key": "cash",
+        "name": "Cash",
+        "type": "asset"
+      },
+      {
+        "balance_cents": "12830920",
+        "key": "receivable",
+        "name": "Receivable",
+        "type": "asset"
+      },
+      {
+        "balance_cents": "5308107",
+        "key": "payable",
+        "name": "Payable",
+        "type": "liability"
+      },
+      {
+        "balance_cents": "3967127",
+        "key": "tax_payable",
+        "name": "Tax payable",
+        "type": "liability"
+      },
+      {
+        "balance_cents": "4000000",
+        "key": "owners_equity",
+        "name": "Owner's equity",
+        "type": "equity"
+      },
+      {
+        "balance_cents": "44700000",
+        "key": "revenue",
+        "name": "Revenue",
+        "type": "revenue"
+      },
+      {
+        "balance_cents": "3163790",
+        "key": "expense_software",
+        "name": "Software",
+        "type": "expense"
+      },
+      {
+        "balance_cents": "6063250",
+        "key": "expense_contractors",
+        "name": "Contractors",
+        "type": "expense"
+      },
+      {
+        "balance_cents": "1727714",
+        "key": "expense_travel",
+        "name": "Travel",
+        "type": "expense"
+      },
+      {
+        "balance_cents": "6543189",
+        "key": "expense_office",
+        "name": "Office",
+        "type": "expense"
+      },
+      {
+        "balance_cents": "3875938",
+        "key": "expense_marketing",
+        "name": "Marketing",
+        "type": "expense"
+      },
+      {
+        "balance_cents": "1423900",
+        "key": "expense_other",
+        "name": "Other",
+        "type": "expense"
+      }
+    ],
+    "on": "2026-10-31"
+  },
+  "path": "/api/books/balances",
+  "query": {
+    "on": "2026-10-31"
+  },
+  "status": 200
+}

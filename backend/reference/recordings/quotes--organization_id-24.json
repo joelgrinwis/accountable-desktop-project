@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 24,
+      "deal_name": "Press line monitoring",
+      "deal_stage": "proposal",
+      "id": 35,
+      "number": "QT-0035",
+      "organization_id": 24,
+      "organization_name": "Redwood Print",
+      "quote_date": "2026-10-28",
+      "status": "sent",
+      "subtotal_cents": 3782600,
+      "tax_cents": 335706,
+      "total_cents": 4118306,
+      "valid_until": "2026-11-27"
+    },
+    {
+      "deal_id": 57,
+      "deal_name": "Support plan",
+      "deal_stage": "won",
+      "id": 4,
+      "number": "QT-0004",
+      "organization_id": 24,
+      "organization_name": "Redwood Print",
+      "quote_date": "2026-08-15",
+      "status": "accepted",
+      "subtotal_cents": 2800000,
+      "tax_cents": 248500,
+      "total_cents": 3048500,
+      "valid_until": "2026-09-14"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 24
+  },
+  "status": 200
+}

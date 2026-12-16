@@ -1,0 +1,84 @@
+{
+  "body": {
+    "contacts": {
+      "count": 1,
+      "results": [
+        {
+          "id": 15,
+          "name": "Ana Costa",
+          "organization_name": "Brightwater Solar"
+        }
+      ]
+    },
+    "deals": {
+      "count": 7,
+      "results": [
+        {
+          "id": 13,
+          "name": "Job costing",
+          "organization_name": "Ironwood Joinery",
+          "stage": "qualified"
+        },
+        {
+          "id": 38,
+          "name": "Service contract",
+          "organization_name": "Copperline Electric",
+          "stage": "won"
+        },
+        {
+          "id": 51,
+          "name": "Service contract",
+          "organization_name": "Harbor & Pine",
+          "stage": "won"
+        },
+        {
+          "id": 61,
+          "name": "Service contract",
+          "organization_name": "Bluebird Bakery",
+          "stage": "won"
+        },
+        {
+          "id": 69,
+          "name": "Service contract",
+          "organization_name": "Redwood Print",
+          "stage": "lost"
+        }
+      ]
+    },
+    "organizations": {
+      "count": 3,
+      "results": [
+        {
+          "id": 3,
+          "industry": "Construction",
+          "name": "Cobalt Ridge Roofing"
+        },
+        {
+          "id": 21,
+          "industry": "Construction",
+          "name": "Copperline Electric"
+        },
+        {
+          "id": 11,
+          "industry": "Professional services",
+          "name": "Stonebridge Accounting"
+        }
+      ]
+    },
+    "products": {
+      "count": 1,
+      "results": [
+        {
+          "id": 9,
+          "name": "Setup and configuration",
+          "unit_price_cents": 240000
+        }
+      ]
+    }
+  },
+  "path": "/api/search",
+  "query": {
+    "q": "co"
+  },
+  "status": 200
+}

@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Bluebird Bakery\nAttn: Ines Moreau\nines.moreau@bluebirdbakery.example",
+      "deal": {
+        "id": 47,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-06-27",
+      "id": 11,
+      "issue_date": "2026-05-28",
+      "issue_order": 11,
+      "number": "INV-0011",
+      "organization": {
+        "id": 8,
+        "name": "Bluebird Bakery"
+      },
+      "owed_cents": 1959750,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 2613000
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 47
+  },
+  "status": 200
+}

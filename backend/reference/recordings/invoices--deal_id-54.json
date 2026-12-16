@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Tallgrass Foods\nAttn: Tomás Reyes\ntomas.reyes@tallgrassfoods.example",
+      "deal": {
+        "id": 54,
+        "name": "Pilot program"
+      },
+      "due_date": "2026-09-12",
+      "id": 19,
+      "issue_date": "2026-08-13",
+      "issue_order": 19,
+      "number": "INV-0019",
+      "organization": {
+        "id": 12,
+        "name": "Tallgrass Foods"
+      },
+      "owed_cents": 762125,
+      "quote_id": 1,
+      "shows_as": "overdue",
+      "total_cents": 762125
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 54
+  },
+  "status": 200
+}

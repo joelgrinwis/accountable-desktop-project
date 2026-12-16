@@ -1,0 +1,58 @@
+{
+  "body": {
+    "contacts": [
+      {
+        "id": 52,
+        "job_title": "Procurement Lead",
+        "name": "Andre Ortiz",
+        "status": "qualified"
+      },
+      {
+        "id": 28,
+        "job_title": "Marketing Lead",
+        "name": "Caleb Varga",
+        "status": "customer"
+      },
+      {
+        "id": 4,
+        "job_title": "Practice Manager",
+        "name": "Priya Nair",
+        "status": "qualified"
+      }
+    ],
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deals": [
+      {
+        "close_date": "2026-12-11",
+        "id": 8,
+        "name": "Patient portal",
+        "stage": "new",
+        "value": 32000
+      },
+      {
+        "close_date": "2026-11-06",
+        "id": 22,
+        "name": "Team training",
+        "stage": "proposal",
+        "value": 10000
+      }
+    ],
+    "id": 4,
+    "industry": "Healthcare",
+    "name": "Northlight Dental",
+    "notes": "Family dental practice with four clinics.",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "website": "https://www.northlightdental.example"
+  },
+  "path": "/api/organizations/4",
+  "query": {},
+  "status": 200
+}

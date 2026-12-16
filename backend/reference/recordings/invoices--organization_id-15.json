@@ -1,0 +1,69 @@
+{
+  "body": [
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 65,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-11-14",
+      "id": 30,
+      "issue_date": "2026-10-15",
+      "issue_order": 30,
+      "number": "INV-0030",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 1197625,
+      "quote_id": 12,
+      "shows_as": "issued",
+      "total_cents": 1197625
+    },
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 48,
+        "name": "Onboarding package"
+      },
+      "due_date": "2026-07-18",
+      "id": 12,
+      "issue_date": "2026-06-18",
+      "issue_order": 12,
+      "number": "INV-0012",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 979875
+    },
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 40,
+        "name": "Team training"
+      },
+      "due_date": "2026-03-25",
+      "id": 4,
+      "issue_date": "2026-02-23",
+      "issue_order": 4,
+      "number": "INV-0004",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1088750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "organization_id": 15
+  },
+  "status": 200
+}

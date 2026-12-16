@@ -1,0 +1,82 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 72,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-04-08T09:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 185,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 72,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-04-05T12:55:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Renewal date is in their contract",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 216,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 72,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-04-03T15:38:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Confirmed the meeting time",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 215,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 72,
+          "kind": "deal",
+          "name": "Reporting add-on"
+        },
+        "at": "2026-04-01T10:21:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Went over the scope on a call",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 214,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 4
+  },
+  "path": "/api/deals/72/timeline",
+  "query": {},
+  "status": 200
+}

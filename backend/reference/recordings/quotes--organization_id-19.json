@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 63,
+      "deal_name": "Data clean-up",
+      "deal_stage": "won",
+      "id": 10,
+      "number": "QT-0010",
+      "organization_id": 19,
+      "organization_name": "Ironwood Joinery",
+      "quote_date": "2026-09-20",
+      "status": "accepted",
+      "subtotal_cents": 500000,
+      "tax_cents": 44375,
+      "total_cents": 544375,
+      "valid_until": "2026-10-20"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 19
+  },
+  "status": 200
+}

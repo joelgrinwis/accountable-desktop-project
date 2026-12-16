@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-17",
+    "created_at": "2026-10-06T09:48:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 13600,
+    "id": 25,
+    "main_contact_id": 23,
+    "main_contact_name": "Yuki Tanaka",
+    "name": "Case management",
+    "organization_id": 23,
+    "organization_name": "Alder & Finch Legal",
+    "position": -4,
+    "probability": 40,
+    "stage": "proposal",
+    "updated_at": "2026-10-26T11:22:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 34000
+  },
+  "path": "/api/deals/25",
+  "query": {},
+  "status": 200
+}

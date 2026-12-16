@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 54000,
+    "bill_date": "2026-01-17",
+    "bill_number": "WT77121",
+    "category": "travel",
+    "created_at": "2026-01-18T09:32:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "due_date": "2026-02-16",
+    "id": 17,
+    "notes": "Train and hotel, Copperline Electric",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": "2026-02-13",
+    "tax_cents": 0,
+    "total_cents": 54000,
+    "updated_at": "2026-02-13T14:49:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    }
+  },
+  "path": "/api/bills/17",
+  "query": {},
+  "status": 200
+}

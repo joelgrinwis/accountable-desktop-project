@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 265000,
+    "bill_date": "2026-06-20",
+    "bill_number": "SB-1296",
+    "category": "marketing",
+    "created_at": "2026-06-21T10:01:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "due_date": "2026-07-20",
+    "id": 54,
+    "notes": "Online ads",
+    "organization": {
+      "id": 30,
+      "name": "Signalbox Marketing"
+    },
+    "paid_on": "2026-07-15",
+    "tax_cents": 0,
+    "total_cents": 265000,
+    "updated_at": "2026-07-15T15:18:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/bills/54",
+  "query": {},
+  "status": 200
+}

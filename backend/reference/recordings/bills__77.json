@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 214000,
+    "bill_date": "2026-09-19",
+    "bill_number": "WT77131",
+    "category": "travel",
+    "created_at": "2026-09-20T13:32:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "due_date": "2026-10-19",
+    "id": 77,
+    "notes": "Flights and three nights, Tallgrass Foods",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": null,
+    "tax_cents": 18993,
+    "total_cents": 232993,
+    "updated_at": "2026-09-20T13:32:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/77",
+  "query": {},
+  "status": 200
+}

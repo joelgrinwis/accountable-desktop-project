@@ -1,0 +1,8 @@
+{
+  "body": [],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 3
+  },
+  "status": 200
+}

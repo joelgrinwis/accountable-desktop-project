@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-08-13",
+    "created_at": "2026-07-08T10:01:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "expected_revenue": 7000,
+    "id": 54,
+    "main_contact_id": 12,
+    "main_contact_name": "Tomás Reyes",
+    "name": "Pilot program",
+    "organization_id": 12,
+    "organization_name": "Tallgrass Foods",
+    "position": -17,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-08-13T14:09:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 7000
+  },
+  "path": "/api/deals/54",
+  "query": {},
+  "status": 200
+}

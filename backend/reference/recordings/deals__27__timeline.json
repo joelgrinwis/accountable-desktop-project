@@ -1,0 +1,118 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-24T13:56:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 23,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-19T09:40:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 81,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-17T16:39:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 22,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-14T12:23:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 80,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-10T15:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 79,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 27,
+          "kind": "deal",
+          "name": "Renewal and upgrade"
+        },
+        "at": "2026-10-06T13:28:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Send revised quote",
+        "follow_up_date": "2026-10-12",
+        "follow_up_done": false,
+        "id": 285,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "total": 6
+  },
+  "path": "/api/deals/27/timeline",
+  "query": {},
+  "status": 200
+}

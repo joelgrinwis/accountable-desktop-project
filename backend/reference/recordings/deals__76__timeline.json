@@ -1,0 +1,118 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-28T15:06:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 197,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-22T16:19:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 228,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-22T10:49:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 196,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-16T13:32:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 195,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-16T11:02:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 227,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 76,
+          "kind": "deal",
+          "name": "Renewal"
+        },
+        "at": "2026-07-10T14:45:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": "2026-07-13",
+        "follow_up_done": true,
+        "id": 226,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 6
+  },
+  "path": "/api/deals/76/timeline",
+  "query": {},
+  "status": 200
+}

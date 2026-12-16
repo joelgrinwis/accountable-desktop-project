@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-03-28",
+    "created_at": "2026-02-24T11:54:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 19500,
+    "id": 43,
+    "main_contact_id": 19,
+    "main_contact_name": "Ruth Adeyemi",
+    "name": "Pilot program",
+    "organization_id": 19,
+    "organization_name": "Ironwood Joinery",
+    "position": -6,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-03-28T15:02:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 19500
+  },
+  "path": "/api/deals/43",
+  "query": {},
+  "status": 200
+}

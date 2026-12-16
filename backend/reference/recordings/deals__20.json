@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-12-09",
+    "created_at": "2026-10-12T16:23:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 14400,
+    "id": 20,
+    "main_contact_id": 12,
+    "main_contact_name": "Tomás Reyes",
+    "name": "Warehouse management",
+    "organization_id": 12,
+    "organization_name": "Tallgrass Foods",
+    "position": -8,
+    "probability": 20,
+    "stage": "qualified",
+    "updated_at": "2026-10-22T13:40:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "value": 72000
+  },
+  "path": "/api/deals/20",
+  "query": {},
+  "status": 200
+}

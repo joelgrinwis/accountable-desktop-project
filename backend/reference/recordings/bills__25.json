@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 185000,
+    "bill_date": "2026-02-22",
+    "bill_number": "WT77122",
+    "category": "travel",
+    "created_at": "2026-02-23T09:48:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "due_date": "2026-03-24",
+    "id": 25,
+    "notes": "Flights and three nights, Lantern Hotels",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": "2026-03-18",
+    "tax_cents": 16419,
+    "total_cents": 201419,
+    "updated_at": "2026-03-18T14:05:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    }
+  },
+  "path": "/api/bills/25",
+  "query": {},
+  "status": 200
+}

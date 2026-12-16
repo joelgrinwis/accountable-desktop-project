@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 98000,
+    "bill_date": "2026-05-08",
+    "bill_number": "WT77125",
+    "category": "travel",
+    "created_at": "2026-05-09T16:11:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "due_date": "2026-06-07",
+    "id": 44,
+    "notes": "Flights, Oakhaven Care",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": "2026-06-02",
+    "tax_cents": 8698,
+    "total_cents": 106698,
+    "updated_at": "2026-06-02T13:28:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/bills/44",
+  "query": {},
+  "status": 200
+}

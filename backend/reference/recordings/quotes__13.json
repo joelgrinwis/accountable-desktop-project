@@ -1,0 +1,65 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-09T13:24:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deal": {
+      "id": 66,
+      "name": "Pilot program",
+      "stage": "won"
+    },
+    "decided_on": "2026-10-20",
+    "id": 13,
+    "lines": [
+      {
+        "amount_cents": 960000,
+        "description": "Unlimited users at one site.",
+        "id": 35,
+        "name": "Group-wide license, per site per year",
+        "product_id": 2,
+        "quantity": 1,
+        "unit_price_cents": 960000
+      },
+      {
+        "amount_cents": 440000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 36,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 440000
+      }
+    ],
+    "number": "QT-0013",
+    "prepared_for": {
+      "contact": "Maya Lund",
+      "email": "maya.lund@foxglove.example",
+      "organization": "Foxglove Interiors"
+    },
+    "quote_date": "2026-10-09",
+    "sent_on": "2026-10-10",
+    "status": "accepted",
+    "subtotal_cents": 1400000,
+    "tax_cents": 124250,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1524250,
+    "updated_at": "2026-10-20T10:33:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "valid_until": "2026-11-08"
+  },
+  "path": "/api/quotes/13",
+  "query": {},
+  "status": 200
+}

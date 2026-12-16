@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 26,
+          "kind": "contact",
+          "name": "Andre Hayes"
+        },
+        "at": "2026-09-05T14:05:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Sent updated pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 266,
+        "kind": "activity",
+        "type": "email"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/26/timeline",
+  "query": {},
+  "status": 200
+}

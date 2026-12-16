@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 30,
+          "kind": "contact",
+          "name": "Diego Keane"
+        },
+        "at": "2026-08-08T10:13:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 270,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/30/timeline",
+  "query": {},
+  "status": 200
+}

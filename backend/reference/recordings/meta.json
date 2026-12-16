@@ -1,0 +1,47 @@
+{
+  "body": {
+    "activity_types": ["note", "call", "email"],
+    "stages": [
+      {
+        "key": "new",
+        "name": "New",
+        "open": true,
+        "probability": 5
+      },
+      {
+        "key": "qualified",
+        "name": "Qualified",
+        "open": true,
+        "probability": 20
+      },
+      {
+        "key": "proposal",
+        "name": "Proposal",
+        "open": true,
+        "probability": 40
+      },
+      {
+        "key": "negotiation",
+        "name": "Negotiation",
+        "open": true,
+        "probability": 70
+      },
+      {
+        "key": "won",
+        "name": "Won",
+        "open": false,
+        "probability": 100
+      },
+      {
+        "key": "lost",
+        "name": "Lost",
+        "open": false,
+        "probability": 0
+      }
+    ],
+    "statuses": ["lead", "qualified", "customer"]
+  },
+  "path": "/api/meta",
+  "query": {},
+  "status": 200
+}

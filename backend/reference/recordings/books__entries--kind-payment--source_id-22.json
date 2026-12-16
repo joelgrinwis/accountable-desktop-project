@@ -1,0 +1,43 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-08-24T11:06:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Payment received on INV-0018",
+        "document": "INV-0018",
+        "entry_date": "2026-08-24",
+        "event": "payment_recorded",
+        "id": 198,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 1132300
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 1132300,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/18",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 22
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/books/entries",
+  "query": {
+    "kind": "payment",
+    "source_id": 22
+  },
+  "status": 200
+}

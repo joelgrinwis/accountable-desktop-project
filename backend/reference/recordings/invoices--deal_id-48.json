@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 48,
+        "name": "Onboarding package"
+      },
+      "due_date": "2026-07-18",
+      "id": 12,
+      "issue_date": "2026-06-18",
+      "issue_order": 12,
+      "number": "INV-0012",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 979875
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 48
+  },
+  "status": 200
+}

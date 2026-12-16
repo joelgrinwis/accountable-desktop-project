@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-17T11:22:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deal": {
+      "id": 34,
+      "name": "Three-year service contract",
+      "stage": "negotiation"
+    },
+    "decided_on": "2026-10-24",
+    "id": 17,
+    "lines": [
+      {
+        "amount_cents": 5544000,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 46,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 1120,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 47,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 48,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125000
+      }
+    ],
+    "number": "QT-0017",
+    "prepared_for": {
+      "contact": "Jonas Weber",
+      "email": "jonas.weber@kestrelfreight.example",
+      "organization": "Kestrel Freight"
+    },
+    "quote_date": "2026-10-17",
+    "sent_on": null,
+    "status": "declined",
+    "subtotal_cents": 6119000,
+    "tax_cents": 543061,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 6662061,
+    "updated_at": "2026-10-24T16:39:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "valid_until": "2026-11-16"
+  },
+  "path": "/api/quotes/17",
+  "query": {},
+  "status": 200
+}

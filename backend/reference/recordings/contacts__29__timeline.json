@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 29,
+          "kind": "contact",
+          "name": "Chloe Dalton"
+        },
+        "at": "2026-08-15T13:56:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 269,
+        "kind": "activity",
+        "type": "email"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/29/timeline",
+  "query": {},
+  "status": 200
+}

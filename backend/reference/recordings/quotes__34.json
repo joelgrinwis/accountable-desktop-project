@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-27T10:57:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "deal": {
+      "id": 31,
+      "name": "Label printing",
+      "stage": "negotiation"
+    },
+    "decided_on": null,
+    "id": 34,
+    "lines": [
+      {
+        "amount_cents": 129195,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 99,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 29,
+        "unit_price_cents": 4455
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 100,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 101,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125000
+      }
+    ],
+    "number": "QT-0034",
+    "prepared_for": {
+      "contact": "Ben Adler",
+      "email": "ben.adler@quarrylane.example",
+      "organization": "Quarry Lane Brewing"
+    },
+    "quote_date": "2026-10-27",
+    "sent_on": "2026-10-27",
+    "status": "sent",
+    "subtotal_cents": 704195,
+    "tax_cents": 62497,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 766692,
+    "updated_at": "2026-10-27T15:14:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "valid_until": "2026-11-26"
+  },
+  "path": "/api/quotes/34",
+  "query": {},
+  "status": 200
+}

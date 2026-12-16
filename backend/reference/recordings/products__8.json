@@ -1,0 +1,22 @@
+{
+  "body": {
+    "active": true,
+    "created_at": "2026-05-24T12:59:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "description": "Moving the records from one old system, checked line by line.",
+    "id": 8,
+    "name": "Data migration, per system",
+    "unit_price_cents": 450000,
+    "updated_at": "2026-09-09T12:59:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/products/8",
+  "query": {},
+  "status": 200
+}

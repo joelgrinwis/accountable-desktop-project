@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 32,
+      "deal_name": "Data migration",
+      "deal_stage": "negotiation",
+      "id": 31,
+      "number": "QT-0031",
+      "organization_id": 11,
+      "organization_name": "Stonebridge Accounting",
+      "quote_date": "2026-10-26",
+      "status": "sent",
+      "subtotal_cents": 1589989,
+      "tax_cents": 141112,
+      "total_cents": 1731101,
+      "valid_until": "2026-11-25"
+    },
+    {
+      "deal_id": 32,
+      "deal_name": "Data migration",
+      "deal_stage": "negotiation",
+      "id": 21,
+      "number": "QT-0021",
+      "organization_id": 11,
+      "organization_name": "Stonebridge Accounting",
+      "quote_date": "2026-10-21",
+      "status": "sent",
+      "subtotal_cents": 1577000,
+      "tax_cents": 139959,
+      "total_cents": 1716959,
+      "valid_until": "2026-10-30"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 32
+  },
+  "status": 200
+}

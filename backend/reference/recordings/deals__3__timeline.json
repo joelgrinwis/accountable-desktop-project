@@ -1,0 +1,64 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 3,
+          "kind": "deal",
+          "name": "Brand refresh"
+        },
+        "at": "2026-10-30T09:16:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 9,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 3,
+          "kind": "deal",
+          "name": "Brand refresh"
+        },
+        "at": "2026-10-29T12:59:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 8,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 3,
+          "kind": "deal",
+          "name": "Brand refresh"
+        },
+        "at": "2026-10-28T15:42:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 7,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 3
+  },
+  "path": "/api/deals/3/timeline",
+  "query": {},
+  "status": 200
+}

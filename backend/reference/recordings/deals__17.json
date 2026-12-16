@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-11-24",
+    "created_at": "2026-10-18T09:32:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 8800,
+    "id": 17,
+    "main_contact_id": 15,
+    "main_contact_name": "Ana Costa",
+    "name": "Install scheduling",
+    "organization_id": 15,
+    "organization_name": "Brightwater Solar",
+    "position": -5,
+    "probability": 20,
+    "stage": "qualified",
+    "updated_at": "2026-10-25T14:49:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 44000
+  },
+  "path": "/api/deals/17",
+  "query": {},
+  "status": 200
+}

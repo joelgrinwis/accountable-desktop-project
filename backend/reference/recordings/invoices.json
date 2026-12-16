@@ -1,0 +1,667 @@
+{
+  "body": [
+    {
+      "bill_to": "Kestrel Freight\nAttn: Jonas Weber\njonas.weber@kestrelfreight.example",
+      "deal": {
+        "id": 68,
+        "name": "Onboarding package"
+      },
+      "due_date": null,
+      "id": 33,
+      "issue_date": null,
+      "issue_order": null,
+      "number": null,
+      "organization": {
+        "id": 6,
+        "name": "Kestrel Freight"
+      },
+      "owed_cents": 0,
+      "quote_id": 16,
+      "shows_as": "draft",
+      "total_cents": 3102938
+    },
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 67,
+        "name": "Renewal"
+      },
+      "due_date": null,
+      "id": 32,
+      "issue_date": null,
+      "issue_order": null,
+      "number": null,
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 0,
+      "quote_id": 14,
+      "shows_as": "draft",
+      "total_cents": 2068625
+    },
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 66,
+        "name": "Pilot program"
+      },
+      "due_date": "2026-11-19",
+      "id": 31,
+      "issue_date": "2026-10-20",
+      "issue_order": 31,
+      "number": "INV-0031",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 1524250,
+      "quote_id": 13,
+      "shows_as": "issued",
+      "total_cents": 1524250
+    },
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 65,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-11-14",
+      "id": 30,
+      "issue_date": "2026-10-15",
+      "issue_order": 30,
+      "number": "INV-0030",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 1197625,
+      "quote_id": 12,
+      "shows_as": "issued",
+      "total_cents": 1197625
+    },
+    {
+      "bill_to": "Greyfriars Property\nAttn: Daniel Osei\ndaniel.osei@greyfriars.example",
+      "deal": {
+        "id": 64,
+        "name": "Integration"
+      },
+      "due_date": "2026-11-09",
+      "id": 29,
+      "issue_date": "2026-10-10",
+      "issue_order": 29,
+      "number": "INV-0029",
+      "organization": {
+        "id": 13,
+        "name": "Greyfriars Property"
+      },
+      "owed_cents": 495382,
+      "quote_id": 11,
+      "shows_as": "part_paid",
+      "total_cents": 762125
+    },
+    {
+      "bill_to": "Ironwood Joinery\nAttn: Ruth Adeyemi\nruth.adeyemi@ironwoodjoinery.example",
+      "deal": {
+        "id": 63,
+        "name": "Data clean-up"
+      },
+      "due_date": "2026-11-04",
+      "id": 28,
+      "issue_date": "2026-10-05",
+      "issue_order": 28,
+      "number": "INV-0028",
+      "organization": {
+        "id": 19,
+        "name": "Ironwood Joinery"
+      },
+      "owed_cents": 381063,
+      "quote_id": 10,
+      "shows_as": "part_paid",
+      "total_cents": 544375
+    },
+    {
+      "bill_to": "Tallgrass Foods\nAttn: Tomás Reyes\ntomas.reyes@tallgrassfoods.example",
+      "deal": {
+        "id": 62,
+        "name": "Data clean-up"
+      },
+      "due_date": "2026-10-28",
+      "id": 27,
+      "issue_date": "2026-09-28",
+      "issue_order": 27,
+      "number": "INV-0027",
+      "organization": {
+        "id": 12,
+        "name": "Tallgrass Foods"
+      },
+      "owed_cents": 0,
+      "quote_id": 9,
+      "shows_as": "paid",
+      "total_cents": 2830750
+    },
+    {
+      "bill_to": "Bluebird Bakery\nAttn: Ines Moreau\nines.moreau@bluebirdbakery.example",
+      "deal": {
+        "id": 61,
+        "name": "Service contract"
+      },
+      "due_date": "2026-10-23",
+      "id": 26,
+      "issue_date": "2026-09-23",
+      "issue_order": 26,
+      "number": "INV-0026",
+      "organization": {
+        "id": 8,
+        "name": "Bluebird Bakery"
+      },
+      "owed_cents": 1959750,
+      "quote_id": 8,
+      "shows_as": "overdue",
+      "total_cents": 1959750
+    },
+    {
+      "bill_to": "Alder & Finch Legal\nAttn: Yuki Tanaka\nyuki.tanaka@alderfinch.example",
+      "deal": {
+        "id": 60,
+        "name": "Reporting add-on"
+      },
+      "due_date": "2026-10-18",
+      "id": 25,
+      "issue_date": "2026-09-18",
+      "issue_order": 25,
+      "number": "INV-0025",
+      "organization": {
+        "id": 23,
+        "name": "Alder & Finch Legal"
+      },
+      "owed_cents": 0,
+      "quote_id": 7,
+      "shows_as": "paid",
+      "total_cents": 1415375
+    },
+    {
+      "bill_to": "Kestrel Freight\nAttn: Jonas Weber\njonas.weber@kestrelfreight.example",
+      "deal": {
+        "id": 59,
+        "name": "Team training"
+      },
+      "due_date": "2026-10-13",
+      "id": 24,
+      "issue_date": "2026-09-13",
+      "issue_order": 24,
+      "number": "INV-0024",
+      "organization": {
+        "id": 6,
+        "name": "Kestrel Freight"
+      },
+      "owed_cents": 0,
+      "quote_id": 6,
+      "shows_as": "paid",
+      "total_cents": 979875
+    },
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 58,
+        "name": "Site survey"
+      },
+      "due_date": "2026-10-08",
+      "id": 23,
+      "issue_date": "2026-09-08",
+      "issue_order": 23,
+      "number": "INV-0023",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 457275,
+      "quote_id": 5,
+      "shows_as": "overdue",
+      "total_cents": 653250
+    },
+    {
+      "bill_to": "Redwood Print\nAttn: Peter Novak\npeter.novak@redwoodprint.example",
+      "deal": {
+        "id": 57,
+        "name": "Support plan"
+      },
+      "due_date": "2026-09-27",
+      "id": 22,
+      "issue_date": "2026-08-28",
+      "issue_order": 22,
+      "number": "INV-0022",
+      "organization": {
+        "id": 24,
+        "name": "Redwood Print"
+      },
+      "owed_cents": 0,
+      "quote_id": 4,
+      "shows_as": "paid",
+      "total_cents": 3048500
+    },
+    {
+      "bill_to": "Juniper Health\nAttn: Hannah Okafor\nhannah.okafor@juniperhealth.example",
+      "deal": {
+        "id": 56,
+        "name": "Onboarding package"
+      },
+      "due_date": "2026-09-22",
+      "id": 21,
+      "issue_date": "2026-08-23",
+      "issue_order": 21,
+      "number": "INV-0021",
+      "organization": {
+        "id": 14,
+        "name": "Juniper Health"
+      },
+      "owed_cents": 0,
+      "quote_id": 3,
+      "shows_as": "paid",
+      "total_cents": 1905313
+    },
+    {
+      "bill_to": "Copperline Electric\nAttn: Carlos Vega\ncarlos.vega@copperline.example",
+      "deal": {
+        "id": 55,
+        "name": "Renewal"
+      },
+      "due_date": "2026-09-17",
+      "id": 20,
+      "issue_date": "2026-08-18",
+      "issue_order": 20,
+      "number": "INV-0020",
+      "organization": {
+        "id": 21,
+        "name": "Copperline Electric"
+      },
+      "owed_cents": 718575,
+      "quote_id": 2,
+      "shows_as": "overdue",
+      "total_cents": 1197625
+    },
+    {
+      "bill_to": "Tallgrass Foods\nAttn: Tomás Reyes\ntomas.reyes@tallgrassfoods.example",
+      "deal": {
+        "id": 54,
+        "name": "Pilot program"
+      },
+      "due_date": "2026-09-12",
+      "id": 19,
+      "issue_date": "2026-08-13",
+      "issue_order": 19,
+      "number": "INV-0019",
+      "organization": {
+        "id": 12,
+        "name": "Tallgrass Foods"
+      },
+      "owed_cents": 762125,
+      "quote_id": 1,
+      "shows_as": "overdue",
+      "total_cents": 762125
+    },
+    {
+      "bill_to": "Greyfriars Property\nAttn: Daniel Osei\ndaniel.osei@greyfriars.example",
+      "deal": {
+        "id": 53,
+        "name": "Integration"
+      },
+      "due_date": "2026-08-27",
+      "id": 18,
+      "issue_date": "2026-07-28",
+      "issue_order": 18,
+      "number": "INV-0018",
+      "organization": {
+        "id": 13,
+        "name": "Greyfriars Property"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2830750
+    },
+    {
+      "bill_to": "Ironwood Joinery\nAttn: Ruth Adeyemi\nruth.adeyemi@ironwoodjoinery.example",
+      "deal": {
+        "id": 52,
+        "name": "Data clean-up"
+      },
+      "due_date": "2026-08-22",
+      "id": 17,
+      "issue_date": "2026-07-23",
+      "issue_order": 17,
+      "number": "INV-0017",
+      "organization": {
+        "id": 19,
+        "name": "Ironwood Joinery"
+      },
+      "owed_cents": 871000,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 1742000
+    },
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 51,
+        "name": "Service contract"
+      },
+      "due_date": "2026-08-17",
+      "id": 16,
+      "issue_date": "2026-07-18",
+      "issue_order": 16,
+      "number": "INV-0016",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 1088750,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 1088750
+    },
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 50,
+        "name": "Site survey"
+      },
+      "due_date": "2026-08-01",
+      "id": 15,
+      "issue_date": "2026-07-02",
+      "issue_order": 15,
+      "number": "INV-0015",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2286375
+    },
+    {
+      "bill_to": "Saltmarsh Studio\nAttn: Noah Kim\nnoah.kim@saltmarsh.example",
+      "deal": {
+        "id": 50,
+        "name": "Site survey"
+      },
+      "due_date": "2026-07-28",
+      "id": 14,
+      "issue_date": "2026-06-28",
+      "issue_order": 14,
+      "number": "INV-0014",
+      "organization": {
+        "id": 9,
+        "name": "Saltmarsh Studio"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "void",
+      "total_cents": 2286375
+    },
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 49,
+        "name": "Support plan"
+      },
+      "due_date": "2026-07-23",
+      "id": 13,
+      "issue_date": "2026-06-23",
+      "issue_order": 13,
+      "number": "INV-0013",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1578688
+    },
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 48,
+        "name": "Onboarding package"
+      },
+      "due_date": "2026-07-18",
+      "id": 12,
+      "issue_date": "2026-06-18",
+      "issue_order": 12,
+      "number": "INV-0012",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 979875
+    },
+    {
+      "bill_to": "Bluebird Bakery\nAttn: Ines Moreau\nines.moreau@bluebirdbakery.example",
+      "deal": {
+        "id": 47,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-06-27",
+      "id": 11,
+      "issue_date": "2026-05-28",
+      "issue_order": 11,
+      "number": "INV-0011",
+      "organization": {
+        "id": 8,
+        "name": "Bluebird Bakery"
+      },
+      "owed_cents": 1959750,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 2613000
+    },
+    {
+      "bill_to": "Alder & Finch Legal\nAttn: Yuki Tanaka\nyuki.tanaka@alderfinch.example",
+      "deal": {
+        "id": 46,
+        "name": "Integration"
+      },
+      "due_date": "2026-06-22",
+      "id": 10,
+      "issue_date": "2026-05-23",
+      "issue_order": 10,
+      "number": "INV-0010",
+      "organization": {
+        "id": 23,
+        "name": "Alder & Finch Legal"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1633125
+    },
+    {
+      "bill_to": "Juniper Health\nAttn: Hannah Okafor\nhannah.okafor@juniperhealth.example",
+      "deal": {
+        "id": 45,
+        "name": "Team training"
+      },
+      "due_date": "2026-05-28",
+      "id": 9,
+      "issue_date": "2026-04-28",
+      "issue_order": 9,
+      "number": "INV-0009",
+      "organization": {
+        "id": 14,
+        "name": "Juniper Health"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1633125
+    },
+    {
+      "bill_to": "Copperline Electric\nAttn: Carlos Vega\ncarlos.vega@copperline.example",
+      "deal": {
+        "id": 44,
+        "name": "Site survey"
+      },
+      "due_date": "2026-05-23",
+      "id": 8,
+      "issue_date": "2026-04-23",
+      "issue_order": 8,
+      "number": "INV-0008",
+      "organization": {
+        "id": 21,
+        "name": "Copperline Electric"
+      },
+      "owed_cents": 1415375,
+      "quote_id": null,
+      "shows_as": "overdue",
+      "total_cents": 1415375
+    },
+    {
+      "bill_to": "Ironwood Joinery\nAttn: Ruth Adeyemi\nruth.adeyemi@ironwoodjoinery.example",
+      "deal": {
+        "id": 43,
+        "name": "Pilot program"
+      },
+      "due_date": "2026-04-27",
+      "id": 7,
+      "issue_date": "2026-03-28",
+      "issue_order": 7,
+      "number": "INV-0007",
+      "organization": {
+        "id": 19,
+        "name": "Ironwood Joinery"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2123063
+    },
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 42,
+        "name": "Upgrade"
+      },
+      "due_date": "2026-04-22",
+      "id": 6,
+      "issue_date": "2026-03-23",
+      "issue_order": 6,
+      "number": "INV-0006",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1306500
+    },
+    {
+      "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+      "deal": {
+        "id": 41,
+        "name": "Reporting add-on"
+      },
+      "due_date": "2026-03-30",
+      "id": 5,
+      "issue_date": "2026-02-28",
+      "issue_order": 5,
+      "number": "INV-0005",
+      "organization": {
+        "id": 20,
+        "name": "Foxglove Interiors"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1742000
+    },
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 40,
+        "name": "Team training"
+      },
+      "due_date": "2026-03-25",
+      "id": 4,
+      "issue_date": "2026-02-23",
+      "issue_order": 4,
+      "number": "INV-0004",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1088750
+    },
+    {
+      "bill_to": "Alder & Finch Legal\nAttn: Yuki Tanaka\nyuki.tanaka@alderfinch.example",
+      "deal": {
+        "id": 39,
+        "name": "Renewal"
+      },
+      "due_date": "2026-02-27",
+      "id": 3,
+      "issue_date": "2026-01-28",
+      "issue_order": 3,
+      "number": "INV-0003",
+      "organization": {
+        "id": 23,
+        "name": "Alder & Finch Legal"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2286375
+    },
+    {
+      "bill_to": "Copperline Electric\nAttn: Carlos Vega\ncarlos.vega@copperline.example",
+      "deal": {
+        "id": 38,
+        "name": "Service contract"
+      },
+      "due_date": "2026-01-27",
+      "id": 2,
+      "issue_date": "2025-12-28",
+      "issue_order": 2,
+      "number": "INV-0002",
+      "organization": {
+        "id": 21,
+        "name": "Copperline Electric"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1578688
+    },
+    {
+      "bill_to": "Harbor & Pine\nAttn: Sam Carter\nsam.carter@harborandpine.example",
+      "deal": {
+        "id": 37,
+        "name": "Onboarding package"
+      },
+      "due_date": "2025-12-28",
+      "id": 1,
+      "issue_date": "2025-11-28",
+      "issue_order": 1,
+      "number": "INV-0001",
+      "organization": {
+        "id": 1,
+        "name": "Harbor & Pine"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1959750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {},
+  "status": 200
+}

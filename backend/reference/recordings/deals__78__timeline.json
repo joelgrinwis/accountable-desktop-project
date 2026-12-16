@@ -1,0 +1,82 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-15T15:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 202,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-12T14:01:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 234,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-09T09:44:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent a summary of the meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 233,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 78,
+          "kind": "deal",
+          "name": "Site survey"
+        },
+        "at": "2026-09-07T12:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 232,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 4
+  },
+  "path": "/api/deals/78/timeline",
+  "query": {},
+  "status": 200
+}

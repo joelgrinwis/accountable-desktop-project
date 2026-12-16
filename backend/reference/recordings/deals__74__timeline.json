@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 74,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-06-11T10:49:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Negotiation to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 192,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 74,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-06-02T13:32:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 191,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 74,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-30T10:37:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 222,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 74,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-24T16:15:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 190,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 74,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-18T13:20:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 221,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 74,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-15T11:58:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 189,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 74,
+          "kind": "deal",
+          "name": "Integration"
+        },
+        "at": "2026-05-06T16:03:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 220,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/74/timeline",
+  "query": {},
+  "status": 200
+}

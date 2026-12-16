@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 38,
+          "kind": "contact",
+          "name": "Ivan Quigley"
+        },
+        "at": "2026-06-13T10:29:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 278,
+        "kind": "activity",
+        "type": "email"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/38/timeline",
+  "query": {},
+  "status": 200
+}

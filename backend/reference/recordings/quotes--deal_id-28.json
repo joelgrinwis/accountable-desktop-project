@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 28,
+      "deal_name": "Network refresh",
+      "deal_stage": "proposal",
+      "id": 25,
+      "number": "QT-0025",
+      "organization_id": 21,
+      "organization_name": "Copperline Electric",
+      "quote_date": "2026-10-24",
+      "status": "sent",
+      "subtotal_cents": 7330000,
+      "tax_cents": 650538,
+      "total_cents": 7980538,
+      "valid_until": "2026-11-23"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 28
+  },
+  "status": 200
+}

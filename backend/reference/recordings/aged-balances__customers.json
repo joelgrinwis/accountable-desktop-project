@@ -1,0 +1,452 @@
+{
+  "body": {
+    "on": "2026-10-31",
+    "rows": [
+      {
+        "id": 21,
+        "items": [
+          {
+            "cents": "1415375",
+            "days_past_due": 161,
+            "due_on": "2026-05-23",
+            "id": 8,
+            "number": "INV-0008",
+            "part": "over_90"
+          },
+          {
+            "cents": "718575",
+            "days_past_due": 44,
+            "due_on": "2026-09-17",
+            "id": 20,
+            "number": "INV-0020",
+            "part": "31_60"
+          }
+        ],
+        "name": "Copperline Electric",
+        "oldest_days_past_due": 161,
+        "parts": [
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "not_due"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "1_30"
+          },
+          {
+            "cents": "718575",
+            "count": 1,
+            "key": "31_60"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "61_90"
+          },
+          {
+            "cents": "1415375",
+            "count": 1,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "2133950"
+      },
+      {
+        "id": 8,
+        "items": [
+          {
+            "cents": "1959750",
+            "days_past_due": 126,
+            "due_on": "2026-06-27",
+            "id": 11,
+            "number": "INV-0011",
+            "part": "over_90"
+          },
+          {
+            "cents": "1959750",
+            "days_past_due": 8,
+            "due_on": "2026-10-23",
+            "id": 26,
+            "number": "INV-0026",
+            "part": "1_30"
+          }
+        ],
+        "name": "Bluebird Bakery",
+        "oldest_days_past_due": 126,
+        "parts": [
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "not_due"
+          },
+          {
+            "cents": "1959750",
+            "count": 1,
+            "key": "1_30"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "31_60"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "61_90"
+          },
+          {
+            "cents": "1959750",
+            "count": 1,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "3919500"
+      },
+      {
+        "id": 1,
+        "items": [
+          {
+            "cents": "1088750",
+            "days_past_due": 75,
+            "due_on": "2026-08-17",
+            "id": 16,
+            "number": "INV-0016",
+            "part": "61_90"
+          }
+        ],
+        "name": "Harbor & Pine",
+        "oldest_days_past_due": 75,
+        "parts": [
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "not_due"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "1_30"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "31_60"
+          },
+          {
+            "cents": "1088750",
+            "count": 1,
+            "key": "61_90"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "1088750"
+      },
+      {
+        "id": 19,
+        "items": [
+          {
+            "cents": "871000",
+            "days_past_due": 70,
+            "due_on": "2026-08-22",
+            "id": 17,
+            "number": "INV-0017",
+            "part": "61_90"
+          },
+          {
+            "cents": "381063",
+            "days_past_due": -4,
+            "due_on": "2026-11-04",
+            "id": 28,
+            "number": "INV-0028",
+            "part": "not_due"
+          }
+        ],
+        "name": "Ironwood Joinery",
+        "oldest_days_past_due": 70,
+        "parts": [
+          {
+            "cents": "381063",
+            "count": 1,
+            "key": "not_due"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "1_30"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "31_60"
+          },
+          {
+            "cents": "871000",
+            "count": 1,
+            "key": "61_90"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "1252063"
+      },
+      {
+        "id": 12,
+        "items": [
+          {
+            "cents": "762125",
+            "days_past_due": 49,
+            "due_on": "2026-09-12",
+            "id": 19,
+            "number": "INV-0019",
+            "part": "31_60"
+          }
+        ],
+        "name": "Tallgrass Foods",
+        "oldest_days_past_due": 49,
+        "parts": [
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "not_due"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "1_30"
+          },
+          {
+            "cents": "762125",
+            "count": 1,
+            "key": "31_60"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "61_90"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "762125"
+      },
+      {
+        "id": 9,
+        "items": [
+          {
+            "cents": "457275",
+            "days_past_due": 23,
+            "due_on": "2026-10-08",
+            "id": 23,
+            "number": "INV-0023",
+            "part": "1_30"
+          }
+        ],
+        "name": "Saltmarsh Studio",
+        "oldest_days_past_due": 23,
+        "parts": [
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "not_due"
+          },
+          {
+            "cents": "457275",
+            "count": 1,
+            "key": "1_30"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "31_60"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "61_90"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "457275"
+      },
+      {
+        "id": 20,
+        "items": [
+          {
+            "cents": "1524250",
+            "days_past_due": -19,
+            "due_on": "2026-11-19",
+            "id": 31,
+            "number": "INV-0031",
+            "part": "not_due"
+          }
+        ],
+        "name": "Foxglove Interiors",
+        "oldest_days_past_due": 0,
+        "parts": [
+          {
+            "cents": "1524250",
+            "count": 1,
+            "key": "not_due"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "1_30"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "31_60"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "61_90"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "1524250"
+      },
+      {
+        "id": 15,
+        "items": [
+          {
+            "cents": "1197625",
+            "days_past_due": -14,
+            "due_on": "2026-11-14",
+            "id": 30,
+            "number": "INV-0030",
+            "part": "not_due"
+          }
+        ],
+        "name": "Brightwater Solar",
+        "oldest_days_past_due": 0,
+        "parts": [
+          {
+            "cents": "1197625",
+            "count": 1,
+            "key": "not_due"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "1_30"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "31_60"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "61_90"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "1197625"
+      },
+      {
+        "id": 13,
+        "items": [
+          {
+            "cents": "495382",
+            "days_past_due": -9,
+            "due_on": "2026-11-09",
+            "id": 29,
+            "number": "INV-0029",
+            "part": "not_due"
+          }
+        ],
+        "name": "Greyfriars Property",
+        "oldest_days_past_due": 0,
+        "parts": [
+          {
+            "cents": "495382",
+            "count": 1,
+            "key": "not_due"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "1_30"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "31_60"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "61_90"
+          },
+          {
+            "cents": "0",
+            "count": 0,
+            "key": "over_90"
+          }
+        ],
+        "total_cents": "495382"
+      }
+    ],
+    "today": "2026-10-31",
+    "totals": {
+      "parts": [
+        {
+          "cents": "3598320",
+          "count": 4,
+          "key": "not_due"
+        },
+        {
+          "cents": "2417025",
+          "count": 2,
+          "key": "1_30"
+        },
+        {
+          "cents": "1480700",
+          "count": 2,
+          "key": "31_60"
+        },
+        {
+          "cents": "1959750",
+          "count": 2,
+          "key": "61_90"
+        },
+        {
+          "cents": "3375125",
+          "count": 2,
+          "key": "over_90"
+        }
+      ],
+      "total_cents": "12830920"
+    }
+  },
+  "path": "/api/aged-balances/customers",
+  "query": {},
+  "status": 200
+}

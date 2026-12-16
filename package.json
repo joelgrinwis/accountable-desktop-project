@@ -17,6 +17,7 @@
     "check:quick": "node scripts/check.mjs --quick",
     "e2e": "node scripts/e2e.mjs",
     "format": "prettier --write . && uv run --frozen ruff check --select I --fix --quiet && uv run --frozen ruff format",
+    "record:backend": "uv run --frozen python backend/reference/record.py",
     "seed": "node scripts/data.mjs seed",
     "empty": "node scripts/data.mjs empty",
     "desktop": "npm run build --workspace frontend && tsc -p desktop && electron ."

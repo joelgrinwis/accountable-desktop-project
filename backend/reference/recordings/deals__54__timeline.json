@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 54,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-08-13T14:09:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 121,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 54,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-08-04T09:52:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 120,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 54,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-08-01T14:37:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 162,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 54,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-07-26T12:35:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 119,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 54,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-07-20T09:20:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent a summary of the meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 161,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 54,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-07-17T15:18:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 118,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 54,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-07-08T12:03:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Call with the project lead",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 160,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/54/timeline",
+  "query": {},
+  "status": 200
+}

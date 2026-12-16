@@ -1,0 +1,118 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 79,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-10-02T14:57:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Proposal to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 205,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 79,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-09-23T13:52:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Wants a phased rollout",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 237,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 79,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-09-23T09:40:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 204,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 79,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-09-14T16:35:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Sent the onboarding checklist",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 236,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 79,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-09-14T12:23:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 203,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 79,
+          "kind": "deal",
+          "name": "Pilot program"
+        },
+        "at": "2026-09-05T11:18:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Discussed the start date",
+        "follow_up_date": "2026-09-08",
+        "follow_up_done": true,
+        "id": 235,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 6
+  },
+  "path": "/api/deals/79/timeline",
+  "query": {},
+  "status": 200
+}

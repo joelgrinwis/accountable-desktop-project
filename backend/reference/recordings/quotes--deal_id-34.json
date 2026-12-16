@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 34,
+      "deal_name": "Three-year service contract",
+      "deal_stage": "negotiation",
+      "id": 26,
+      "number": "QT-0026",
+      "organization_id": 6,
+      "organization_name": "Kestrel Freight",
+      "quote_date": "2026-10-24",
+      "status": "draft",
+      "subtotal_cents": 5841240,
+      "tax_cents": 518410,
+      "total_cents": 6359650,
+      "valid_until": "2026-11-23"
+    },
+    {
+      "deal_id": 34,
+      "deal_name": "Three-year service contract",
+      "deal_stage": "negotiation",
+      "id": 17,
+      "number": "QT-0017",
+      "organization_id": 6,
+      "organization_name": "Kestrel Freight",
+      "quote_date": "2026-10-17",
+      "status": "declined",
+      "subtotal_cents": 6119000,
+      "tax_cents": 543061,
+      "total_cents": 6662061,
+      "valid_until": "2026-11-16"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 34
+  },
+  "status": 200
+}

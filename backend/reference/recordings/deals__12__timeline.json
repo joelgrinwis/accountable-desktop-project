@@ -1,0 +1,82 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-30T13:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 1,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-27T16:55:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 36,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-25T11:38:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 35,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 12,
+          "kind": "deal",
+          "name": "Showroom displays"
+        },
+        "at": "2026-10-23T14:21:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 34,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 4
+  },
+  "path": "/api/deals/12/timeline",
+  "query": {},
+  "status": 200
+}

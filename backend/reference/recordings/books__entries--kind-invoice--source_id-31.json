@@ -1,0 +1,48 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-10-20T16:30:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Invoice INV-0031 issued",
+        "document": "INV-0031",
+        "entry_date": "2026-10-20",
+        "event": "invoice_issued",
+        "id": 221,
+        "kind": "invoice",
+        "label": "INV-0031",
+        "lines": [
+          {
+            "account": "receivable",
+            "credit_cents": 0,
+            "debit_cents": 1524250
+          },
+          {
+            "account": "revenue",
+            "credit_cents": 1400000,
+            "debit_cents": 0
+          },
+          {
+            "account": "tax_payable",
+            "credit_cents": 124250,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/31",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 31
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/books/entries",
+  "query": {
+    "kind": "invoice",
+    "source_id": 31
+  },
+  "status": 200
+}

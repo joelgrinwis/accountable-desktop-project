@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 36,
+      "deal_name": "Security review",
+      "deal_stage": "negotiation",
+      "id": 24,
+      "number": "QT-0024",
+      "organization_id": 16,
+      "organization_name": "Marlowe Insurance",
+      "quote_date": "2026-10-24",
+      "status": "draft",
+      "subtotal_cents": 2876750,
+      "tax_cents": 255312,
+      "total_cents": 3132062,
+      "valid_until": "2026-11-23"
+    },
+    {
+      "deal_id": 36,
+      "deal_name": "Security review",
+      "deal_stage": "negotiation",
+      "id": 18,
+      "number": "QT-0018",
+      "organization_id": 16,
+      "organization_name": "Marlowe Insurance",
+      "quote_date": "2026-10-18",
+      "status": "sent",
+      "subtotal_cents": 2627600,
+      "tax_cents": 233200,
+      "total_cents": 2860800,
+      "valid_until": "2026-11-17"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 36
+  },
+  "status": 200
+}

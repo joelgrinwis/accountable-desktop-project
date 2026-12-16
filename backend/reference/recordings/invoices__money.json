@@ -1,0 +1,116 @@
+{
+  "body": {
+    "groups": [
+      {
+        "cents": "3598320",
+        "count": 4,
+        "key": "not_due"
+      },
+      {
+        "cents": "2417025",
+        "count": 2,
+        "key": "1_30"
+      },
+      {
+        "cents": "1480700",
+        "count": 2,
+        "key": "31_60"
+      },
+      {
+        "cents": "1959750",
+        "count": 2,
+        "key": "61_90"
+      },
+      {
+        "cents": "3375125",
+        "count": 2,
+        "key": "over_90"
+      }
+    ],
+    "overdue": {
+      "cents": "9232600",
+      "count": 8
+    },
+    "owed": {
+      "cents": "12830920",
+      "count": 12
+    },
+    "payments": [
+      {
+        "cents": "979875",
+        "count": 1,
+        "label": "Nov",
+        "month": "2025-11"
+      },
+      {
+        "cents": "979875",
+        "count": 1,
+        "label": "Dec",
+        "month": "2025-12"
+      },
+      {
+        "cents": "1578688",
+        "count": 2,
+        "label": "Jan",
+        "month": "2026-01"
+      },
+      {
+        "cents": "2286375",
+        "count": 1,
+        "label": "Feb",
+        "month": "2026-02"
+      },
+      {
+        "cents": "2830750",
+        "count": 3,
+        "label": "Mar",
+        "month": "2026-03"
+      },
+      {
+        "cents": "3429563",
+        "count": 3,
+        "label": "Apr",
+        "month": "2026-04"
+      },
+      {
+        "cents": "1633125",
+        "count": 2,
+        "label": "May",
+        "month": "2026-05"
+      },
+      {
+        "cents": "3865063",
+        "count": 3,
+        "label": "Jun",
+        "month": "2026-06"
+      },
+      {
+        "cents": "4137250",
+        "count": 4,
+        "label": "Jul",
+        "month": "2026-07"
+      },
+      {
+        "cents": "3309800",
+        "count": 3,
+        "label": "Aug",
+        "month": "2026-08"
+      },
+      {
+        "cents": "6129663",
+        "count": 5,
+        "label": "Sep",
+        "month": "2026-09"
+      },
+      {
+        "cents": "4676180",
+        "count": 4,
+        "label": "Oct",
+        "month": "2026-10"
+      }
+    ]
+  },
+  "path": "/api/invoices/money",
+  "query": {},
+  "status": 200
+}

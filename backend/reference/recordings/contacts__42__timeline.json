@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 42,
+          "kind": "contact",
+          "name": "Liam Thorne"
+        },
+        "at": "2026-05-16T14:37:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "New finance lead starts next month",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 282,
+        "kind": "activity",
+        "type": "note"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/42/timeline",
+  "query": {},
+  "status": 200
+}

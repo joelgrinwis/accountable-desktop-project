@@ -1,0 +1,8 @@
+{
+  "body": [],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 78
+  },
+  "status": 200
+}

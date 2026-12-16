@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 285000,
+    "bill_date": "2026-03-05",
+    "bill_number": "SS-0141",
+    "category": "marketing",
+    "created_at": "2026-03-06T10:13:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "due_date": "2026-04-04",
+    "id": 30,
+    "notes": "Brochure design",
+    "organization": {
+      "id": 9,
+      "name": "Saltmarsh Studio"
+    },
+    "paid_on": "2026-03-29",
+    "tax_cents": 0,
+    "total_cents": 285000,
+    "updated_at": "2026-03-29T15:30:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/bills/30",
+  "query": {},
+  "status": 200
+}

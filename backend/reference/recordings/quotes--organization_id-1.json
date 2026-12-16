@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 27,
+      "deal_name": "Renewal and upgrade",
+      "deal_stage": "proposal",
+      "id": 27,
+      "number": "QT-0027",
+      "organization_id": 1,
+      "organization_name": "Harbor & Pine",
+      "quote_date": "2026-10-25",
+      "status": "draft",
+      "subtotal_cents": 2028200,
+      "tax_cents": 180003,
+      "total_cents": 2208203,
+      "valid_until": "2026-11-24"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 1
+  },
+  "status": 200
+}

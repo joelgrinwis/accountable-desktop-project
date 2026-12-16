@@ -1,0 +1,26 @@
+{
+  "body": {
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "deals": [],
+    "email": "iris.jensen@greyfriars.example",
+    "id": 37,
+    "job_title": "IT Manager",
+    "name": "Iris Jensen",
+    "organization_id": 13,
+    "organization_name": "Greyfriars Property",
+    "phone": "(212) 555-0136",
+    "status": "customer",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/contacts/37",
+  "query": {},
+  "status": 200
+}

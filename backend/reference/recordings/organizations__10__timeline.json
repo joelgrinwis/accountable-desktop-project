@@ -1,0 +1,226 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-30T13:08:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 5,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-30T10:25:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 6,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 2,
+          "kind": "deal",
+          "name": "Staff training program"
+        },
+        "at": "2026-10-29T16:51:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 4,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 35,
+          "kind": "deal",
+          "name": "Payroll integration"
+        },
+        "at": "2026-10-24T10:29:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 46,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 35,
+          "kind": "deal",
+          "name": "Payroll integration"
+        },
+        "at": "2026-10-15T10:45:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Call about payroll sign-off",
+        "follow_up_date": "2026-10-20",
+        "follow_up_done": false,
+        "id": 286,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 35,
+          "kind": "deal",
+          "name": "Payroll integration"
+        },
+        "at": "2026-10-14T13:12:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 45,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 35,
+          "kind": "deal",
+          "name": "Payroll integration"
+        },
+        "at": "2026-10-14T09:28:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 105,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 35,
+          "kind": "deal",
+          "name": "Payroll integration"
+        },
+        "at": "2026-10-04T16:55:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 44,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 35,
+          "kind": "deal",
+          "name": "Payroll integration"
+        },
+        "at": "2026-10-04T12:11:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 104,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 35,
+          "kind": "deal",
+          "name": "Payroll integration"
+        },
+        "at": "2026-09-24T15:54:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 103,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 34,
+          "kind": "contact",
+          "name": "Felix Nolan"
+        },
+        "at": "2026-07-11T14:21:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 274,
+        "kind": "activity",
+        "type": "call"
+      },
+      {
+        "about": {
+          "id": 10,
+          "kind": "contact",
+          "name": "Grace Lindqvist"
+        },
+        "at": "2026-06-29T14:33:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 250,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 12
+  },
+  "path": "/api/organizations/10/timeline",
+  "query": {},
+  "status": 200
+}

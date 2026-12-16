@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 28,
+          "kind": "contact",
+          "name": "Caleb Varga"
+        },
+        "at": "2026-08-22T16:39:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 268,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/28/timeline",
+  "query": {},
+  "status": 200
+}

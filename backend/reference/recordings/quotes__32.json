@@ -1,0 +1,65 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-26T14:49:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "deal": {
+      "id": 29,
+      "name": "Phone system",
+      "stage": "negotiation"
+    },
+    "decided_on": null,
+    "id": 32,
+    "lines": [
+      {
+        "amount_cents": 390266,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 94,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 83,
+        "unit_price_cents": 4702
+      },
+      {
+        "amount_cents": 125000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 95,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125000
+      }
+    ],
+    "number": "QT-0032",
+    "prepared_for": {
+      "contact": "Marcus Bell",
+      "email": "marcus.bell@fernhillvet.example",
+      "organization": "Fernhill Veterinary"
+    },
+    "quote_date": "2026-10-26",
+    "sent_on": "2026-10-26",
+    "status": "sent",
+    "subtotal_cents": 515266,
+    "tax_cents": 45730,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 560996,
+    "updated_at": "2026-10-26T16:49:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "valid_until": "2026-11-25"
+  },
+  "path": "/api/quotes/32",
+  "query": {},
+  "status": 200
+}

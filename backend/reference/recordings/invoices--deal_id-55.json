@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Copperline Electric\nAttn: Carlos Vega\ncarlos.vega@copperline.example",
+      "deal": {
+        "id": 55,
+        "name": "Renewal"
+      },
+      "due_date": "2026-09-17",
+      "id": 20,
+      "issue_date": "2026-08-18",
+      "issue_order": 20,
+      "number": "INV-0020",
+      "organization": {
+        "id": 21,
+        "name": "Copperline Electric"
+      },
+      "owed_cents": 718575,
+      "quote_id": 2,
+      "shows_as": "overdue",
+      "total_cents": 1197625
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 55
+  },
+  "status": 200
+}

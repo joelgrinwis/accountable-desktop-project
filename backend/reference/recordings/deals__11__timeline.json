@@ -1,0 +1,64 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 11,
+          "kind": "deal",
+          "name": "Annual support plan"
+        },
+        "at": "2026-10-22T09:04:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 33,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 11,
+          "kind": "deal",
+          "name": "Annual support plan"
+        },
+        "at": "2026-10-21T12:47:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 32,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 11,
+          "kind": "deal",
+          "name": "Annual support plan"
+        },
+        "at": "2026-10-20T15:30:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 31,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 3
+  },
+  "path": "/api/deals/11/timeline",
+  "query": {},
+  "status": 200
+}

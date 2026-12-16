@@ -1,0 +1,99 @@
+{
+  "body": {
+    "bill_to": "Foxglove Interiors\nAttn: Maya Lund\nmaya.lund@foxglove.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-02-28T14:28:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 41,
+      "name": "Reporting add-on"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-03-30",
+    "id": 5,
+    "issue_date": "2026-02-28",
+    "issue_order": 5,
+    "issued_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "lines": [
+      {
+        "amount_cents": 1024650,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 13,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 207,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 14,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125350,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 15,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125350
+      }
+    ],
+    "number": "INV-0005",
+    "organization": {
+      "id": 20,
+      "name": "Foxglove Interiors"
+    },
+    "owed_cents": 0,
+    "paid_cents": 1742000,
+    "payments": [
+      {
+        "amount_cents": 1742000,
+        "created_at": "2026-03-05T13:08:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "id": 8,
+        "method": "card",
+        "paid_on": "2026-03-05",
+        "reference": null
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1600000,
+    "tax_cents": 142000,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1742000,
+    "updated_at": "2026-02-28T15:28:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/5",
+  "query": {},
+  "status": 200
+}

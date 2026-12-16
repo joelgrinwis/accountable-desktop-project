@@ -1,0 +1,91 @@
+{
+  "body": [
+    {
+      "active": true,
+      "description": "Email and phone support on weekdays, 9 to 5.",
+      "id": 4,
+      "name": "Annual support plan",
+      "unit_price_cents": 360000
+    },
+    {
+      "active": true,
+      "description": "Moving the records from one old system, checked line by line.",
+      "id": 8,
+      "name": "Data migration, per system",
+      "unit_price_cents": 450000
+    },
+    {
+      "active": true,
+      "description": "For seasonal staff, billed monthly on top of a license.",
+      "id": 3,
+      "name": "Extra user seat, per month",
+      "unit_price_cents": 4950
+    },
+    {
+      "active": true,
+      "description": "A touch screen kiosk for check-ins, with a stand.",
+      "id": 10,
+      "name": "Front desk kiosk",
+      "unit_price_cents": 114999
+    },
+    {
+      "active": true,
+      "description": "Unlimited users at one site.",
+      "id": 2,
+      "name": "Group-wide license, per site per year",
+      "unit_price_cents": 960000
+    },
+    {
+      "active": false,
+      "description": "Thermal printer for shelf and parcel labels.",
+      "id": 11,
+      "name": "Label printer",
+      "unit_price_cents": 28995
+    },
+    {
+      "active": false,
+      "description": "Six desk phones and a year of calls.",
+      "id": 12,
+      "name": "Phone system starter pack",
+      "unit_price_cents": 199000
+    },
+    {
+      "active": true,
+      "description": "Phone support around the clock, with a four-hour response.\nA named account manager and a yearly review.",
+      "id": 5,
+      "name": "Premium support plan",
+      "unit_price_cents": 780000
+    },
+    {
+      "active": true,
+      "description": null,
+      "id": 9,
+      "name": "Setup and configuration",
+      "unit_price_cents": 240000
+    },
+    {
+      "active": true,
+      "description": "One named user, with every module and updates.",
+      "id": 1,
+      "name": "Standard license, per user per year",
+      "unit_price_cents": 48000
+    },
+    {
+      "active": true,
+      "description": "Up to 12 people, at the customer's site. Travel is extra.",
+      "id": 6,
+      "name": "Training day, on site",
+      "unit_price_cents": 125000
+    },
+    {
+      "active": true,
+      "description": "Up to 12 people, over video, in two half days.",
+      "id": 7,
+      "name": "Training day, remote",
+      "unit_price_cents": 85000
+    }
+  ],
+  "path": "/api/products",
+  "query": {},
+  "status": 200
+}

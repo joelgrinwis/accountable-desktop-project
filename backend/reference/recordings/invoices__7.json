@@ -1,0 +1,99 @@
+{
+  "body": {
+    "bill_to": "Ironwood Joinery\nAttn: Ruth Adeyemi\nruth.adeyemi@ironwoodjoinery.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-03-28T16:02:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "days_late": null,
+    "deal": {
+      "id": 43,
+      "name": "Pilot program"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-04-27",
+    "id": 7,
+    "issue_date": "2026-03-28",
+    "issue_order": 7,
+    "issued_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "lines": [
+      {
+        "amount_cents": 960000,
+        "description": "Unlimited users at one site.",
+        "id": 19,
+        "name": "Group-wide license, per site per year",
+        "product_id": 2,
+        "quantity": 1,
+        "unit_price_cents": 960000
+      },
+      {
+        "amount_cents": 250000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 20,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 2,
+        "unit_price_cents": 125000
+      },
+      {
+        "amount_cents": 740000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 21,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 740000
+      }
+    ],
+    "number": "INV-0007",
+    "organization": {
+      "id": 19,
+      "name": "Ironwood Joinery"
+    },
+    "owed_cents": 0,
+    "paid_cents": 2123063,
+    "payments": [
+      {
+        "amount_cents": 2123063,
+        "created_at": "2026-04-16T15:42:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "id": 11,
+        "method": "bank_transfer",
+        "paid_on": "2026-04-16",
+        "reference": "Wire 4622"
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "paid",
+    "status": "issued",
+    "subtotal_cents": 1950000,
+    "tax_cents": 173063,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 2123063,
+    "updated_at": "2026-03-28T17:02:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/7",
+  "query": {},
+  "status": 200
+}

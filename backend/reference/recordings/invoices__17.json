@@ -1,0 +1,99 @@
+{
+  "body": {
+    "bill_to": "Ironwood Joinery\nAttn: Ruth Adeyemi\nruth.adeyemi@ironwoodjoinery.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-07-23T13:35:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "days_late": 70,
+    "deal": {
+      "id": 52,
+      "name": "Data clean-up"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-08-22",
+    "id": 17,
+    "issue_date": "2026-07-23",
+    "issue_order": 17,
+    "issued_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "lines": [
+      {
+        "amount_cents": 1024650,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 52,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 207,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 53,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125350,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 54,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125350
+      }
+    ],
+    "number": "INV-0017",
+    "organization": {
+      "id": 19,
+      "name": "Ironwood Joinery"
+    },
+    "owed_cents": 871000,
+    "paid_cents": 871000,
+    "payments": [
+      {
+        "amount_cents": 871000,
+        "created_at": "2026-07-29T09:32:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "id": 20,
+        "method": "card",
+        "paid_on": "2026-07-29",
+        "reference": null
+      }
+    ],
+    "quote": null,
+    "quote_id": null,
+    "shows_as": "overdue",
+    "status": "issued",
+    "subtotal_cents": 1600000,
+    "tax_cents": 142000,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1742000,
+    "updated_at": "2026-07-23T14:35:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/17",
+  "query": {},
+  "status": 200
+}

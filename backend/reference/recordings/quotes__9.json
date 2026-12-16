@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-09-15T09:16:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deal": {
+      "id": 62,
+      "name": "Data clean-up",
+      "stage": "won"
+    },
+    "decided_on": "2026-09-28",
+    "id": 9,
+    "lines": [
+      {
+        "amount_cents": 2024550,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 25,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 409,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 26,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125450,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 27,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125450
+      }
+    ],
+    "number": "QT-0009",
+    "prepared_for": {
+      "contact": "Tomás Reyes",
+      "email": "tomas.reyes@tallgrassfoods.example",
+      "organization": "Tallgrass Foods"
+    },
+    "quote_date": "2026-09-15",
+    "sent_on": "2026-09-16",
+    "status": "accepted",
+    "subtotal_cents": 2600000,
+    "tax_cents": 230750,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 2830750,
+    "updated_at": "2026-09-28T14:25:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "valid_until": "2026-10-15"
+  },
+  "path": "/api/quotes/9",
+  "query": {},
+  "status": 200
+}

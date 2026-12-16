@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-06-23",
+    "created_at": "2026-05-18T09:36:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 14500,
+    "id": 49,
+    "main_contact_id": 20,
+    "main_contact_name": "Maya Lund",
+    "name": "Support plan",
+    "organization_id": 20,
+    "organization_name": "Foxglove Interiors",
+    "position": -12,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-06-23T13:44:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 14500
+  },
+  "path": "/api/deals/49",
+  "query": {},
+  "status": 200
+}

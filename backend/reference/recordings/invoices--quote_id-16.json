@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Kestrel Freight\nAttn: Jonas Weber\njonas.weber@kestrelfreight.example",
+      "deal": {
+        "id": 68,
+        "name": "Onboarding package"
+      },
+      "due_date": null,
+      "id": 33,
+      "issue_date": null,
+      "issue_order": null,
+      "number": null,
+      "organization": {
+        "id": 6,
+        "name": "Kestrel Freight"
+      },
+      "owed_cents": 0,
+      "quote_id": 16,
+      "shows_as": "draft",
+      "total_cents": 3102938
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "quote_id": 16
+  },
+  "status": 200
+}

@@ -1,0 +1,64 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 4,
+          "kind": "deal",
+          "name": "Online ordering"
+        },
+        "at": "2026-10-29T16:07:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Comparing us with one other supplier",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 12,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 4,
+          "kind": "deal",
+          "name": "Online ordering"
+        },
+        "at": "2026-10-28T11:50:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 11,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 4,
+          "kind": "deal",
+          "name": "Online ordering"
+        },
+        "at": "2026-10-27T14:33:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Checked in on the budget",
+        "follow_up_date": "2026-10-30",
+        "follow_up_done": true,
+        "id": 10,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 3
+  },
+  "path": "/api/deals/4/timeline",
+  "query": {},
+  "status": 200
+}

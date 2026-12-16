@@ -1,0 +1,58 @@
+{
+  "body": {
+    "contacts": [
+      {
+        "id": 58,
+        "job_title": "Marketing Lead",
+        "name": "Eli Garcia",
+        "status": "customer"
+      },
+      {
+        "id": 34,
+        "job_title": "Administrator",
+        "name": "Felix Nolan",
+        "status": "qualified"
+      },
+      {
+        "id": 10,
+        "job_title": "Finance Director",
+        "name": "Grace Lindqvist",
+        "status": "qualified"
+      }
+    ],
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deals": [
+      {
+        "close_date": "2027-01-08",
+        "id": 2,
+        "name": "Staff training program",
+        "stage": "new",
+        "value": 26000
+      },
+      {
+        "close_date": "2026-10-16",
+        "id": 35,
+        "name": "Payroll integration",
+        "stage": "negotiation",
+        "value": 48000
+      }
+    ],
+    "id": 10,
+    "industry": "Healthcare",
+    "name": "Oakhaven Care",
+    "notes": "Care homes across the county.",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "website": "https://www.oakhavencare.example"
+  },
+  "path": "/api/organizations/10",
+  "query": {},
+  "status": 200
+}

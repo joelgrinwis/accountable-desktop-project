@@ -1,0 +1,39 @@
+{
+  "body": [
+    {
+      "deal_id": 26,
+      "deal_name": "Retail stock sync",
+      "deal_stage": "proposal",
+      "id": 36,
+      "number": "QT-0036",
+      "organization_id": 22,
+      "organization_name": "Summit Trail Outfitters",
+      "quote_date": "2026-10-28",
+      "status": "sent",
+      "subtotal_cents": 5579450,
+      "tax_cents": 495176,
+      "total_cents": 6074626,
+      "valid_until": "2026-11-27"
+    },
+    {
+      "deal_id": 26,
+      "deal_name": "Retail stock sync",
+      "deal_stage": "proposal",
+      "id": 30,
+      "number": "QT-0030",
+      "organization_id": 22,
+      "organization_name": "Summit Trail Outfitters",
+      "quote_date": "2026-10-26",
+      "status": "sent",
+      "subtotal_cents": 5570000,
+      "tax_cents": 494338,
+      "total_cents": 6064338,
+      "valid_until": "2026-11-25"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 26
+  },
+  "status": 200
+}

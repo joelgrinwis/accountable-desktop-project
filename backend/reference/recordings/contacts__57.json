@@ -1,0 +1,26 @@
+{
+  "body": {
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "deals": [],
+    "email": "dina.zhou@saltmarsh.example",
+    "id": 57,
+    "job_title": "IT Manager",
+    "name": "Dina Zhou",
+    "organization_id": 9,
+    "organization_name": "Saltmarsh Studio",
+    "phone": "(212) 555-0156",
+    "status": "lead",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    }
+  },
+  "path": "/api/contacts/57",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-28T09:20:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 53,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-21T12:03:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 52,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-18T15:10:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 111,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-14T15:46:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 51,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-09T10:53:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 110,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-11-07T10:29:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 50,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 37,
+          "kind": "deal",
+          "name": "Onboarding package"
+        },
+        "at": "2025-10-31T13:36:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": "2025-11-03",
+        "follow_up_done": true,
+        "id": 109,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/37/timeline",
+  "query": {},
+  "status": 200
+}

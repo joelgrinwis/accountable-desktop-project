@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 68,
+      "deal_name": "Onboarding package",
+      "deal_stage": "won",
+      "id": 16,
+      "number": "QT-0016",
+      "organization_id": 6,
+      "organization_name": "Kestrel Freight",
+      "quote_date": "2026-10-15",
+      "status": "accepted",
+      "subtotal_cents": 2850000,
+      "tax_cents": 252938,
+      "total_cents": 3102938,
+      "valid_until": "2026-11-14"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 68
+  },
+  "status": 200
+}

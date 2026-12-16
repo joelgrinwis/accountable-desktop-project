@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 240000,
+    "bill_date": "2026-06-23",
+    "bill_number": "WT77127",
+    "category": "travel",
+    "created_at": "2026-06-24T15:18:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "due_date": "2026-07-23",
+    "id": 55,
+    "notes": "Flights and four nights, Juniper Health",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": null,
+    "tax_cents": 21300,
+    "total_cents": 261300,
+    "updated_at": "2026-06-24T15:18:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/bills/55",
+  "query": {},
+  "status": 200
+}

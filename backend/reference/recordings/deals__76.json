@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-07-28",
+    "created_at": "2026-07-10T16:15:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 0,
+    "id": 76,
+    "main_contact_id": 1,
+    "main_contact_name": "Sam Carter",
+    "name": "Renewal",
+    "organization_id": 1,
+    "organization_name": "Harbor & Pine",
+    "position": -7,
+    "probability": 0,
+    "stage": "lost",
+    "updated_at": "2026-07-28T15:06:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 18000
+  },
+  "path": "/api/deals/76",
+  "query": {},
+  "status": 200
+}

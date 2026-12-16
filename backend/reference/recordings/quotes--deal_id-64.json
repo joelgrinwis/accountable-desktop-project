@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 64,
+      "deal_name": "Integration",
+      "deal_stage": "won",
+      "id": 11,
+      "number": "QT-0011",
+      "organization_id": 13,
+      "organization_name": "Greyfriars Property",
+      "quote_date": "2026-09-23",
+      "status": "accepted",
+      "subtotal_cents": 700000,
+      "tax_cents": 62125,
+      "total_cents": 762125,
+      "valid_until": "2026-10-23"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 64
+  },
+  "status": 200
+}

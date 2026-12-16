@@ -1,0 +1,43 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-05-29T16:11:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Bill NS-10478 paid",
+        "document": "NS-10478",
+        "entry_date": "2026-05-29",
+        "event": "bill_paid",
+        "id": 85,
+        "kind": "bill_payment",
+        "label": "NS-10478 from Northwind Software",
+        "lines": [
+          {
+            "account": "payable",
+            "credit_cents": 0,
+            "debit_cents": 135005
+          },
+          {
+            "account": "cash",
+            "credit_cents": 135005,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/bills/43",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 43
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/books/entries",
+  "query": {
+    "kind": "bill_payment",
+    "source_id": 43
+  },
+  "status": 200
+}

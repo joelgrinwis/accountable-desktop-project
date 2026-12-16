@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 43,
+          "kind": "contact",
+          "name": "Mina Barros"
+        },
+        "at": "2026-05-09T11:54:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Discussed the start date",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 283,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/43/timeline",
+  "query": {},
+  "status": 200
+}

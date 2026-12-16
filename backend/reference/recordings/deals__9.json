@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-12-04",
+    "created_at": "2026-10-22T09:16:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 1400,
+    "id": 9,
+    "main_contact_id": 3,
+    "main_contact_name": "Owen Walsh",
+    "name": "Site safety audit",
+    "organization_id": 3,
+    "organization_name": "Cobalt Ridge Roofing",
+    "position": -8,
+    "probability": 5,
+    "stage": "new",
+    "updated_at": "2026-10-22T09:16:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 28000
+  },
+  "path": "/api/deals/9",
+  "query": {},
+  "status": 200
+}

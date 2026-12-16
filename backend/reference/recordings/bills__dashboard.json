@@ -1,0 +1,228 @@
+{
+  "body": {
+    "due": {
+      "bills": [
+        {
+          "bill_number": "KP-2616",
+          "category": "office",
+          "due_date": "2026-10-31",
+          "id": 80,
+          "supplier": "Kingsgate Properties",
+          "total_cents": 450000
+        },
+        {
+          "bill_number": "CLH-004421",
+          "category": "software",
+          "due_date": "2026-10-31",
+          "id": 81,
+          "supplier": "Cloudline Hosting",
+          "total_cents": 46000
+        },
+        {
+          "bill_number": "NS-10483",
+          "category": "software",
+          "due_date": "2026-11-02",
+          "id": 82,
+          "supplier": "Northwind Software",
+          "total_cents": 135005
+        },
+        {
+          "bill_number": "WT77132",
+          "category": "travel",
+          "due_date": "2026-11-12",
+          "id": 83,
+          "supplier": "Wayfarer Travel",
+          "total_cents": 137727
+        },
+        {
+          "bill_number": "WT77133",
+          "category": "travel",
+          "due_date": "2026-11-25",
+          "id": 84,
+          "supplier": "Wayfarer Travel",
+          "total_cents": 52260
+        },
+        {
+          "bill_number": "FD-0329",
+          "category": "contractors",
+          "due_date": "2026-11-27",
+          "id": 85,
+          "supplier": "Fieldstone Development",
+          "total_cents": 903750
+        }
+      ],
+      "count": 6,
+      "total_cents": "1724742"
+    },
+    "months": [
+      {
+        "categories": {
+          "contractors": "212500",
+          "marketing": "150000",
+          "office": "520769",
+          "other": "0",
+          "software": "173005",
+          "travel": "0"
+        },
+        "label": "Nov",
+        "month": "2025-11",
+        "total_cents": "1056274"
+      },
+      {
+        "categories": {
+          "contractors": "230000",
+          "marketing": "175000",
+          "office": "450000",
+          "other": "195975",
+          "software": "173655",
+          "travel": "121940"
+        },
+        "label": "Dec",
+        "month": "2025-12",
+        "total_cents": "1346570"
+      },
+      {
+        "categories": {
+          "contractors": "245000",
+          "marketing": "210000",
+          "office": "450000",
+          "other": "0",
+          "software": "174125",
+          "travel": "54000"
+        },
+        "label": "Jan",
+        "month": "2026-01",
+        "total_cents": "1133125"
+      },
+      {
+        "categories": {
+          "contractors": "298750",
+          "marketing": "185000",
+          "office": "520769",
+          "other": "0",
+          "software": "174805",
+          "travel": "201419"
+        },
+        "label": "Feb",
+        "month": "2026-02",
+        "total_cents": "1380743"
+      },
+      {
+        "categories": {
+          "contractors": "320000",
+          "marketing": "285000",
+          "office": "450000",
+          "other": "195975",
+          "software": "175245",
+          "travel": "73491"
+        },
+        "label": "Mar",
+        "month": "2026-03",
+        "total_cents": "1499711"
+      },
+      {
+        "categories": {
+          "contractors": "365000",
+          "marketing": "240000",
+          "office": "450000",
+          "other": "0",
+          "software": "1221280",
+          "travel": "144259"
+        },
+        "label": "Apr",
+        "month": "2026-04",
+        "total_cents": "2420539"
+      },
+      {
+        "categories": {
+          "contractors": "484500",
+          "marketing": "300000",
+          "office": "520769",
+          "other": "0",
+          "software": "176635",
+          "travel": "106698"
+        },
+        "label": "May",
+        "month": "2026-05",
+        "total_cents": "1588602"
+      },
+      {
+        "categories": {
+          "contractors": "620000",
+          "marketing": "265000",
+          "office": "450000",
+          "other": "835975",
+          "software": "177315",
+          "travel": "302550"
+        },
+        "label": "Jun",
+        "month": "2026-06",
+        "total_cents": "2650840"
+      },
+      {
+        "categories": {
+          "contractors": "736250",
+          "marketing": "1585938",
+          "office": "1310113",
+          "other": "0",
+          "software": "178090",
+          "travel": "170934"
+        },
+        "label": "Jul",
+        "month": "2026-07",
+        "total_cents": "3981325"
+      },
+      {
+        "categories": {
+          "contractors": "790000",
+          "marketing": "285000",
+          "office": "520769",
+          "other": "0",
+          "software": "178905",
+          "travel": "129443"
+        },
+        "label": "Aug",
+        "month": "2026-08",
+        "total_cents": "1904117"
+      },
+      {
+        "categories": {
+          "contractors": "857500",
+          "marketing": "195000",
+          "office": "450000",
+          "other": "195975",
+          "software": "179725",
+          "travel": "232993"
+        },
+        "label": "Sep",
+        "month": "2026-09",
+        "total_cents": "2111193"
+      },
+      {
+        "categories": {
+          "contractors": "903750",
+          "marketing": "0",
+          "office": "450000",
+          "other": "0",
+          "software": "181005",
+          "travel": "189987"
+        },
+        "label": "Oct",
+        "month": "2026-10",
+        "total_cents": "1724742"
+      }
+    ],
+    "overdue": {
+      "count": 8,
+      "total_cents": "3583365"
+    },
+    "owed": {
+      "count": 14,
+      "total_cents": "5308107"
+    },
+    "today": "2026-10-31"
+  },
+  "path": "/api/bills/dashboard",
+  "query": {},
+  "status": 200
+}

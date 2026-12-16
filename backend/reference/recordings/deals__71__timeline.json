@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 71,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-03-03T11:58:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Negotiation to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 184,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 71,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-02-25T14:41:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 183,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 71,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-02-23T13:04:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Wants a phased rollout",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 213,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 71,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-02-19T09:24:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 182,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 71,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-02-15T16:47:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Sent the onboarding checklist",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 212,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 71,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-02-13T12:07:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 181,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 71,
+          "kind": "deal",
+          "name": "Upgrade"
+        },
+        "at": "2026-02-07T11:30:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Discussed the start date",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 211,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/71/timeline",
+  "query": {},
+  "status": 200
+}

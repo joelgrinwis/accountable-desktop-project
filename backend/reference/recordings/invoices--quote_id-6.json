@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Kestrel Freight\nAttn: Jonas Weber\njonas.weber@kestrelfreight.example",
+      "deal": {
+        "id": 59,
+        "name": "Team training"
+      },
+      "due_date": "2026-10-13",
+      "id": 24,
+      "issue_date": "2026-09-13",
+      "issue_order": 24,
+      "number": "INV-0024",
+      "organization": {
+        "id": 6,
+        "name": "Kestrel Freight"
+      },
+      "owed_cents": 0,
+      "quote_id": 6,
+      "shows_as": "paid",
+      "total_cents": 979875
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "quote_id": 6
+  },
+  "status": 200
+}

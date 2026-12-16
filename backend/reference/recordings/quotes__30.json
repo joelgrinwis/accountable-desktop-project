@@ -1,0 +1,83 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-26T11:50:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deal": {
+      "id": 26,
+      "name": "Retail stock sync",
+      "stage": "proposal"
+    },
+    "decided_on": null,
+    "id": 30,
+    "lines": [
+      {
+        "amount_cents": 4800000,
+        "description": "One named user, with every module and updates.",
+        "id": 87,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 100,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 170000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 88,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 2,
+        "unit_price_cents": 85000
+      },
+      {
+        "amount_cents": 240000,
+        "description": null,
+        "id": 89,
+        "name": "Setup and configuration",
+        "product_id": 9,
+        "quantity": 1,
+        "unit_price_cents": 240000
+      },
+      {
+        "amount_cents": 360000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 90,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 360000
+      }
+    ],
+    "number": "QT-0030",
+    "prepared_for": {
+      "contact": "Nora Hale",
+      "email": "nora.hale@summittrail.example",
+      "organization": "Summit Trail Outfitters"
+    },
+    "quote_date": "2026-10-26",
+    "sent_on": "2026-10-26",
+    "status": "sent",
+    "subtotal_cents": 5570000,
+    "tax_cents": 494338,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 6064338,
+    "updated_at": "2026-10-26T16:07:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "valid_until": "2026-11-25"
+  },
+  "path": "/api/quotes/30",
+  "query": {},
+  "status": 200
+}

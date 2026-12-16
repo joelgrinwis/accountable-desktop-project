@@ -1,0 +1,22 @@
+{
+  "body": {
+    "active": false,
+    "created_at": "2026-07-23T11:50:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "description": "Thermal printer for shelf and parcel labels.",
+    "id": 11,
+    "name": "Label printer",
+    "unit_price_cents": 28995,
+    "updated_at": "2026-10-11T16:07:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/products/11",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,24 @@
+{
+  "body": {
+    "contacts": [],
+    "created_at": "2025-10-16T11:34:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "deals": [],
+    "id": 27,
+    "industry": "Software",
+    "name": "Northwind Software",
+    "notes": "The office software we use: a monthly subscription and a yearly license.",
+    "updated_at": "2025-10-16T11:34:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "website": "https://www.northwind.example"
+  },
+  "path": "/api/organizations/27",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,43 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-09-25T12:31:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Payment received on INV-0024",
+        "document": "INV-0024",
+        "entry_date": "2026-09-25",
+        "event": "payment_recorded",
+        "id": 210,
+        "kind": "payment",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 979875
+          },
+          {
+            "account": "receivable",
+            "credit_cents": 979875,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/invoices/24",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 28
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/books/entries",
+  "query": {
+    "kind": "payment",
+    "source_id": 28
+  },
+  "status": 200
+}

@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 65,
+      "deal_name": "Upgrade",
+      "deal_stage": "won",
+      "id": 12,
+      "number": "QT-0012",
+      "organization_id": 15,
+      "organization_name": "Brightwater Solar",
+      "quote_date": "2026-09-26",
+      "status": "accepted",
+      "subtotal_cents": 1100000,
+      "tax_cents": 97625,
+      "total_cents": 1197625,
+      "valid_until": "2026-10-26"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "organization_id": 15
+  },
+  "status": 200
+}

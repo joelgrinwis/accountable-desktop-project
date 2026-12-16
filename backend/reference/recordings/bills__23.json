@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 65000,
+    "bill_date": "2026-02-15",
+    "bill_number": "KP-2606",
+    "category": "office",
+    "created_at": "2026-02-16T15:14:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "due_date": "2026-03-17",
+    "id": 23,
+    "notes": "Quarterly deep clean",
+    "organization": {
+      "id": 25,
+      "name": "Kingsgate Properties"
+    },
+    "paid_on": "2026-03-13",
+    "tax_cents": 5769,
+    "total_cents": 70769,
+    "updated_at": "2026-03-13T12:31:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/bills/23",
+  "query": {},
+  "status": 200
+}

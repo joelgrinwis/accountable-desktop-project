@@ -1,0 +1,82 @@
+{
+  "body": {
+    "bill_to": "Tallgrass Foods\nAttn: Tomás Reyes\ntomas.reyes@tallgrassfoods.example",
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-08-13T15:09:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "days_late": 49,
+    "deal": {
+      "id": 54,
+      "name": "Pilot program"
+    },
+    "deal_stage": "won",
+    "due_date": "2026-09-12",
+    "id": 19,
+    "issue_date": "2026-08-13",
+    "issue_order": 19,
+    "issued_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "lines": [
+      {
+        "amount_cents": 528000,
+        "description": "One named user, with every module and updates.",
+        "id": 58,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 11,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 172000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 59,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 172000
+      }
+    ],
+    "number": "INV-0019",
+    "organization": {
+      "id": 12,
+      "name": "Tallgrass Foods"
+    },
+    "owed_cents": 762125,
+    "paid_cents": 0,
+    "payments": [],
+    "quote": {
+      "id": 1,
+      "number": "QT-0001",
+      "tax_label": "Sales tax",
+      "tax_rate": "8.875"
+    },
+    "quote_id": 1,
+    "shows_as": "overdue",
+    "status": "issued",
+    "subtotal_cents": 700000,
+    "tax_cents": 62125,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 762125,
+    "updated_at": "2026-08-13T16:09:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "voided_at": null,
+    "voided_by": null
+  },
+  "path": "/api/invoices/19",
+  "query": {},
+  "status": 200
+}

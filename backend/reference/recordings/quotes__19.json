@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-19T09:48:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "deal": {
+      "id": 33,
+      "name": "Online store",
+      "stage": "negotiation"
+    },
+    "decided_on": null,
+    "id": 19,
+    "lines": [
+      {
+        "amount_cents": 864000,
+        "description": "Unlimited users at one site.",
+        "id": 53,
+        "name": "Group-wide license, per site per year",
+        "product_id": 2,
+        "quantity": 1,
+        "unit_price_cents": 864000
+      },
+      {
+        "amount_cents": 250000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 54,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 2,
+        "unit_price_cents": 125000
+      },
+      {
+        "amount_cents": 360000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 55,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 360000
+      }
+    ],
+    "number": "QT-0019",
+    "prepared_for": {
+      "contact": "Nora Hale",
+      "email": "nora.hale@summittrail.example",
+      "organization": "Summit Trail Outfitters"
+    },
+    "quote_date": "2026-10-19",
+    "sent_on": "2026-10-19",
+    "status": "sent",
+    "subtotal_cents": 1474000,
+    "tax_cents": 130818,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 1604818,
+    "updated_at": "2026-10-19T14:05:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "valid_until": "2026-11-18"
+  },
+  "path": "/api/quotes/19",
+  "query": {},
+  "status": 200
+}

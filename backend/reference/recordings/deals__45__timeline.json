@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 45,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-04-28T09:36:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 85,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 45,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-04-18T12:19:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 84,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 45,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-04-14T15:58:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 135,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 45,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-04-08T15:02:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 83,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 45,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-04-01T10:41:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 134,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 45,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-03-29T10:45:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 82,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 45,
+          "kind": "deal",
+          "name": "Team training"
+        },
+        "at": "2026-03-19T13:24:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 133,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/45/timeline",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,41 @@
+{
+  "body": {
+    "created_at": "2025-09-26T14:17:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "deals": [
+      {
+        "close_date": "2026-12-11",
+        "id": 8,
+        "name": "Patient portal",
+        "stage": "new",
+        "value": 32000
+      },
+      {
+        "close_date": "2026-11-06",
+        "id": 22,
+        "name": "Team training",
+        "stage": "proposal",
+        "value": 10000
+      }
+    ],
+    "email": "priya.nair@northlightdental.example",
+    "id": 4,
+    "job_title": "Practice Manager",
+    "name": "Priya Nair",
+    "organization_id": 4,
+    "organization_name": "Northlight Dental",
+    "phone": "(212) 555-0103",
+    "status": "qualified",
+    "updated_at": "2025-09-26T14:17:00Z",
+    "updated_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    }
+  },
+  "path": "/api/contacts/4",
+  "query": {},
+  "status": 200
+}

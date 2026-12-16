@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-18T15:18:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from Negotiation to Won",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 109,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-12T10:01:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 108,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-10T09:04:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Decision expected after the board meeting",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 153,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-06T13:44:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 107,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-07-02T12:47:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Shared two customer references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 152,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-06-30T16:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 106,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 51,
+          "kind": "deal",
+          "name": "Service contract"
+        },
+        "at": "2026-06-24T15:30:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Talked through the rollout plan",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 151,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/51/timeline",
+  "query": {},
+  "status": 200
+}

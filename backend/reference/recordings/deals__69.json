@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2025-12-16",
+    "created_at": "2025-11-28T13:16:00Z",
+    "created_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "expected_revenue": 0,
+    "id": 69,
+    "main_contact_id": 24,
+    "main_contact_name": "Peter Novak",
+    "name": "Service contract",
+    "organization_id": 24,
+    "organization_name": "Redwood Print",
+    "position": 0,
+    "probability": 0,
+    "stage": "lost",
+    "updated_at": "2025-12-16T15:50:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 3000
+  },
+  "path": "/api/deals/69",
+  "query": {},
+  "status": 200
+}

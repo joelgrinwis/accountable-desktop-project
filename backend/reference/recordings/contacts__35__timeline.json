@@ -1,0 +1,28 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 35,
+          "kind": "contact",
+          "name": "Gina Usman"
+        },
+        "at": "2026-07-04T11:38:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Emailed the contract draft",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 275,
+        "kind": "activity",
+        "type": "email"
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/contacts/35/timeline",
+  "query": {},
+  "status": 200
+}

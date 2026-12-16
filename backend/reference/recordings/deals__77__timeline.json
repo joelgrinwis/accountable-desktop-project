@@ -1,0 +1,136 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 77,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-08-28T09:40:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Negotiation to Lost",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 201,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 77,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-08-21T12:23:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from Proposal to Negotiation",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 200,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 77,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-08-18T15:10:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prefers email to phone calls",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 231,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 77,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-08-14T15:06:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Moved from Qualified to Proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 199,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 77,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-08-09T10:53:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Answered their security questions",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 230,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 77,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-08-07T10:49:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 198,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 77,
+          "kind": "deal",
+          "name": "Data clean-up"
+        },
+        "at": "2026-07-31T13:36:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Walked through the pricing",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 229,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 7
+  },
+  "path": "/api/deals/77/timeline",
+  "query": {},
+  "status": 200
+}

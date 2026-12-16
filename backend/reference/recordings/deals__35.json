@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-10-16",
+    "created_at": "2026-09-24T11:38:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 33600,
+    "id": 35,
+    "main_contact_id": 10,
+    "main_contact_name": "Grace Lindqvist",
+    "name": "Payroll integration",
+    "organization_id": 10,
+    "organization_name": "Oakhaven Care",
+    "position": -6,
+    "probability": 70,
+    "stage": "negotiation",
+    "updated_at": "2026-10-24T10:29:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 48000
+  },
+  "path": "/api/deals/35",
+  "query": {},
+  "status": 200
+}

@@ -1,0 +1,43 @@
+{
+  "body": {
+    "entries": [
+      {
+        "created_at": "2026-10-31T15:00:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Opening balance set",
+        "document": null,
+        "entry_date": "2025-11-01",
+        "event": "opening_balance_set",
+        "id": 157,
+        "kind": "opening_balance",
+        "label": null,
+        "lines": [
+          {
+            "account": "cash",
+            "credit_cents": 0,
+            "debit_cents": 4000000
+          },
+          {
+            "account": "owners_equity",
+            "credit_cents": 4000000,
+            "debit_cents": 0
+          }
+        ],
+        "link": "/settings",
+        "reversed_by_id": null,
+        "reverses_id": null,
+        "source_id": 1
+      }
+    ],
+    "total": 1
+  },
+  "path": "/api/books/entries",
+  "query": {
+    "kind": "opening_balance",
+    "source_id": 1
+  },
+  "status": 200
+}

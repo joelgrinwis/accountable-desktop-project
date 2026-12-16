@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-23T13:40:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "deal": {
+      "id": 31,
+      "name": "Label printing",
+      "stage": "negotiation"
+    },
+    "decided_on": null,
+    "id": 23,
+    "lines": [
+      {
+        "amount_cents": 144000,
+        "description": "One named user, with every module and updates.",
+        "id": 64,
+        "name": "Standard license, per user per year",
+        "product_id": 1,
+        "quantity": 3,
+        "unit_price_cents": 48000
+      },
+      {
+        "amount_cents": 170000,
+        "description": "Up to 12 people, over video, in two half days.",
+        "id": 65,
+        "name": "Training day, remote",
+        "product_id": 7,
+        "quantity": 2,
+        "unit_price_cents": 85000
+      },
+      {
+        "amount_cents": 360000,
+        "description": "Email and phone support on weekdays, 9 to 5.",
+        "id": 66,
+        "name": "Annual support plan",
+        "product_id": 4,
+        "quantity": 1,
+        "unit_price_cents": 360000
+      }
+    ],
+    "number": "QT-0023",
+    "prepared_for": {
+      "contact": "Ben Adler",
+      "email": "ben.adler@quarrylane.example",
+      "organization": "Quarry Lane Brewing"
+    },
+    "quote_date": "2026-10-23",
+    "sent_on": "2026-10-23",
+    "status": "sent",
+    "subtotal_cents": 674000,
+    "tax_cents": 59818,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 733818,
+    "updated_at": "2026-10-23T15:40:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "valid_until": "2026-11-22"
+  },
+  "path": "/api/quotes/23",
+  "query": {},
+  "status": 200
+}

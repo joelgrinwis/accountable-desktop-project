@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Brightwater Solar\nAttn: Ana Costa\nana.costa@brightwatersolar.example",
+      "deal": {
+        "id": 40,
+        "name": "Team training"
+      },
+      "due_date": "2026-03-25",
+      "id": 4,
+      "issue_date": "2026-02-23",
+      "issue_order": 4,
+      "number": "INV-0004",
+      "organization": {
+        "id": 15,
+        "name": "Brightwater Solar"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 1088750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 40
+  },
+  "status": 200
+}

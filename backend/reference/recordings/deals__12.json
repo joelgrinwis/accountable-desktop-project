@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-12-17",
+    "created_at": "2026-10-23T16:07:00Z",
+    "created_by": {
+      "id": "teammate-robin",
+      "name": "robin@accountable.example"
+    },
+    "expected_revenue": 5600,
+    "id": 12,
+    "main_contact_id": 20,
+    "main_contact_name": "Maya Lund",
+    "name": "Showroom displays",
+    "organization_id": 20,
+    "organization_name": "Foxglove Interiors",
+    "position": 0,
+    "probability": 20,
+    "stage": "qualified",
+    "updated_at": "2026-10-30T13:24:00Z",
+    "updated_by": {
+      "id": "teammate-alex-rivera",
+      "name": "Alex Rivera"
+    },
+    "value": 28000
+  },
+  "path": "/api/deals/12",
+  "query": {},
+  "status": 200
+}

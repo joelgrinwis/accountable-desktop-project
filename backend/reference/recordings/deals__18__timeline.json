@@ -1,0 +1,100 @@
+{
+  "body": {
+    "entries": [
+      {
+        "about": {
+          "id": 18,
+          "kind": "deal",
+          "name": "Group-wide license"
+        },
+        "at": "2026-10-28T11:10:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Prepare demo notes",
+        "follow_up_date": "2026-10-31",
+        "follow_up_done": false,
+        "id": 291,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 18,
+          "kind": "deal",
+          "name": "Group-wide license"
+        },
+        "at": "2026-10-24T11:06:00Z",
+        "created_by": {
+          "id": "teammate-theo-brandt",
+          "name": "Theo Brandt"
+        },
+        "description": "Moved from New to Qualified",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 7,
+        "kind": "stage_change",
+        "type": null
+      },
+      {
+        "about": {
+          "id": 18,
+          "kind": "deal",
+          "name": "Group-wide license"
+        },
+        "at": "2026-10-21T10:01:00Z",
+        "created_by": {
+          "id": "teammate-dana-whitfield",
+          "name": "Dana Whitfield"
+        },
+        "description": "Asked for two more references",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 54,
+        "kind": "activity",
+        "type": "note"
+      },
+      {
+        "about": {
+          "id": 18,
+          "kind": "deal",
+          "name": "Group-wide license"
+        },
+        "at": "2026-10-18T13:44:00Z",
+        "created_by": {
+          "id": "teammate-alex-rivera",
+          "name": "Alex Rivera"
+        },
+        "description": "Sent the proposal",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 53,
+        "kind": "activity",
+        "type": "email"
+      },
+      {
+        "about": {
+          "id": 18,
+          "kind": "deal",
+          "name": "Group-wide license"
+        },
+        "at": "2026-10-16T16:27:00Z",
+        "created_by": {
+          "id": "teammate-robin",
+          "name": "robin@accountable.example"
+        },
+        "description": "Left a message about the site visit",
+        "follow_up_date": null,
+        "follow_up_done": false,
+        "id": 52,
+        "kind": "activity",
+        "type": "call"
+      }
+    ],
+    "total": 5
+  },
+  "path": "/api/deals/18/timeline",
+  "query": {},
+  "status": 200
+}

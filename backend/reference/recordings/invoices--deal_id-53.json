@@ -1,0 +1,29 @@
+{
+  "body": [
+    {
+      "bill_to": "Greyfriars Property\nAttn: Daniel Osei\ndaniel.osei@greyfriars.example",
+      "deal": {
+        "id": 53,
+        "name": "Integration"
+      },
+      "due_date": "2026-08-27",
+      "id": 18,
+      "issue_date": "2026-07-28",
+      "issue_order": 18,
+      "number": "INV-0018",
+      "organization": {
+        "id": 13,
+        "name": "Greyfriars Property"
+      },
+      "owed_cents": 0,
+      "quote_id": null,
+      "shows_as": "paid",
+      "total_cents": 2830750
+    }
+  ],
+  "path": "/api/invoices",
+  "query": {
+    "deal_id": 53
+  },
+  "status": 200
+}

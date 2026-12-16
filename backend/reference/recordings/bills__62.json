@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 157000,
+    "bill_date": "2026-07-19",
+    "bill_number": "WT77128",
+    "category": "travel",
+    "created_at": "2026-07-20T10:17:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "due_date": "2026-08-18",
+    "id": 62,
+    "notes": "Flights and hotel, Summit Trail Outfitters",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": null,
+    "tax_cents": 13934,
+    "total_cents": 170934,
+    "updated_at": "2026-08-22T10:17:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/bills/62",
+  "query": {},
+  "status": 200
+}

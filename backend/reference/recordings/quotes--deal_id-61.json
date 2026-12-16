@@ -1,0 +1,24 @@
+{
+  "body": [
+    {
+      "deal_id": 61,
+      "deal_name": "Service contract",
+      "deal_stage": "won",
+      "id": 8,
+      "number": "QT-0008",
+      "organization_id": 8,
+      "organization_name": "Bluebird Bakery",
+      "quote_date": "2026-09-12",
+      "status": "accepted",
+      "subtotal_cents": 1800000,
+      "tax_cents": 159750,
+      "total_cents": 1959750,
+      "valid_until": "2026-10-12"
+    }
+  ],
+  "path": "/api/quotes",
+  "query": {
+    "deal_id": 61
+  },
+  "status": 200
+}

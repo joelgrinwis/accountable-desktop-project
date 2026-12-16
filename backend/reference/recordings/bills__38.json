@@ -1,0 +1,31 @@
+{
+  "body": {
+    "amount_cents": 132500,
+    "bill_date": "2026-04-15",
+    "bill_number": "WT77124",
+    "category": "travel",
+    "created_at": "2026-04-16T10:29:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "due_date": "2026-05-15",
+    "id": 38,
+    "notes": "Flights and hotel, Willow Creek Schools",
+    "organization": {
+      "id": 29,
+      "name": "Wayfarer Travel"
+    },
+    "paid_on": "2026-05-11",
+    "tax_cents": 11759,
+    "total_cents": 144259,
+    "updated_at": "2026-05-11T15:46:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    }
+  },
+  "path": "/api/bills/38",
+  "query": {},
+  "status": 200
+}

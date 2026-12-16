@@ -1,0 +1,29 @@
+{
+  "body": {
+    "close_date": "2026-09-13",
+    "created_at": "2026-08-08T11:26:00Z",
+    "created_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "expected_revenue": 9000,
+    "id": 59,
+    "main_contact_id": 6,
+    "main_contact_name": "Jonas Weber",
+    "name": "Team training",
+    "organization_id": 6,
+    "organization_name": "Kestrel Freight",
+    "position": -22,
+    "probability": 100,
+    "stage": "won",
+    "updated_at": "2026-09-13T15:34:00Z",
+    "updated_by": {
+      "id": "teammate-theo-brandt",
+      "name": "Theo Brandt"
+    },
+    "value": 9000
+  },
+  "path": "/api/deals/59",
+  "query": {},
+  "status": 200
+}

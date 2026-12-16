@@ -1,0 +1,74 @@
+{
+  "body": {
+    "company": {
+      "address": "48 Orchard Row, Suite 210\nBrooklyn, NY 11201",
+      "email": "accounts@plainsong.example",
+      "name": "Plainsong Systems",
+      "phone": "(718) 555-0142"
+    },
+    "created_at": "2026-10-28T16:07:00Z",
+    "created_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "deal": {
+      "id": 26,
+      "name": "Retail stock sync",
+      "stage": "proposal"
+    },
+    "decided_on": null,
+    "id": 36,
+    "lines": [
+      {
+        "amount_cents": 5004450,
+        "description": "For seasonal staff, billed monthly on top of a license.",
+        "id": 105,
+        "name": "Extra user seat, per month",
+        "product_id": 3,
+        "quantity": 1011,
+        "unit_price_cents": 4950
+      },
+      {
+        "amount_cents": 450000,
+        "description": "Moving the records from one old system, checked line by line.",
+        "id": 106,
+        "name": "Data migration, per system",
+        "product_id": 8,
+        "quantity": 1,
+        "unit_price_cents": 450000
+      },
+      {
+        "amount_cents": 125000,
+        "description": "Up to 12 people, at the customer's site. Travel is extra.",
+        "id": 107,
+        "name": "Training day, on site",
+        "product_id": 6,
+        "quantity": 1,
+        "unit_price_cents": 125000
+      }
+    ],
+    "number": "QT-0036",
+    "prepared_for": {
+      "contact": "Nora Hale",
+      "email": "nora.hale@summittrail.example",
+      "organization": "Summit Trail Outfitters"
+    },
+    "quote_date": "2026-10-28",
+    "sent_on": "2026-10-28",
+    "status": "sent",
+    "subtotal_cents": 5579450,
+    "tax_cents": 495176,
+    "tax_label": "Sales tax",
+    "tax_rate": "8.875",
+    "total_cents": 6074626,
+    "updated_at": "2026-10-28T18:07:00Z",
+    "updated_by": {
+      "id": "teammate-dana-whitfield",
+      "name": "Dana Whitfield"
+    },
+    "valid_until": "2026-11-27"
+  },
+  "path": "/api/quotes/36",
+  "query": {},
+  "status": 200
+}
