@@ -17,6 +17,9 @@ import {
   type Row,
 } from "../common.js";
 import * as v from "../forms.js";
+import { CRM_SEARCH_KINDS } from "../crm/search.js";
+import { searchRoutes } from "../search.js";
+import { PRODUCT_SEARCH_KINDS } from "./search.js";
 
 export const NAME_TAKEN = "A product with this name already exists";
 export const ARCHIVED_NAME_TAKEN = "An archived product has this name. Restore it or choose another.";
@@ -130,6 +133,7 @@ function edit(context: Context): Reply {
 }
 
 export function productRoutes(router: Router): void {
+  searchRoutes(router, [...CRM_SEARCH_KINDS, ...PRODUCT_SEARCH_KINDS]);
   router.get("/api/products", list);
   router.add("POST", "/api/products", add);
   router.get("/api/products/{product_id}", (context) =>

@@ -20,7 +20,7 @@ const CLOCK: Clock = { today: () => "2026-10-31", now: () => FIXED_NOW };
  * The parts of the API no area has brought over yet. An area takes its line out when its routes are
  * in, and the test fails if a route is in while its line is still here, or the other way round.
  */
-const PENDING = ["/api/aged-balances", "/api/bills", "/api/books", "/api/cash-flow", "/api/search"];
+const PENDING = ["/api/aged-balances", "/api/bills", "/api/books", "/api/cash-flow"];
 
 /**
  * Answers that can't be the same until another area's sample data or holds are in: bills bring the suppliers
@@ -33,6 +33,7 @@ const WAITING_FOR_OTHER_AREAS = [
     pattern: /^\/api\/organizations(\/\d+(\/timeline|\/delete-impact)?)?$/,
     waitingFor: "the suppliers and holds of bills",
   },
+  { pattern: /^\/api\/search$/, waitingFor: "the suppliers of bills, which are organizations" },
 ];
 const waitingFor = (url: string) => WAITING_FOR_OTHER_AREAS.find(({ pattern }) => pattern.test(url));
 
